@@ -13,7 +13,7 @@ from define import (
     progress_bar,
     summarize,
 )
-from gemini import GeminiError
+from fuelix import FuelixError
 from split import build_story
 
 
@@ -101,6 +101,24 @@ def test_made_up_id_falls_back_to_ai_with_a_warning():
     frog = word_at(checked, 3)
     assert (frog["definition"], frog["definitionSource"], frog["dictionaryId"]) == ("frog", "ai", None)
     assert len(warnings) == 1
+
+
+def test_shortened_id_is_accepted_if_it_ends_exactly_one_id_we_sent():
+    # Seen on page 8: we sent "en-afẹfẹ-yo-noun-~3ZHPhiY", the model wrote back "~3ZHPhiY".
+    answer = answer_for(PAGE, {3: {"dictionaryId": "-1", "meaning": None}})
+    checked, warnings = check_answer(PAGE, CANDIDATES, answer)
+    frog = word_at(checked, 3)
+    assert (frog["definition"], frog["definitionSource"], frog["dictionaryId"]) == \
+        ("toad, frog", "dictionary", "frog-1")
+    assert "shortened" in warnings[0]
+
+
+def test_shortened_id_that_could_be_two_ids_is_not_guessed():
+    toad = {**FROG, "id": "toad-1", "meaning": "toad"}
+    answer = answer_for(PAGE, {3: {"dictionaryId": "-1", "meaning": "frog"}})
+    checked, warnings = check_answer(PAGE, {3: [FROG, toad]}, answer)
+    assert word_at(checked, 3)["definitionSource"] == "ai"  # falls back to its own meaning
+    assert "didn't send" in warnings[0]
 
 
 def test_own_meaning_without_id_is_ai():
@@ -228,7 +246,7 @@ class CountingGemini:
     def __call__(self, prompt, shape):
         self.calls += 1
         if self.calls == self.fail_on_call:
-            raise GeminiError("both models busy")
+            raise FuelixError("both models busy")
         page = next(p for p in STORY["pages"] if f"=== Page {p['pageNumber']} ===" in prompt)
         return answer_for(page), "fake-model"
 
@@ -278,7 +296,7 @@ def test_changing_the_instructions_asks_every_page_again(tmp_path, monkeypatch):
 
 def test_a_failure_keeps_the_pages_already_done(tmp_path):
     progress = tmp_path / "progress.json"
-    with pytest.raises(GeminiError):
+    with pytest.raises(FuelixError):
         define(CountingGemini(fail_on_call=2), progress)  # page 2 fails
 
     gemini = CountingGemini()

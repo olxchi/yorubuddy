@@ -19,6 +19,9 @@ DEFAULT_PATH = PIPELINE_DIR / "data" / "kaikki-yoruba.jsonl"
 # alphabet, so they are left out.
 LETTER_NAME = "The name of the Latin script letter"
 
+# Wiktionary points to a table on its own page that our popup doesn't have.
+SEE_TABLE = " (see table below)"
+
 # Tone marks, as separate combining characters: low (grave), high (acute),
 # and mid (macron, which some sources write). The dot below in ẹ, ọ, ṣ is a
 # different letter, not a tone, so it is kept.
@@ -63,7 +66,7 @@ def to_candidates(entry, spelling):
             "id": sense["id"],  # stable Wiktionary ID, so Gemini can name its pick
             "word": unicodedata.normalize("NFC", spelling),
             "partOfSpeech": entry.get("pos"),
-            "meaning": glosses[-1],  # the most specific gloss
+            "meaning": glosses[-1].replace(SEE_TABLE, ""),  # the most specific gloss
         })
     return candidates
 

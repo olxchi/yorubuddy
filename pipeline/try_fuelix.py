@@ -1,4 +1,4 @@
-"""Trial run: send a few pages to the real Gemini and print the results to read.
+"""Trial run: send a few pages to the real AI (through Fuel iX) and print the results to read.
 
 Press Run in VS Code. Answers are saved to the same progress file as run.py,
 so pages you've already tried aren't asked again (unless the prompt changed).

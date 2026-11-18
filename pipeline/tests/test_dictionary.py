@@ -83,6 +83,11 @@ def test_letter_name_senses_are_skipped():
     assert meanings(d.find_candidates(nfc("rí"))) == ["to see"]
 
 
+def test_see_table_below_is_removed_from_meanings():
+    d = Dictionary([entry("ti", "ti", ["Marks the relational aspect (see table below). It may refer to..."])])
+    assert meanings(d.find_candidates("ti")) == ["Marks the relational aspect. It may refer to..."]
+
+
 def test_strip_tones_keeps_dotted_letters():
     assert strip_tones(nfc("ọ̀pọ̀lọ́")) == nfc("ọpọlọ")
     assert strip_tones(nfc("ṣùgbọ́n")) == nfc("ṣugbọn")

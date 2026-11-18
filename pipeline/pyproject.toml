@@ -4,8 +4,9 @@ version = "0.1.0"
 description = "Prep pipeline for Ìtàn: turns story text into narrated, word-timed pages."
 requires-python = ">=3.12"
 dependencies = [
-    "google-genai>=3.4",    # Google's library for calling Gemini
-    "python-dotenv>=1.2",   # reads the API key from pipeline/.env
+    "google-genai>=3.4",    # Google's library for calling Gemini directly (gemini.py, not used now)
+    "openai>=3.55",         # talks to Fuel iX, which uses OpenAI's format
+    "python-dotenv>=1.2",   # reads the API keys from pipeline/.env
 ]
 
 [project.optional-dependencies]

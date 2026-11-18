@@ -2,14 +2,14 @@
 
 For each page:
   1. build_prompt   writes the question (no internet)
-  2. ask_gemini     sends it to Gemini (gemini.py)
+  2. ask_fuelix     sends it to the AI (fuelix.py)
   3. check_answer   applies our rules: only IDs we sent count as Dictionary
 """
 
 import hashlib
 import unicodedata
 
-from gemini import ask_gemini
+from fuelix import ask_fuelix
 from paths import load_json, save_json
 
 # The shape Gemini's answer must have (a JSON schema). Gemini's structured
@@ -64,8 +64,8 @@ Below is a complete Yoruba story, for context. After it is one page of that stor
 
 1. Translate the page from Yoruba into English. Use natural, simple English.
 2. For each numbered word, give its meaning in this sentence. If dictionary entries are listed and one fits, give that entry's ID as dictionaryId and leave meaning empty. If none fit, or none are listed, write a short, simple meaning yourself and leave dictionaryId empty. Dictionary entries can be narrower than the story's meaning: if the story makes a different meaning clear, write your own meaning instead of picking the entry.
-3. Some words are contractions: two or more words joined into one (for example, nígbà = ní + ìgbà). For these, list each part in its full spelling with tone marks, with its meaning. For other words, leave parts as an empty list.
-4. Some groups of words mean something different together than word by word (for example, nígbà kan rí = "once upon a time"). List each such phrase by the numbers of its first and last word, with its meaning. If there are none, leave phrases as an empty list.
+3. Some words are contractions: two or more words joined into one (for example, lọ́jà = ní + ọjà, "at the market"). For these, list each part in its full spelling with tone marks, with its meaning. For other words, leave parts as an empty list.
+4. Some groups of words mean something different together than word by word (for example, ojú ọ̀nà, literally "eye of the path", means "road"). List each such phrase by the numbers of its first and last word, with its meaning. If there are none, leave phrases as an empty list.
 
 Answer every numbered word exactly once, using the numbers given."""
 
@@ -158,6 +158,14 @@ def _check_word(word, item, word_candidates, label, warnings):
     own_meaning = (item.get("meaning") or "").strip()
     sent = {c["id"]: c for c in word_candidates}
 
+    if chosen_id and chosen_id not in sent:
+        # Sometimes the model copies only the end of a long ID. Accept that
+        # only if it's the end of exactly one ID we sent for this word.
+        endings = [i for i in sent if i.endswith(chosen_id)]
+        if len(endings) == 1:
+            warnings.append(f"{where}: Gemini shortened the ID to {chosen_id!r}. Used {endings[0]!r}.")
+            chosen_id = endings[0]
+
     if chosen_id and chosen_id in sent:
         definition, source, dictionary_id = sent[chosen_id]["meaning"], "dictionary", chosen_id
     elif own_meaning:
@@ -221,7 +229,7 @@ def progress_bar(done, total, width=18):
     return f"[{'█' * filled}{'░' * (width - filled)}] {done}/{total} pages"
 
 
-def define_page(story, page, dictionary, ask=ask_gemini, saved=None):
+def define_page(story, page, dictionary, ask=ask_fuelix, saved=None):
     """Define one page. Returns a record: the checked page, warnings, model,
     the prompt's fingerprint, and whether Gemini was asked.
 
@@ -243,7 +251,7 @@ def define_page(story, page, dictionary, ask=ask_gemini, saved=None):
 # ---- The whole story, saving after every page ----
 
 
-def define_story(story, dictionary, progress_path, ask=ask_gemini, log=print):
+def define_story(story, dictionary, progress_path, ask=ask_fuelix, log=print):
     """Define every page, saving progress after each one so nothing is lost.
 
     If a page fails, the error is raised after the earlier pages are saved;

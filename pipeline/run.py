@@ -12,7 +12,7 @@ from typing import Callable
 
 import dictionary
 from define import DefineError, define_story, summarize
-from gemini import GeminiError
+from fuelix import FuelixError
 from paths import (
     PIPELINE_DIR,
     available_stories,
@@ -137,7 +137,7 @@ def main():
         print(f"{story_id}:")
         try:
             run_story(story_id)
-        except (DefineError, GeminiError, ValueError) as error:
+        except (DefineError, FuelixError, ValueError) as error:
             print(f"  stopped: {error}")
             print("  Pages already done are saved. Run again to continue.")
 
