@@ -1,0 +1,77 @@
+{
+  "title": "[story title]",
+  "source": "WorldStories",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "audioUrl": null,
+      "english": {
+        "text": "Once upon a time, there was a mouse and a frog who were very good friends.",
+        "source": "ai"
+      },
+      "words": [
+        { "position": 0,  "text": "Ẹranko",  "definition": "animal",                         "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 1,  "text": "asín",    "definition": "mouse",                          "definitionSource": "dictionary", "start": null, "end": null, "objectId": "mouse" },
+        { "position": 2,  "text": "àti",     "definition": "and",                            "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 3,  "text": "ọ̀pọ̀lọ́", "definition": "frog",                           "definitionSource": "dictionary", "start": null, "end": null, "objectId": "frog" },
+        { "position": 4,  "text": "kan",     "definition": "one; a",                         "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 5,  "text": "wà",      "definition": "to exist; to be (somewhere)",    "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 6,  "text": "nígbà",   "definition": "at the time; when",              "definitionSource": "ai",         "start": null, "end": null, "objectId": null,
+          "parts": [
+            { "text": "ní",   "definition": "at, in",                "definitionSource": "dictionary" },
+            { "text": "ìgbà", "definition": "time, occasion, season", "definitionSource": "dictionary" }
+          ] },
+        { "position": 7,  "text": "kan",     "definition": "one; a",                         "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 8,  "text": "rí",      "definition": "ever; before",                   "definitionSource": "ai",         "start": null, "end": null, "objectId": null },
+        { "position": 9,  "text": "tí",      "definition": "who; which; that",               "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 10, "text": "wọ́n",    "definition": "they",                           "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 11, "text": "jẹ́",     "definition": "to be (someone or something)",   "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 12, "text": "ọ̀rẹ́",   "definition": "friend",                         "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 13, "text": "gidi",    "definition": "real; true",                     "definitionSource": "ai", "start": null, "end": null, "objectId": null, "after": "." }
+      ],
+      "phrases": [
+        { "from": 6, "to": 8, "meaning": "once upon a time", "source": "ai" }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "audioUrl": null,
+      "english": {
+        "text": "Every morning, the frog would go to visit the mouse who lived in a hole inside a tree.",
+        "source": "ai"
+      },
+      "words": [
+        { "position": 0,  "text": "Ní",      "definition": "at; in",                          "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 1,  "text": "gbogbo",  "definition": "all, every",                      "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 2,  "text": "òwúrọ̀",  "definition": "morning",                         "definitionSource": "dictionary", "start": null, "end": null, "objectId": null, "after": "," },
+        { "position": 3,  "text": "ọ̀pọ̀lọ́", "definition": "frog",                            "definitionSource": "dictionary", "start": null, "end": null, "objectId": "frog" },
+        { "position": 4,  "text": "náà",     "definition": "the (one already mentioned)",     "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 5,  "text": "yóò",     "definition": "will (marks the future, or a habit)", "definitionSource": "ai",     "start": null, "end": null, "objectId": null },
+        { "position": 6,  "text": "lọ",      "definition": "to go",                           "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 7,  "text": "kí",      "definition": "to greet",                        "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 8,  "text": "asín",    "definition": "mouse",                           "definitionSource": "dictionary", "start": null, "end": null, "objectId": "mouse" },
+        { "position": 9,  "text": "náà",     "definition": "the (one already mentioned)",     "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 10, "text": "tó",      "definition": "who; that (short for tí ó)",      "definitionSource": "ai",         "start": null, "end": null, "objectId": null },
+        { "position": 11, "text": "ń",       "definition": "is / was …-ing (an ongoing action)", "definitionSource": "ai",      "start": null, "end": null, "objectId": null },
+        { "position": 12, "text": "gbé",     "definition": "to live, to dwell",               "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 13, "text": "nínú",    "definition": "inside, within",                  "definitionSource": "dictionary", "start": null, "end": null, "objectId": null,
+          "parts": [
+            { "text": "ní",  "definition": "at, in",           "definitionSource": "dictionary" },
+            { "text": "inú", "definition": "inside, interior", "definitionSource": "dictionary" }
+          ] },
+        { "position": 14, "text": "ihò",     "definition": "hole",                            "definitionSource": "dictionary", "start": null, "end": null, "objectId": "hole" },
+        { "position": 15, "text": "kan",     "definition": "one; a",                          "definitionSource": "dictionary", "start": null, "end": null, "objectId": null },
+        { "position": 16, "text": "nínú",    "definition": "inside, within",                  "definitionSource": "dictionary", "start": null, "end": null, "objectId": null,
+          "parts": [
+            { "text": "ní",  "definition": "at, in",           "definitionSource": "dictionary" },
+            { "text": "inú", "definition": "inside, interior", "definitionSource": "dictionary" }
+          ] },
+        { "position": 17, "text": "igi",     "definition": "tree",                            "definitionSource": "dictionary", "start": null, "end": null, "objectId": "tree", "after": "." }
+      ],
+      "phrases": [
+        { "from": 0, "to": 2, "meaning": "every morning", "source": "ai" },
+        { "from": 6, "to": 7, "meaning": "to go and visit", "source": "ai" }
+      ]
+    }
+  ]
+}

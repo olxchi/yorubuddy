@@ -1,0 +1,11 @@
+{
+  // Use the pipeline's virtual environment, where pytest is installed.
+  "python.defaultInterpreterPath": "${workspaceFolder}/pipeline/.venv/Scripts/python.exe",
+  // Let the editor find `from split import ...` in the tests.
+  "python.analysis.extraPaths": ["pipeline"],
+  // Show the tests in the Testing panel (the flask icon), run from pipeline/.
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.cwd": "${workspaceFolder}/pipeline",
+  "python.testing.pytestArgs": ["tests"]
+}

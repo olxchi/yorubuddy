@@ -1,0 +1,16 @@
+[project]
+name = "itan-pipeline"
+version = "0.1.0"
+description = "Prep pipeline for Ìtàn: turns story text into narrated, word-timed pages."
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.4",    # Google's library for calling Gemini
+    "python-dotenv>=1.2",   # reads the API key from pipeline/.env
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

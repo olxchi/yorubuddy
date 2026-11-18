@@ -1,0 +1,363 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1f2a2e;
+  background: #cde7f0;
+}
+
+/* ---- Reader layout ----
+   Back to front: page-turn zones (z 1), then the text panel (z 2).
+   The picture will sit behind both in Phase 2. */
+
+.reader {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.nav {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  width: 50%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nav[aria-disabled="true"] {
+  cursor: default;
+}
+
+.nav-previous {
+  left: 0;
+}
+
+.nav-next {
+  right: 0;
+}
+
+.nav-arrow {
+  position: absolute;
+  top: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.7);
+  color: #1f2a2e;
+  font-size: 28px;
+  opacity: 0.45;
+  transition: opacity 0.2s;
+}
+
+.nav-previous .nav-arrow {
+  left: 20px;
+}
+
+.nav-next .nav-arrow {
+  right: 20px;
+}
+
+.nav:hover .nav-arrow,
+.nav:focus-visible .nav-arrow {
+  opacity: 1;
+}
+
+.nav:focus-visible {
+  outline: 3px solid #1f6f78;
+  outline-offset: -6px;
+}
+
+.panel {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  bottom: 28px;
+  z-index: 2;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 40px 20px;
+  background: rgb(255 252 245 / 0.95);
+  border-radius: 22px;
+  box-shadow: 0 6px 24px rgb(20 30 35 / 0.16);
+}
+
+.page-text {
+  margin: 0 0 16px;
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 29px;
+  line-height: 1.8;
+}
+
+.panel-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px dashed #d9dedf;
+}
+
+.panel-hint {
+  flex-grow: 1;
+  font-size: 13px;
+  color: #5a6a6e;
+}
+
+/* ---- Translate page ---- */
+
+.translate-button {
+  height: 44px;
+  padding: 0 18px;
+  border: 1px solid #c9d3d6;
+  border-radius: 999px;
+  background: #fff;
+  color: #1f6f78;
+  font: 600 14px system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.translate-button:hover {
+  background: #eef4f5;
+}
+
+.translate-button[aria-pressed="true"] {
+  border-color: #1f6f78;
+  background: #1f6f78;
+  color: #fff;
+}
+
+.translate-button:focus-visible {
+  outline: 3px solid #1f6f78;
+  outline-offset: 2px;
+}
+
+.translation {
+  margin: -4px 0 16px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: #eef4f5;
+}
+
+.translation-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #4a5a5e;
+}
+
+.translation-label .badge {
+  margin-top: 0;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.translation-text {
+  margin: 6px 0 0;
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.page-count {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #eef4f5;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.word {
+  position: relative; /* the popup positions itself against this */
+  display: inline-block;
+  margin-right: 0.26em;
+}
+
+.word-button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0 3px;
+  margin: 0 -3px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.word-button:hover {
+  background: #e4f0f1;
+}
+
+.word-button.open {
+  background: #1f6f78;
+  color: #fff;
+}
+
+/* The other words of the open word's phrase */
+.word-button.in-phrase:not(.open) {
+  text-decoration: underline dotted #1f6f78 3px;
+  text-underline-offset: 7px;
+}
+
+.word-button:focus-visible,
+.popup-say:focus-visible {
+  outline: 3px solid #1f6f78;
+  outline-offset: 2px;
+}
+
+/* ---- Popup ---- */
+
+.popup {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 12px);
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 260px;
+  padding: 14px 16px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgb(20 30 35 / 0.22), 0 1px 3px rgb(20 30 35 / 0.12);
+  font-family: system-ui, sans-serif;
+  line-height: 1.4;
+  text-align: left;
+}
+
+/* The little pointer connecting the popup to its word */
+.popup::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  transform: translateX(-50%);
+  border: 9px solid transparent;
+  border-top-color: #fff;
+}
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.popup-word {
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.popup-say {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid #c9d3d6;
+  border-radius: 50%;
+  background: #fff;
+  color: #1f6f78;
+  cursor: pointer;
+}
+
+.popup-say:disabled {
+  color: #9aa7aa;
+  cursor: not-allowed;
+}
+
+.popup-meaning {
+  font-size: 16px;
+}
+
+.badge {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-dictionary {
+  background: #dcefea;
+  color: #14574f;
+}
+
+.badge-ai {
+  background: #fce7c2;
+  color: #7a4a00;
+}
+
+/* ---- Joined word: its parts ---- */
+
+.popup-parts {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px dashed #d9dedf;
+  font-size: 14px;
+  color: #4a5a5e;
+}
+
+/* One row per part: word | meaning | badge */
+.popup-part {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.popup-part-text {
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1f2a2e;
+}
+
+.popup-part-meaning {
+  font-size: 15px;
+  color: #1f2a2e;
+}
+
+.popup-part .badge {
+  margin-top: 0;
+  font-size: 11px;
+}
+
+.popup-phrase {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px dashed #d9dedf;
+  font-size: 14px;
+  color: #4a5a5e;
+}
+
+.popup-phrase i {
+  font-family: "Noto Serif", Georgia, serif;
+  font-style: italic;
+  color: #1f2a2e;
+}
+
+.popup-phrase-meaning {
+  font-size: 16px;
+  color: #1f2a2e;
+}
