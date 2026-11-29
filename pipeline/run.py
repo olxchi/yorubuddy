@@ -2,7 +2,8 @@
 
 For each story, the stages run in order. Each one reads files and writes one
 JSON file in output/<story-id>/. A stage is skipped when its output is newer
-than everything it reads, so running this again only redoes what changed.
+than everything it reads (and any extra files it makes still exist), so
+running this again only redoes what changed.
 """
 
 import sys
@@ -11,10 +12,12 @@ from functools import cache
 from typing import Callable
 
 import dictionary
+import voice
 from define import DefineError, define_story, summarize
 from fuelix import FuelixError
 from paths import (
     PIPELINE_DIR,
+    audio_dir,
     available_stories,
     info_path,
     load_json,
@@ -31,11 +34,14 @@ class Stage:
     inputs: Callable  # story_id -> the files this stage reads
     output: Callable  # story_id -> the file this stage writes
     build: Callable   # story_id -> the data to write
+    # story_id -> other files the stage makes (e.g. audio). If any is missing,
+    # the stage runs again, even if its output file is newer than its inputs.
+    also_makes: Callable = lambda story_id: []
 
 
-def is_up_to_date(output, inputs):
-    """True if the output exists and is newer than every input."""
-    if not output.exists():
+def is_up_to_date(output, inputs, also_makes=()):
+    """True if the output exists, is newer than every input, and nothing it made is missing."""
+    if not output.exists() or not all(path.exists() for path in also_makes):
         return False
     written = output.stat().st_mtime
     return all(path.stat().st_mtime <= written for path in inputs)
@@ -57,6 +63,12 @@ def load_info(story_id):
 def words_dictionary():
     """Loaded the first time it's needed, then reused for every story."""
     return dictionary.load()
+
+
+@cache
+def story_voice():
+    """The voice model: loaded the first time it's needed, then reused."""
+    return voice.Voice()
 
 
 # ---- Stages ----
@@ -82,6 +94,20 @@ def build_define(story_id):
     return defined
 
 
+def build_voice(story_id):
+    split = load_json(stage_path(story_id, "split"))
+    v = story_voice()
+    return voice.voice_story(split, audio_dir(story_id), v.speak_timed, v.rate)
+
+
+def voice_files(story_id):
+    """The .wav files the voice stage made last time (none if it never ran)."""
+    path = stage_path(story_id, "voice")
+    if not path.exists():
+        return []
+    return [path.parent / p["file"] for p in load_json(path)["pages"]]
+
+
 STAGES = [
     Stage(
         name="split",
@@ -98,7 +124,15 @@ STAGES = [
         output=lambda sid: stage_path(sid, "defined"),
         build=build_define,
     ),
-    # Next: "upload" (step 7, Supabase). Step 6 adds the voice and timing.
+    Stage(
+        name="voice",
+        inputs=lambda sid: [stage_path(sid, "split"), PIPELINE_DIR / "voice.py"],
+        output=lambda sid: stage_path(sid, "voice"),
+        build=build_voice,
+        also_makes=voice_files,  # the audio isn't in git, so a fresh copy remakes it
+    ),
+    # Next: "upload" (step 7, Supabase). Tap-to-hear needs no stage of its own:
+    # the website plays the word's stretch of the page audio (voice.json timings).
 ]
 
 
@@ -114,7 +148,7 @@ def run_story(story_id, stages=STAGES, log=print):
     ran = []
     for stage in stages:
         output = stage.output(story_id)
-        if is_up_to_date(output, stage.inputs(story_id)):
+        if is_up_to_date(output, stage.inputs(story_id), stage.also_makes(story_id)):
             log(f"  {stage.name:<8} up to date, skipped")
             continue
         log(f"  {stage.name:<8} running")

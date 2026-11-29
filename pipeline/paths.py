@@ -3,7 +3,8 @@ Every stage uses these, so the layout is decided in one place:
 
     input/<story-id>/story.txt        the Yoruba text, one blank line between pages
     input/<story-id>/info.json        {"title": ..., "source": ...}
-    output/<story-id>/<stage>.json    what each stage produces (split, defined, ...)
+    output/<story-id>/<stage>.json    what each stage produces (split, defined, voice, ...)
+    output/<story-id>/audio/          one .wav per page (not in git: run.py can remake it)
 """
 
 import json
@@ -24,6 +25,10 @@ def info_path(story_id):
 
 def stage_path(story_id, stage):
     return OUTPUT_DIR / story_id / f"{stage}.json"
+
+
+def audio_dir(story_id):
+    return OUTPUT_DIR / story_id / "audio"
 
 
 def available_stories():

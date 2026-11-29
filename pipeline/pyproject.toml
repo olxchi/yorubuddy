@@ -7,6 +7,11 @@ dependencies = [
     "google-genai>=3.4",    # Google's library for calling Gemini directly (gemini.py, not used now)
     "openai>=3.55",         # talks to Fuel iX, which uses OpenAI's format
     "python-dotenv>=1.2",   # reads the API keys from pipeline/.env
+    # Voice (step 6). Install torch first, the CPU-only build:
+    #   pip install torch --index-url https://download.pytorch.org/whl/cpu
+    "torch>=2.15",          # runs the voice model on this laptop
+    "transformers>=5.23",   # Hugging Face's library: loads facebook/mms-tts-yor
+    "scipy>=1.18",          # saves the audio as .wav files
 ]
 
 [project.optional-dependencies]

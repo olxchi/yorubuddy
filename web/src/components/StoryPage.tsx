@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react"
-import type { Page } from "../types"
+import type { Page, Word } from "../types"
 import { findPhrase } from "../lib/phrases"
 import { WordButton } from "./WordButton"
 import { SourceBadge } from "./SourceBadge"
+import { PlayButton } from "./PlayButton"
 
 type Props = {
   page: Page
@@ -21,6 +22,8 @@ export function StoryPage({ page, pageCount, hasPrevious, hasNext, onPrevious, o
   // Starts hidden on every page (the key in App gives each page a fresh StoryPage),
   // so learners try the Yoruba before peeking.
   const [showTranslation, setShowTranslation] = useState(false)
+  // How far into the page audio we are, or null when it isn't playing.
+  const [playTime, setPlayTime] = useState<number | null>(null)
 
   // While a popup is open, Esc closes it.
   useEffect(() => {
@@ -51,6 +54,7 @@ export function StoryPage({ page, pageCount, hasPrevious, hasNext, onPrevious, o
 
   // Derived from openPosition on every draw, never stored separately.
   const openPhrase = openPosition === null ? null : findPhrase(page, openPosition)
+  const spokenPosition = playTime === null ? null : wordBeingSaid(page.words, playTime)
 
   return (
     <div className="reader">
@@ -86,6 +90,8 @@ export function StoryPage({ page, pageCount, hasPrevious, hasNext, onPrevious, o
                 word={word}
                 isOpen={isOpen}
                 inOpenPhrase={inOpenPhrase}
+                isSpoken={word.position === spokenPosition}
+                pageAudioUrl={page.audioUrl}
                 phrase={isOpen ? openPhrase : null}
                 onToggle={() => toggle(word.position)}
               />
@@ -103,6 +109,8 @@ export function StoryPage({ page, pageCount, hasPrevious, hasNext, onPrevious, o
         )}
 
         <footer className="panel-footer">
+          {/* Only pages that have audio get a play button. */}
+          {page.audioUrl !== null && <PlayButton audioUrl={page.audioUrl} onTime={setPlayTime} />}
           <button
             type="button"
             className="translate-button"
@@ -119,4 +127,15 @@ export function StoryPage({ page, pageCount, hasPrevious, hasNext, onPrevious, o
       </section>
     </div>
   )
+}
+
+// The word to highlight at this moment: the last one that has started.
+// In the short gaps between words the previous word stays lit, so the
+// highlight moves from word to word without flickering off.
+function wordBeingSaid(words: Word[], seconds: number): number | null {
+  let latest: number | null = null
+  for (const word of words) {
+    if (word.start !== null && word.start <= seconds) latest = word.position
+  }
+  return latest
 }

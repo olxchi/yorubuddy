@@ -110,9 +110,10 @@ body {
   color: #5a6a6e;
 }
 
-/* ---- Translate page ---- */
+/* ---- Play page and Translate page buttons ---- */
 
-.translate-button {
+.translate-button,
+.pill-button {
   height: 44px;
   padding: 0 18px;
   border: 1px solid #c9d3d6;
@@ -123,17 +124,20 @@ body {
   cursor: pointer;
 }
 
-.translate-button:hover {
+.translate-button:hover,
+.pill-button:hover {
   background: #eef4f5;
 }
 
-.translate-button[aria-pressed="true"] {
+.translate-button[aria-pressed="true"],
+.pill-button[aria-pressed="true"] {
   border-color: #1f6f78;
   background: #1f6f78;
   color: #fff;
 }
 
-.translate-button:focus-visible {
+.translate-button:focus-visible,
+.pill-button:focus-visible {
   outline: 3px solid #1f6f78;
   outline-offset: 2px;
 }
@@ -200,6 +204,13 @@ body {
 .word-button.open {
   background: #1f6f78;
   color: #fff;
+}
+
+/* The word the page audio is saying right now (Play page).
+   Yellow like a highlighter pen, so it can't be mistaken for the open word. */
+.word-button.spoken:not(.open) {
+  background: #fff0a6;
+  box-shadow: 0 2px 0 #e8c440;
 }
 
 /* The other words of the open word's phrase */

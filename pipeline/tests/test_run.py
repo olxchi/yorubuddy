@@ -31,6 +31,17 @@ def test_input_changed_after_output_is_not_up_to_date(tmp_path):
     assert not is_up_to_date(tmp_path / "out.json", [tmp_path / "in.txt"])
 
 
+def test_missing_extra_file_is_not_up_to_date(tmp_path):
+    # e.g. voice.json is there but the audio isn't (a fresh copy of the repo)
+    touch(tmp_path / "in.txt", 100)
+    touch(tmp_path / "voice.json", 200)
+    touch(tmp_path / "page-01.wav", 200)
+    made = [tmp_path / "page-01.wav", tmp_path / "page-02.wav"]
+    assert not is_up_to_date(tmp_path / "voice.json", [tmp_path / "in.txt"], made)
+    touch(tmp_path / "page-02.wav", 200)
+    assert is_up_to_date(tmp_path / "voice.json", [tmp_path / "in.txt"], made)
+
+
 # ---- run_story ----
 
 

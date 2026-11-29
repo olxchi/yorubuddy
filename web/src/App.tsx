@@ -2,10 +2,14 @@ import { useEffect, useState } from "react"
 import type { Story } from "./types"
 import { loadStory } from "./data/loadStory"
 import { StoryPage } from "./components/StoryPage"
+import { oneSoundAtATime } from "./lib/oneSound"
 
 function App() {
   const [story, setStory] = useState<Story | null>(null)
   const [pageIndex, setPageIndex] = useState(0)
+
+  // Set up once: starting any sound pauses the others.
+  useEffect(() => oneSoundAtATime(), [])
 
   // Load the story once, when the app first appears.
   useEffect(() => {
