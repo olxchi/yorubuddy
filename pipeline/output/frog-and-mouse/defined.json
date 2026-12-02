@@ -1,0 +1,5155 @@
+{
+  "title": "The Frog and the Mouse",
+  "source": "WorldStories",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "Ẹranko asín àti ọ̀pọ̀lọ́ kan wà nígbà kan rí tí wọ́n jẹ́ ọ̀rẹ́ gidi.",
+      "english": {
+        "text": "Once upon a time, there were a shrew and a toad who were true friends.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Ẹranko",
+          "before": "",
+          "after": "",
+          "definition": "wild animal",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ẹranko-yo-noun-T7LisjX5"
+        },
+        {
+          "position": 1,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 2,
+          "text": "àti",
+          "before": "",
+          "after": "",
+          "definition": "and; both",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ati-yo-conj-WfwCncwu"
+        },
+        {
+          "position": 3,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 4,
+          "text": "kan",
+          "before": "",
+          "after": "",
+          "definition": "one",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+        },
+        {
+          "position": 5,
+          "text": "wà",
+          "before": "",
+          "after": "",
+          "definition": "to be (have a location in space)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+        },
+        {
+          "position": 6,
+          "text": "nígbà",
+          "before": "",
+          "after": "",
+          "definition": "at the time",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìgbà",
+              "definition": "time",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 7,
+          "text": "kan",
+          "before": "",
+          "after": "",
+          "definition": "one",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+        },
+        {
+          "position": 8,
+          "text": "rí",
+          "before": "",
+          "after": "",
+          "definition": "already, yet, before",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ri-yo-adv-vPC3MWsE"
+        },
+        {
+          "position": 9,
+          "text": "tí",
+          "before": "",
+          "after": "",
+          "definition": "which, who, that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ti-yo-pron-cP87o~K-"
+        },
+        {
+          "position": 10,
+          "text": "wọ́n",
+          "before": "",
+          "after": "",
+          "definition": "they (third-person plural or honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wọn-yo-pron-Mkk4gLeO"
+        },
+        {
+          "position": 11,
+          "text": "jẹ́",
+          "before": "",
+          "after": "",
+          "definition": "to be",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-jẹ-yo-verb-CvEgfuq9"
+        },
+        {
+          "position": 12,
+          "text": "ọ̀rẹ́",
+          "before": "",
+          "after": "",
+          "definition": "friend",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọrẹ-yo-noun-zeSFN8os"
+        },
+        {
+          "position": 13,
+          "text": "gidi",
+          "before": "",
+          "after": ".",
+          "definition": "true, real",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        }
+      ],
+      "phrases": [
+        {
+          "from": 6,
+          "to": 8,
+          "meaning": "once upon a time",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 2,
+      "text": "Ní gbogbo òwúrọ̀, ọ̀pọ̀lọ́ náà yóò lọ kí asín náà tó ń gbé nínú ihò kan nínú igi.",
+      "english": {
+        "text": "Every morning, the toad would go visit the shrew who lived inside a hole in a tree.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Ní",
+          "before": "",
+          "after": "",
+          "definition": "at, in (used when no movement is implied)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ni-yo-prep-sMSnxPOE"
+        },
+        {
+          "position": 1,
+          "text": "gbogbo",
+          "before": "",
+          "after": "",
+          "definition": "all, everything, everyone",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-gbogbo-yo-noun-Ybzh2Sqn"
+        },
+        {
+          "position": 2,
+          "text": "òwúrọ̀",
+          "before": "",
+          "after": ",",
+          "definition": "alternative form of àwúrọ̀ (“morning, origin, beginning”)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-owurọ-yo-noun-9VpwYpN2"
+        },
+        {
+          "position": 3,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 4,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 5,
+          "text": "yóò",
+          "before": "",
+          "after": "",
+          "definition": "will, shall; marks the intentional aspect, representing an intention to do something. Sometimes described as a marker of future tense or volition.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-yoo-yo-verb-yo:intentional"
+        },
+        {
+          "position": 6,
+          "text": "lọ",
+          "before": "",
+          "after": "",
+          "definition": "to go",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+        },
+        {
+          "position": 7,
+          "text": "kí",
+          "before": "",
+          "after": "",
+          "definition": "to visit",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ki-yo-verb-8iEULMkg"
+        },
+        {
+          "position": 8,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 9,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 10,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "who",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "who",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "he",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 11,
+          "text": "ń",
+          "before": "",
+          "after": "",
+          "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-n-yo-particle-yo:progressive"
+        },
+        {
+          "position": 12,
+          "text": "gbé",
+          "before": "",
+          "after": "",
+          "definition": "to live; to inhabit",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-gbe-yo-verb-uk9kzF44"
+        },
+        {
+          "position": 13,
+          "text": "nínú",
+          "before": "",
+          "after": "",
+          "definition": "inside, within",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ninu-yo-prep-HHuaO-we"
+        },
+        {
+          "position": 14,
+          "text": "ihò",
+          "before": "",
+          "after": "",
+          "definition": "hole",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-iho-yo-noun-Oe5FUZcH"
+        },
+        {
+          "position": 15,
+          "text": "kan",
+          "before": "",
+          "after": "",
+          "definition": "one",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+        },
+        {
+          "position": 16,
+          "text": "nínú",
+          "before": "",
+          "after": "",
+          "definition": "inside, within",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ninu-yo-prep-HHuaO-we"
+        },
+        {
+          "position": 17,
+          "text": "igi",
+          "before": "",
+          "after": ".",
+          "definition": "tree",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-igi-yo-noun-3Jxe24st"
+        }
+      ],
+      "phrases": [],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 3,
+      "text": "Asín náà a máa gbádùn bí ọ̀pọ̀lọ́ náà ṣe ń wá kíi, ṣùgbọ́n asín náà kò mọ̀ pé ó ti ń sú ọ̀pọ̀lọ́ náà nítorí pé òun nìkan ni ó máa ń lọ kí asín náà nígbà gbogbo láì jẹ́ pé asín náà wá kíi padà.",
+      "english": {
+        "text": "The shrew used to enjoy how the toad came to visit him, but the shrew did not know that the toad was growing tired of it, because he was the only one who went to visit the shrew all the time without the shrew ever coming to visit him in return.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 1,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 2,
+          "text": "a",
+          "before": "",
+          "after": "",
+          "definition": "habitual marker (used with máa)",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 3,
+          "text": "máa",
+          "before": "",
+          "after": "",
+          "definition": "habitually / used to",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 4,
+          "text": "gbádùn",
+          "before": "",
+          "after": "",
+          "definition": "to enjoy",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-gbadun-yo-verb-6UtvX9tY"
+        },
+        {
+          "position": 5,
+          "text": "bí",
+          "before": "",
+          "after": "",
+          "definition": "how",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-bi-yo-conj-gESq4fho"
+        },
+        {
+          "position": 6,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 7,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 8,
+          "text": "ṣe",
+          "before": "",
+          "after": "",
+          "definition": "to do",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ṣe-yo-verb-IXZV9I3e"
+        },
+        {
+          "position": 9,
+          "text": "ń",
+          "before": "",
+          "after": "",
+          "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-n-yo-particle-yo:progressive"
+        },
+        {
+          "position": 10,
+          "text": "wá",
+          "before": "",
+          "after": "",
+          "definition": "come",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wa-yo-verb-nBljbd6i"
+        },
+        {
+          "position": 11,
+          "text": "kíi",
+          "before": "",
+          "after": ",",
+          "definition": "visit him",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "kí",
+              "definition": "to visit",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "i",
+              "definition": "him",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 12,
+          "text": "ṣùgbọ́n",
+          "before": "",
+          "after": "",
+          "definition": "but, however",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ṣugbọn-yo-conj-hLMJpaam"
+        },
+        {
+          "position": 13,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 14,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 15,
+          "text": "kò",
+          "before": "",
+          "after": "",
+          "definition": "not (placed before a verb to negate it)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+        },
+        {
+          "position": 16,
+          "text": "mọ̀",
+          "before": "",
+          "after": "",
+          "definition": "to know",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-mọ-yo-verb-Vk7G5aRj"
+        },
+        {
+          "position": 17,
+          "text": "pé",
+          "before": "",
+          "after": "",
+          "definition": "that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+        },
+        {
+          "position": 18,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 19,
+          "text": "ti",
+          "before": "",
+          "after": "",
+          "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ti-yo-particle-yo:relational"
+        },
+        {
+          "position": 20,
+          "text": "ń",
+          "before": "",
+          "after": "",
+          "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-n-yo-particle-yo:progressive"
+        },
+        {
+          "position": 21,
+          "text": "sú",
+          "before": "",
+          "after": "",
+          "definition": "to tire of / to weary",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 22,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 23,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 24,
+          "text": "nítorí",
+          "before": "",
+          "after": "",
+          "definition": "on account of; because of",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-nitori-yo-prep-54C0NpmI"
+        },
+        {
+          "position": 25,
+          "text": "pé",
+          "before": "",
+          "after": "",
+          "definition": "that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+        },
+        {
+          "position": 26,
+          "text": "òun",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (emphatic third-person singular personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+        },
+        {
+          "position": 27,
+          "text": "nìkan",
+          "before": "",
+          "after": "",
+          "definition": "only, alone",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-nikan-yo-adv-SONraMFQ"
+        },
+        {
+          "position": 28,
+          "text": "ni",
+          "before": "",
+          "after": "",
+          "definition": "to be (to have a quality or identification)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ni-yo-verb-2y4cGvZD"
+        },
+        {
+          "position": 29,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 30,
+          "text": "máa",
+          "before": "",
+          "after": "",
+          "definition": "continually / habitually",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 31,
+          "text": "ń",
+          "before": "",
+          "after": "",
+          "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-n-yo-particle-yo:progressive"
+        },
+        {
+          "position": 32,
+          "text": "lọ",
+          "before": "",
+          "after": "",
+          "definition": "to go",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+        },
+        {
+          "position": 33,
+          "text": "kí",
+          "before": "",
+          "after": "",
+          "definition": "to visit",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ki-yo-verb-8iEULMkg"
+        },
+        {
+          "position": 34,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 35,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 36,
+          "text": "nígbà",
+          "before": "",
+          "after": "",
+          "definition": "when / at the time",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìgbà",
+              "definition": "time",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 37,
+          "text": "gbogbo",
+          "before": "",
+          "after": "",
+          "definition": "all, everything, everyone",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-gbogbo-yo-noun-Ybzh2Sqn"
+        },
+        {
+          "position": 38,
+          "text": "láì",
+          "before": "",
+          "after": "",
+          "definition": "without",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "in / with",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "àì",
+              "definition": "without / un-",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 39,
+          "text": "jẹ́",
+          "before": "",
+          "after": "",
+          "definition": "to be",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-jẹ-yo-verb-CvEgfuq9"
+        },
+        {
+          "position": 40,
+          "text": "pé",
+          "before": "",
+          "after": "",
+          "definition": "that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+        },
+        {
+          "position": 41,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 42,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 43,
+          "text": "wá",
+          "before": "",
+          "after": "",
+          "definition": "come",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wa-yo-verb-nBljbd6i"
+        },
+        {
+          "position": 44,
+          "text": "kíi",
+          "before": "",
+          "after": "",
+          "definition": "visit him",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "kí",
+              "definition": "to visit",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "i",
+              "definition": "him",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 45,
+          "text": "padà",
+          "before": "",
+          "after": ".",
+          "definition": "to return to turn back",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pada-yo-verb-pK0YT04k"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 2,
+          "to": 3,
+          "meaning": "used to / would habitually",
+          "source": "ai"
+        },
+        {
+          "from": 5,
+          "to": 8,
+          "meaning": "how / the way that",
+          "source": "ai"
+        },
+        {
+          "from": 24,
+          "to": 25,
+          "meaning": "because",
+          "source": "ai"
+        },
+        {
+          "from": 36,
+          "to": 37,
+          "meaning": "all the time / always",
+          "source": "ai"
+        },
+        {
+          "from": 38,
+          "to": 40,
+          "meaning": "without / unless",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 4,
+      "text": "Asín ọ̀lẹ kékeré náà kò mọ̀ èyí nígbà náà, ṣùgbọ́n díẹ̀díẹ̀, ó ń sọ ara rẹ̀ di ọ̀tá ọ̀rẹ́ rẹ̀ tímọ́tímọ́, ọ̀pọ̀lọ́ náà.",
+      "english": {
+        "text": "The lazy little shrew did not know this at that time, but gradually, he was turning himself into an enemy of his close friend, the frog.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 1,
+          "text": "ọ̀lẹ",
+          "before": "",
+          "after": "",
+          "definition": "lazy",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 2,
+          "text": "kékeré",
+          "before": "",
+          "after": "",
+          "definition": "small, little, young",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG"
+        },
+        {
+          "position": 3,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 4,
+          "text": "kò",
+          "before": "",
+          "after": "",
+          "definition": "not (placed before a verb to negate it)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+        },
+        {
+          "position": 5,
+          "text": "mọ̀",
+          "before": "",
+          "after": "",
+          "definition": "to know",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-mọ-yo-verb-Vk7G5aRj"
+        },
+        {
+          "position": 6,
+          "text": "èyí",
+          "before": "",
+          "after": "",
+          "definition": "this thing/person",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-eyi-yo-pron-LDYLkmvg"
+        },
+        {
+          "position": 7,
+          "text": "nígbà",
+          "before": "",
+          "after": "",
+          "definition": "at the time",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìgbà",
+              "definition": "time",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 8,
+          "text": "náà",
+          "before": "",
+          "after": ",",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 9,
+          "text": "ṣùgbọ́n",
+          "before": "",
+          "after": "",
+          "definition": "but, however",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ṣugbọn-yo-conj-hLMJpaam"
+        },
+        {
+          "position": 10,
+          "text": "díẹ̀díẹ̀",
+          "before": "",
+          "after": ",",
+          "definition": "gradually",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 11,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 12,
+          "text": "ń",
+          "before": "",
+          "after": "",
+          "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-n-yo-particle-yo:progressive"
+        },
+        {
+          "position": 13,
+          "text": "sọ",
+          "before": "",
+          "after": "",
+          "definition": "turning",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 14,
+          "text": "ara",
+          "before": "",
+          "after": "",
+          "definition": "body",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+        },
+        {
+          "position": 15,
+          "text": "rẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 16,
+          "text": "di",
+          "before": "",
+          "after": "",
+          "definition": "to change to something else",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-di-yo-verb-z1VevidF"
+        },
+        {
+          "position": 17,
+          "text": "ọ̀tá",
+          "before": "",
+          "after": "",
+          "definition": "enemy",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọta-yo-noun-ZhDMVSRp"
+        },
+        {
+          "position": 18,
+          "text": "ọ̀rẹ́",
+          "before": "",
+          "after": "",
+          "definition": "friend",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọrẹ-yo-noun-zeSFN8os"
+        },
+        {
+          "position": 19,
+          "text": "rẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 20,
+          "text": "tímọ́tímọ́",
+          "before": "",
+          "after": ",",
+          "definition": "close",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 21,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 22,
+          "text": "náà",
+          "before": "",
+          "after": ".",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 7,
+          "to": 8,
+          "meaning": "at that time",
+          "source": "ai"
+        },
+        {
+          "from": 13,
+          "to": 16,
+          "meaning": "turning itself into",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 5,
+      "text": "Ní ọ̀sán ọjọ́ kan, nígbàtí ó tó àkókò fún ọ̀pọ̀lọ́ náà láti máa lọ sílé, ó pinnu pé ìbáṣọ̀rẹ́ tó pọ̀ sí ẹ̀gbẹ́ kan náà ti sú òun.",
+      "english": {
+        "text": "One afternoon, when it was time for the toad to go home, he decided that this one-sided friendship had grown tiresome to him.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Ní",
+          "before": "",
+          "after": "",
+          "definition": "at, in (used when no movement is implied)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ni-yo-prep-sMSnxPOE"
+        },
+        {
+          "position": 1,
+          "text": "ọ̀sán",
+          "before": "",
+          "after": "",
+          "definition": "midday, afternoon (noon to 4pm)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọsan-yo-noun-Ikk76Tfo"
+        },
+        {
+          "position": 2,
+          "text": "ọjọ́",
+          "before": "",
+          "after": "",
+          "definition": "day",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọjọ-yo-noun-lEwn5bl6"
+        },
+        {
+          "position": 3,
+          "text": "kan",
+          "before": "",
+          "after": ",",
+          "definition": "one",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+        },
+        {
+          "position": 4,
+          "text": "nígbàtí",
+          "before": "",
+          "after": "",
+          "definition": "when",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìgbà",
+              "definition": "time",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 6,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "to reach up to",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-to-yo-verb-j3m1yPtS"
+        },
+        {
+          "position": 7,
+          "text": "àkókò",
+          "before": "",
+          "after": "",
+          "definition": "time, season, occasion, duration",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-akoko-yo-noun--6sEfQ~p"
+        },
+        {
+          "position": 8,
+          "text": "fún",
+          "before": "",
+          "after": "",
+          "definition": "for, on behalf of",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+        },
+        {
+          "position": 9,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 10,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 11,
+          "text": "láti",
+          "before": "",
+          "after": "",
+          "definition": "the infinitive marker for verbs; to",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lati-yo-particle-NioWnJB4"
+        },
+        {
+          "position": 12,
+          "text": "máa",
+          "before": "",
+          "after": "",
+          "definition": "Marks the anticipative aspect with reference to a future, anticipated event.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-maa-yo-particle-yo:anticipative"
+        },
+        {
+          "position": 13,
+          "text": "lọ",
+          "before": "",
+          "after": "",
+          "definition": "to go",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+        },
+        {
+          "position": 14,
+          "text": "sílé",
+          "before": "",
+          "after": ",",
+          "definition": "home",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ilé",
+              "definition": "home",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 15,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 16,
+          "text": "pinnu",
+          "before": "",
+          "after": "",
+          "definition": "to decide, to resolve, to conclude",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pinnu-yo-verb-wPB~JfYs"
+        },
+        {
+          "position": 17,
+          "text": "pé",
+          "before": "",
+          "after": "",
+          "definition": "that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+        },
+        {
+          "position": 18,
+          "text": "ìbáṣọ̀rẹ́",
+          "before": "",
+          "after": "",
+          "definition": "friendship",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 19,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that was",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 20,
+          "text": "pọ̀",
+          "before": "",
+          "after": "",
+          "definition": "to be much; to be plenty",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pọ-yo-verb-eN94M1DS"
+        },
+        {
+          "position": 21,
+          "text": "sí",
+          "before": "",
+          "after": "",
+          "definition": "to, at, toward (used when movement is implied)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-si-yo-prep-aWOju~yQ"
+        },
+        {
+          "position": 22,
+          "text": "ẹ̀gbẹ́",
+          "before": "",
+          "after": "",
+          "definition": "side, edge",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ẹgbẹ-yo-noun-T~4dAuF~"
+        },
+        {
+          "position": 23,
+          "text": "kan",
+          "before": "",
+          "after": "",
+          "definition": "one",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+        },
+        {
+          "position": 24,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 25,
+          "text": "ti",
+          "before": "",
+          "after": "",
+          "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ti-yo-particle-yo:relational"
+        },
+        {
+          "position": 26,
+          "text": "sú",
+          "before": "",
+          "after": "",
+          "definition": "tired out",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 27,
+          "text": "òun",
+          "before": "",
+          "after": ".",
+          "definition": "he/she/it (emphatic third-person singular personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 0,
+          "to": 3,
+          "meaning": "one afternoon",
+          "source": "ai"
+        },
+        {
+          "from": 20,
+          "to": 23,
+          "meaning": "one-sided",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 6,
+      "text": "Nítorí náà, ọ̀pọ̀lọ́ náà so okùn kan mọ́ ẹsẹ̀ ara rẹ̀, ó sì so ìdàkejì okùn náà mọ́ ìrù asín náà láì jẹ́ kó mọ̀.",
+      "english": {
+        "text": "Therefore, the frog tied a rope to its own leg, and it tied the other end of the rope to the shrew's tail without letting it know.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Nítorí",
+          "before": "",
+          "after": "",
+          "definition": "on account of; because of",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-nitori-yo-prep-54C0NpmI"
+        },
+        {
+          "position": 1,
+          "text": "náà",
+          "before": "",
+          "after": ",",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 2,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 3,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 4,
+          "text": "so",
+          "before": "",
+          "after": "",
+          "definition": "tied",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 5,
+          "text": "okùn",
+          "before": "",
+          "after": "",
+          "definition": "string, rope",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+        },
+        {
+          "position": 6,
+          "text": "kan",
+          "before": "",
+          "after": "",
+          "definition": "one",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+        },
+        {
+          "position": 7,
+          "text": "mọ́",
+          "before": "",
+          "after": "",
+          "definition": "to",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 8,
+          "text": "ẹsẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "foot, leg",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ẹsẹ-yo-noun-Xac9Gpm4"
+        },
+        {
+          "position": 9,
+          "text": "ara",
+          "before": "",
+          "after": "",
+          "definition": "body",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+        },
+        {
+          "position": 10,
+          "text": "rẹ̀",
+          "before": "",
+          "after": ",",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 11,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 12,
+          "text": "sì",
+          "before": "",
+          "after": "",
+          "definition": "and",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+        },
+        {
+          "position": 13,
+          "text": "so",
+          "before": "",
+          "after": "",
+          "definition": "tied",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 14,
+          "text": "ìdàkejì",
+          "before": "",
+          "after": "",
+          "definition": "the other end of",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 15,
+          "text": "okùn",
+          "before": "",
+          "after": "",
+          "definition": "string, rope",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+        },
+        {
+          "position": 16,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 17,
+          "text": "mọ́",
+          "before": "",
+          "after": "",
+          "definition": "to",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 18,
+          "text": "ìrù",
+          "before": "",
+          "after": "",
+          "definition": "tail",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-iru-yo-noun-DGL4du8d"
+        },
+        {
+          "position": 19,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 20,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 21,
+          "text": "láì",
+          "before": "",
+          "after": "",
+          "definition": "without",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 22,
+          "text": "jẹ́",
+          "before": "",
+          "after": "",
+          "definition": "to allow",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-jẹ-yo-verb-TjiSwiVQ"
+        },
+        {
+          "position": 23,
+          "text": "kó",
+          "before": "",
+          "after": "",
+          "definition": "it",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "kí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 24,
+          "text": "mọ̀",
+          "before": "",
+          "after": ".",
+          "definition": "to know",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-mọ-yo-verb-Vk7G5aRj"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 0,
+          "to": 1,
+          "meaning": "therefore",
+          "source": "ai"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "meaning": "itself",
+          "source": "ai"
+        },
+        {
+          "from": 21,
+          "to": 24,
+          "meaning": "without letting it know",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 7,
+      "text": "Ọ̀pọ̀lọ́ náà juwọ́ sí asín náà pé ó dàbọ̀, ó sì fò sínú omi tó jìnnà réré tó wà nísàlẹ̀ igi náà.",
+      "english": {
+        "text": "The frog waved goodbye to the shrew and jumped into the deep water below the tree.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 1,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 2,
+          "text": "juwọ́",
+          "before": "",
+          "after": "",
+          "definition": "waved",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ju",
+              "definition": "to wave",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ọwọ́",
+              "definition": "hand",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "text": "sí",
+          "before": "",
+          "after": "",
+          "definition": "to, at, toward (used when movement is implied)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-si-yo-prep-aWOju~yQ"
+        },
+        {
+          "position": 4,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 5,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 6,
+          "text": "pé",
+          "before": "",
+          "after": "",
+          "definition": "that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+        },
+        {
+          "position": 7,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 8,
+          "text": "dàbọ̀",
+          "before": "",
+          "after": ",",
+          "definition": "until return",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 9,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 10,
+          "text": "sì",
+          "before": "",
+          "after": "",
+          "definition": "and",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+        },
+        {
+          "position": 11,
+          "text": "fò",
+          "before": "",
+          "after": "",
+          "definition": "to jump, or leap in an upwards direction",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-fo-yo-verb-WQQiW1~2"
+        },
+        {
+          "position": 12,
+          "text": "sínú",
+          "before": "",
+          "after": "",
+          "definition": "into; in",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-sinu-yo-adv-MStDScHj",
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "inú",
+              "definition": "inside",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 13,
+          "text": "omi",
+          "before": "",
+          "after": "",
+          "definition": "water",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-omi-yo-noun-D0FoSQ44"
+        },
+        {
+          "position": 14,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that was",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 15,
+          "text": "jìnnà",
+          "before": "",
+          "after": "",
+          "definition": "to be far",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-jinna-yo-verb-hsUYe-Of"
+        },
+        {
+          "position": 16,
+          "text": "réré",
+          "before": "",
+          "after": "",
+          "definition": "far off",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 17,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that was",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 18,
+          "text": "wà",
+          "before": "",
+          "after": "",
+          "definition": "to be (have a location in space)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+        },
+        {
+          "position": 19,
+          "text": "nísàlẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "beneath",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìsàlẹ̀",
+              "definition": "bottom",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 20,
+          "text": "igi",
+          "before": "",
+          "after": "",
+          "definition": "tree",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-igi-yo-noun-3Jxe24st"
+        },
+        {
+          "position": 21,
+          "text": "náà",
+          "before": "",
+          "after": ".",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 7,
+          "to": 8,
+          "meaning": "goodbye",
+          "source": "ai"
+        },
+        {
+          "from": 15,
+          "to": 16,
+          "meaning": "far away",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 8,
+      "text": "Lọ́gán, pẹ̀lú ìyàlẹ́nu fún asín náà, okùn náà fa ìrù rẹ̀ lọ́nà tó le ṣinṣin, ó sì wọ́ọ lọ kúrò lábẹ́ ààbò igi rẹ̀ sínú afẹ́fẹ́ tó gbée lọ sínú odò tó wà nísàlẹ̀ náà. Gbosa!",
+      "english": {
+        "text": "Suddenly, to the shrew's surprise, the rope pulled its tail tightly, and it dragged it away from under the shelter of its tree into the air, which carried it into the river below. Splash!",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Lọ́gán",
+          "before": "",
+          "after": ",",
+          "definition": "suddenly",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ọ̀gán",
+              "definition": "instant",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "text": "pẹ̀lú",
+          "before": "",
+          "after": "",
+          "definition": "with; and",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pẹlu-yo-conj-b9iIfinG"
+        },
+        {
+          "position": 2,
+          "text": "ìyàlẹ́nu",
+          "before": "",
+          "after": "",
+          "definition": "surprise",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-iyalẹnu-yo-noun-CDLArfBU"
+        },
+        {
+          "position": 3,
+          "text": "fún",
+          "before": "",
+          "after": "",
+          "definition": "for, on behalf of",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+        },
+        {
+          "position": 4,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 5,
+          "text": "náà",
+          "before": "",
+          "after": ",",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 6,
+          "text": "okùn",
+          "before": "",
+          "after": "",
+          "definition": "string, rope",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+        },
+        {
+          "position": 7,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 8,
+          "text": "fa",
+          "before": "",
+          "after": "",
+          "definition": "to pull",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-fa-yo-verb-OFVmd8R8"
+        },
+        {
+          "position": 9,
+          "text": "ìrù",
+          "before": "",
+          "after": "",
+          "definition": "tail",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-iru-yo-noun-DGL4du8d"
+        },
+        {
+          "position": 10,
+          "text": "rẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 11,
+          "text": "lọ́nà",
+          "before": "",
+          "after": "",
+          "definition": "in a way",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "in",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ọ̀nà",
+              "definition": "way",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 12,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that was",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 13,
+          "text": "le",
+          "before": "",
+          "after": "",
+          "definition": "to be hard in texture, to be difficult",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-le-yo-verb-2oBj8IPs"
+        },
+        {
+          "position": 14,
+          "text": "ṣinṣin",
+          "before": "",
+          "after": ",",
+          "definition": "tightly",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 15,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 16,
+          "text": "sì",
+          "before": "",
+          "after": "",
+          "definition": "and",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+        },
+        {
+          "position": 17,
+          "text": "wọ́ọ",
+          "before": "",
+          "after": "",
+          "definition": "dragged it",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "wọ́",
+              "definition": "drag",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ọ",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 18,
+          "text": "lọ",
+          "before": "",
+          "after": "",
+          "definition": "to go",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+        },
+        {
+          "position": 19,
+          "text": "kúrò",
+          "before": "",
+          "after": "",
+          "definition": "to leave; to go away",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kuro-yo-verb-Hn0lbMX7"
+        },
+        {
+          "position": 20,
+          "text": "lábẹ́",
+          "before": "",
+          "after": "",
+          "definition": "under",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-labẹ-yo-prep-12d0imA3",
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "abẹ́",
+              "definition": "under",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 21,
+          "text": "ààbò",
+          "before": "",
+          "after": "",
+          "definition": "shelter",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 22,
+          "text": "igi",
+          "before": "",
+          "after": "",
+          "definition": "tree",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-igi-yo-noun-3Jxe24st"
+        },
+        {
+          "position": 23,
+          "text": "rẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 24,
+          "text": "sínú",
+          "before": "",
+          "after": "",
+          "definition": "into; in",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-sinu-yo-adv-MStDScHj",
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "inú",
+              "definition": "inside",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 25,
+          "text": "afẹ́fẹ́",
+          "before": "",
+          "after": "",
+          "definition": "air, wind, breeze",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-afẹfẹ-yo-noun-~3ZHPhiY"
+        },
+        {
+          "position": 26,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 27,
+          "text": "gbée",
+          "before": "",
+          "after": "",
+          "definition": "carried it",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "gbé",
+              "definition": "carry",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "e",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 28,
+          "text": "lọ",
+          "before": "",
+          "after": "",
+          "definition": "to go",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+        },
+        {
+          "position": 29,
+          "text": "sínú",
+          "before": "",
+          "after": "",
+          "definition": "into; in",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-sinu-yo-adv-MStDScHj",
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "inú",
+              "definition": "inside",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 30,
+          "text": "odò",
+          "before": "",
+          "after": "",
+          "definition": "river",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-odo-yo-noun-X1qO2PE5"
+        },
+        {
+          "position": 31,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 32,
+          "text": "wà",
+          "before": "",
+          "after": "",
+          "definition": "to be (have a location in space)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+        },
+        {
+          "position": 33,
+          "text": "nísàlẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "below",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìsàlẹ̀",
+              "definition": "bottom",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 34,
+          "text": "náà",
+          "before": "",
+          "after": ".",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 35,
+          "text": "Gbosa",
+          "before": "",
+          "after": "!",
+          "definition": "Splash!",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        }
+      ],
+      "phrases": [
+        {
+          "from": 27,
+          "to": 28,
+          "meaning": "carried it away",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 9,
+      "text": "Asín kékeré aláìgbọ́n náà kò mọ̀ọ́ wẹ̀, bí ó sì ṣe gbìyànjú tó láti tú ìrù ara rẹ̀ sílẹ̀, kò rí okùn náà tú.",
+      "english": {
+        "text": "The foolish little shrew did not know how to swim, and as hard as he tried to free his own tail, he could not untie the rope.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 1,
+          "text": "kékeré",
+          "before": "",
+          "after": "",
+          "definition": "small, little, young",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG"
+        },
+        {
+          "position": 2,
+          "text": "aláìgbọ́n",
+          "before": "",
+          "after": "",
+          "definition": "foolish",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "oní",
+              "definition": "one having",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "àìgbọ́n",
+              "definition": "lack of wisdom",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 4,
+          "text": "kò",
+          "before": "",
+          "after": "",
+          "definition": "not (placed before a verb to negate it)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+        },
+        {
+          "position": 5,
+          "text": "mọ̀ọ́",
+          "before": "",
+          "after": "",
+          "definition": "knew how to",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "mọ̀",
+              "definition": "to know",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ọ́",
+              "definition": "how to",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "text": "wẹ̀",
+          "before": "",
+          "after": ",",
+          "definition": "to swim",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wẹ-yo-verb-cne7kYg8"
+        },
+        {
+          "position": 7,
+          "text": "bí",
+          "before": "",
+          "after": "",
+          "definition": "as",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 8,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 9,
+          "text": "sì",
+          "before": "",
+          "after": "",
+          "definition": "and",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+        },
+        {
+          "position": 10,
+          "text": "ṣe",
+          "before": "",
+          "after": "",
+          "definition": "to do",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ṣe-yo-verb-IXZV9I3e"
+        },
+        {
+          "position": 11,
+          "text": "gbìyànjú",
+          "before": "",
+          "after": "",
+          "definition": "to persevere, to try, to make a serious effort",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-gbiyanju-yo-verb-PmCUUzn2"
+        },
+        {
+          "position": 12,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "much",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 13,
+          "text": "láti",
+          "before": "",
+          "after": "",
+          "definition": "the infinitive marker for verbs; to",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lati-yo-particle-NioWnJB4"
+        },
+        {
+          "position": 14,
+          "text": "tú",
+          "before": "",
+          "after": "",
+          "definition": "untie",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 15,
+          "text": "ìrù",
+          "before": "",
+          "after": "",
+          "definition": "tail",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-iru-yo-noun-DGL4du8d"
+        },
+        {
+          "position": 16,
+          "text": "ara",
+          "before": "",
+          "after": "",
+          "definition": "body",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+        },
+        {
+          "position": 17,
+          "text": "rẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 18,
+          "text": "sílẹ̀",
+          "before": "",
+          "after": ",",
+          "definition": "free",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ilẹ̀",
+              "definition": "ground",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 19,
+          "text": "kò",
+          "before": "",
+          "after": "",
+          "definition": "not (placed before a verb to negate it)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+        },
+        {
+          "position": 20,
+          "text": "rí",
+          "before": "",
+          "after": "",
+          "definition": "managed to",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 21,
+          "text": "okùn",
+          "before": "",
+          "after": "",
+          "definition": "string, rope",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+        },
+        {
+          "position": 22,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 23,
+          "text": "tú",
+          "before": "",
+          "after": ".",
+          "definition": "untie",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        }
+      ],
+      "phrases": [
+        {
+          "from": 16,
+          "to": 17,
+          "meaning": "his own",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 10,
+      "text": "Nígbàtí ó ti lúwẹ̀ẹ́, tó sì ti tiraka títí, asín náà rì sínú omi odò náà.",
+      "english": {
+        "text": "When it had swum and struggled for a long time, the shrew sank into the river water.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Nígbàtí",
+          "before": "",
+          "after": "",
+          "definition": "when",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìgbà",
+              "definition": "time",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 2,
+          "text": "ti",
+          "before": "",
+          "after": "",
+          "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ti-yo-particle-yo:relational"
+        },
+        {
+          "position": 3,
+          "text": "lúwẹ̀ẹ́",
+          "before": "",
+          "after": ",",
+          "definition": "swum",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 4,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that it",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "text": "sì",
+          "before": "",
+          "after": "",
+          "definition": "and",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+        },
+        {
+          "position": 6,
+          "text": "ti",
+          "before": "",
+          "after": "",
+          "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ti-yo-particle-yo:relational"
+        },
+        {
+          "position": 7,
+          "text": "tiraka",
+          "before": "",
+          "after": "",
+          "definition": "struggled",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 8,
+          "text": "títí",
+          "before": "",
+          "after": ",",
+          "definition": "for a long time",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-titi-yo-adv-sbu~-kMM"
+        },
+        {
+          "position": 9,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 10,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 11,
+          "text": "rì",
+          "before": "",
+          "after": "",
+          "definition": "to sink, to drown",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ri-yo-verb-f762r-U9"
+        },
+        {
+          "position": 12,
+          "text": "sínú",
+          "before": "",
+          "after": "",
+          "definition": "into; in",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-sinu-yo-adv-MStDScHj",
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "inú",
+              "definition": "inside",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 13,
+          "text": "omi",
+          "before": "",
+          "after": "",
+          "definition": "water",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-omi-yo-noun-D0FoSQ44"
+        },
+        {
+          "position": 14,
+          "text": "odò",
+          "before": "",
+          "after": "",
+          "definition": "river",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-odo-yo-noun-X1qO2PE5"
+        },
+        {
+          "position": 15,
+          "text": "náà",
+          "before": "",
+          "after": ".",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        }
+      ],
+      "phrases": [],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 11,
+      "text": "‘Èyí yóò kọ́ ọ lọ́gbọ́n láti yéé wò mí bí ọ̀dẹ̀ mọ́, ìwọ ọ̀lẹ asín yìí,’ ni ọ̀pọ̀lọ́ náà ń rò.",
+      "english": {
+        "text": "‘This will teach you a lesson to stop looking at me like a fool, you lazy shrew,’ the toad was thinking.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Èyí",
+          "before": "‘",
+          "after": "",
+          "definition": "this thing/person",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-eyi-yo-pron-LDYLkmvg"
+        },
+        {
+          "position": 1,
+          "text": "yóò",
+          "before": "",
+          "after": "",
+          "definition": "will, shall; marks the intentional aspect, representing an intention to do something. Sometimes described as a marker of future tense or volition.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-yoo-yo-verb-yo:intentional"
+        },
+        {
+          "position": 2,
+          "text": "kọ́",
+          "before": "",
+          "after": "",
+          "definition": "to learn, teach, instruct, acquire",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kọ-yo-verb--ifUuvdL"
+        },
+        {
+          "position": 3,
+          "text": "ọ",
+          "before": "",
+          "after": "",
+          "definition": "you (second-person singular non-honorific object pronoun following a high-tone monosyllabic verb)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọ-yo-pron-jyPyUtaA"
+        },
+        {
+          "position": 4,
+          "text": "lọ́gbọ́n",
+          "before": "",
+          "after": "",
+          "definition": "wisdom",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "in",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ọgbọ́n",
+              "definition": "wisdom",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "text": "láti",
+          "before": "",
+          "after": "",
+          "definition": "the infinitive marker for verbs; to",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lati-yo-particle-NioWnJB4"
+        },
+        {
+          "position": 6,
+          "text": "yéé",
+          "before": "",
+          "after": "",
+          "definition": "stop",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 7,
+          "text": "wò",
+          "before": "",
+          "after": "",
+          "definition": "to look",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wo-yo-verb-p2wgJpFb"
+        },
+        {
+          "position": 8,
+          "text": "mí",
+          "before": "",
+          "after": "",
+          "definition": "me (first-person singular non-honorific object pronoun following a low- or mid-tone monosyllabic verb)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-mi-yo-pron--7efha72"
+        },
+        {
+          "position": 9,
+          "text": "bí",
+          "before": "",
+          "after": "",
+          "definition": "alternative spelling of bíi (“like, as”)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-bi-yo-conj-xVq35VRO"
+        },
+        {
+          "position": 10,
+          "text": "ọ̀dẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "stupid person, idiot",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọdẹ-yo-noun-KGGWSUCC"
+        },
+        {
+          "position": 11,
+          "text": "mọ́",
+          "before": "",
+          "after": ",",
+          "definition": "anymore",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 12,
+          "text": "ìwọ",
+          "before": "",
+          "after": "",
+          "definition": "you (emphatic second-person singular personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-iwọ-yo-pron-7bXPrtOL"
+        },
+        {
+          "position": 13,
+          "text": "ọ̀lẹ",
+          "before": "",
+          "after": "",
+          "definition": "lazy person, laziness, idleness",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọlẹ-yo-noun-ffUryXRH"
+        },
+        {
+          "position": 14,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 15,
+          "text": "yìí",
+          "before": "",
+          "after": ",’",
+          "definition": "this",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-yii-yo-det-HreWAkEe"
+        },
+        {
+          "position": 16,
+          "text": "ni",
+          "before": "",
+          "after": "",
+          "definition": "to be (to have a quality or identification)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ni-yo-verb-2y4cGvZD"
+        },
+        {
+          "position": 17,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 18,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 19,
+          "text": "ń",
+          "before": "",
+          "after": "",
+          "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-n-yo-particle-yo:progressive"
+        },
+        {
+          "position": 20,
+          "text": "rò",
+          "before": "",
+          "after": ".",
+          "definition": "to think",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ro-yo-verb-ci5lfH8k"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 2,
+          "to": 4,
+          "meaning": "teach you a lesson",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 12,
+      "text": "Ṣùgbọ́n ìwà ìbàjẹ́ rẹ̀ kò lọ lásán: lókè lójú ọ̀run jìnnà réré, ẹyẹ àṣá kan rí asín kékeré náà tó léfòó sórí omi nísàlẹ̀.",
+      "english": {
+        "text": "But his wicked deed did not go unpunished: high up in the sky far away, a hawk saw the little shrew floating on top of the water below.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Ṣùgbọ́n",
+          "before": "",
+          "after": "",
+          "definition": "but, however",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ṣugbọn-yo-conj-hLMJpaam"
+        },
+        {
+          "position": 1,
+          "text": "ìwà",
+          "before": "",
+          "after": "",
+          "definition": "character, behavior",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-iwa-yo-noun-HH7RBIaf"
+        },
+        {
+          "position": 2,
+          "text": "ìbàjẹ́",
+          "before": "",
+          "after": "",
+          "definition": "wickedness",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 3,
+          "text": "rẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 4,
+          "text": "kò",
+          "before": "",
+          "after": "",
+          "definition": "not (placed before a verb to negate it)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+        },
+        {
+          "position": 5,
+          "text": "lọ",
+          "before": "",
+          "after": "",
+          "definition": "to go",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+        },
+        {
+          "position": 6,
+          "text": "lásán",
+          "before": "",
+          "after": ":",
+          "definition": "for nothing",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 7,
+          "text": "lókè",
+          "before": "",
+          "after": "",
+          "definition": "at the top; above",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-loke-yo-prep-PprxCdYv",
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "òkè",
+              "definition": "top",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 8,
+          "text": "lójú",
+          "before": "",
+          "after": "",
+          "definition": "in",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ojú",
+              "definition": "surface",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 9,
+          "text": "ọ̀run",
+          "before": "",
+          "after": "",
+          "definition": "sky",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọrun-yo-noun-BfUU-ufK"
+        },
+        {
+          "position": 10,
+          "text": "jìnnà",
+          "before": "",
+          "after": "",
+          "definition": "to be far",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-jinna-yo-verb-hsUYe-Of"
+        },
+        {
+          "position": 11,
+          "text": "réré",
+          "before": "",
+          "after": ",",
+          "definition": "far",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 12,
+          "text": "ẹyẹ",
+          "before": "",
+          "after": "",
+          "definition": "bird",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ẹyẹ-yo-noun-elF57swP"
+        },
+        {
+          "position": 13,
+          "text": "àṣá",
+          "before": "",
+          "after": "",
+          "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+        },
+        {
+          "position": 14,
+          "text": "kan",
+          "before": "",
+          "after": "",
+          "definition": "one",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+        },
+        {
+          "position": 15,
+          "text": "rí",
+          "before": "",
+          "after": "",
+          "definition": "to see, to find",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ri-yo-verb-VTH1XXwJ"
+        },
+        {
+          "position": 16,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 17,
+          "text": "kékeré",
+          "before": "",
+          "after": "",
+          "definition": "small, little, young",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG"
+        },
+        {
+          "position": 18,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 19,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that was",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 20,
+          "text": "léfòó",
+          "before": "",
+          "after": "",
+          "definition": "floating",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 21,
+          "text": "sórí",
+          "before": "",
+          "after": "",
+          "definition": "atop; to the top",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-sori-yo-adv-f4oVJVLW",
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "onto",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "orí",
+              "definition": "top",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 22,
+          "text": "omi",
+          "before": "",
+          "after": "",
+          "definition": "water",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-omi-yo-noun-D0FoSQ44"
+        },
+        {
+          "position": 23,
+          "text": "nísàlẹ̀",
+          "before": "",
+          "after": ".",
+          "definition": "below",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìsàlẹ̀",
+              "definition": "bottom",
+              "definitionSource": "ai"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "from": 1,
+          "to": 2,
+          "meaning": "wickedness",
+          "source": "ai"
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "meaning": "go unpunished",
+          "source": "ai"
+        },
+        {
+          "from": 8,
+          "to": 9,
+          "meaning": "in the sky",
+          "source": "ai"
+        },
+        {
+          "from": 10,
+          "to": 11,
+          "meaning": "far away",
+          "source": "ai"
+        },
+        {
+          "from": 12,
+          "to": 13,
+          "meaning": "hawk",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 13,
+      "text": "Àṣá tí ebi ti pa náà fò wálẹ̀ síbití omi náà wà láti gbé asín kékeré náà jẹ bí oùnjẹ alẹ́.",
+      "english": {
+        "text": "The hungry hawk flew down to where the water was to take the little shrew and eat it for dinner.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Àṣá",
+          "before": "",
+          "after": "",
+          "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+        },
+        {
+          "position": 1,
+          "text": "tí",
+          "before": "",
+          "after": "",
+          "definition": "which, who, that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ti-yo-pron-cP87o~K-"
+        },
+        {
+          "position": 2,
+          "text": "ebi",
+          "before": "",
+          "after": "",
+          "definition": "hunger",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 3,
+          "text": "ti",
+          "before": "",
+          "after": "",
+          "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ti-yo-particle-yo:relational"
+        },
+        {
+          "position": 4,
+          "text": "pa",
+          "before": "",
+          "after": "",
+          "definition": "to kill",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pa-yo-verb-Ps~5DR-I"
+        },
+        {
+          "position": 5,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 6,
+          "text": "fò",
+          "before": "",
+          "after": "",
+          "definition": "to fly",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-fo-yo-verb-VbVz4JiY"
+        },
+        {
+          "position": 7,
+          "text": "wálẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "down",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "wá",
+              "definition": "come",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ilẹ̀",
+              "definition": "ground",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 8,
+          "text": "síbití",
+          "before": "",
+          "after": "",
+          "definition": "to where",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ibi",
+              "definition": "place",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 9,
+          "text": "omi",
+          "before": "",
+          "after": "",
+          "definition": "water",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-omi-yo-noun-D0FoSQ44"
+        },
+        {
+          "position": 10,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 11,
+          "text": "wà",
+          "before": "",
+          "after": "",
+          "definition": "to be (have a location in space)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+        },
+        {
+          "position": 12,
+          "text": "láti",
+          "before": "",
+          "after": "",
+          "definition": "the infinitive marker for verbs; to",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lati-yo-particle-NioWnJB4"
+        },
+        {
+          "position": 13,
+          "text": "gbé",
+          "before": "",
+          "after": "",
+          "definition": "to take; to transport",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-gbe-yo-verb-64NgipkB"
+        },
+        {
+          "position": 14,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 15,
+          "text": "kékeré",
+          "before": "",
+          "after": "",
+          "definition": "small, little, young",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG"
+        },
+        {
+          "position": 16,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 17,
+          "text": "jẹ",
+          "before": "",
+          "after": "",
+          "definition": "to eat, to consume",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-jẹ-yo-verb-SyGD8zoG"
+        },
+        {
+          "position": 18,
+          "text": "bí",
+          "before": "",
+          "after": "",
+          "definition": "alternative spelling of bíi (“like, as”)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-bi-yo-conj-xVq35VRO"
+        },
+        {
+          "position": 19,
+          "text": "oùnjẹ",
+          "before": "",
+          "after": "",
+          "definition": "food",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ounjẹ-yo-noun-wfAmWC~m"
+        },
+        {
+          "position": 20,
+          "text": "alẹ́",
+          "before": "",
+          "after": ".",
+          "definition": "evening, night (7pm to 10pm)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-alẹ-yo-noun-IueUTUNa"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 2,
+          "to": 4,
+          "meaning": "was hungry",
+          "source": "ai"
+        },
+        {
+          "from": 19,
+          "to": 20,
+          "meaning": "dinner",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 14,
+      "text": "Ìgbàtí àṣá náà gbá asín náà mú pẹ̀lú àwọn èékánná ṣọ̀bọ̀lọ̀-ṣọ̀bọ̀lọ̀ ẹsẹ̀ rẹ̀ ni ọ̀pọ̀lọ́ náà tó rántí pé òun ti so ara òun mọ́ asín náà pẹ̀lú okùn.",
+      "english": {
+        "text": "When the hawk grabbed the shrew with its long talons, only then did the toad remember that he had tied himself to the shrew with a rope.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Ìgbàtí",
+          "before": "",
+          "after": "",
+          "definition": "when",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ìgbà",
+              "definition": "time",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "text": "àṣá",
+          "before": "",
+          "after": "",
+          "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+        },
+        {
+          "position": 2,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 3,
+          "text": "gbá",
+          "before": "",
+          "after": "",
+          "definition": "grabbed",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 4,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 5,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 6,
+          "text": "mú",
+          "before": "",
+          "after": "",
+          "definition": "to catch",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-mu-yo-verb-~neHFCn2"
+        },
+        {
+          "position": 7,
+          "text": "pẹ̀lú",
+          "before": "",
+          "after": "",
+          "definition": "with; and",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pẹlu-yo-conj-b9iIfinG"
+        },
+        {
+          "position": 8,
+          "text": "àwọn",
+          "before": "",
+          "after": "",
+          "definition": "Precedes a noun to mark it as plural.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-awọn-yo-particle--7pL~mlv"
+        },
+        {
+          "position": 9,
+          "text": "èékánná",
+          "before": "",
+          "after": "",
+          "definition": "nail (may refer to nails of either the toe or finger), claw",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-eekanna-yo-noun--i6-cGwP"
+        },
+        {
+          "position": 10,
+          "text": "ṣọ̀bọ̀lọ̀-ṣọ̀bọ̀lọ̀",
+          "before": "",
+          "after": "",
+          "definition": "long and dangling",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 11,
+          "text": "ẹsẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "foot, leg",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ẹsẹ-yo-noun-Xac9Gpm4"
+        },
+        {
+          "position": 12,
+          "text": "rẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 13,
+          "text": "ni",
+          "before": "",
+          "after": "",
+          "definition": "to be (to have a quality or identification)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ni-yo-verb-2y4cGvZD"
+        },
+        {
+          "position": 14,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 15,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 16,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "finally",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 17,
+          "text": "rántí",
+          "before": "",
+          "after": "",
+          "definition": "to remember",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ranti-yo-verb-OC7Eux0Z"
+        },
+        {
+          "position": 18,
+          "text": "pé",
+          "before": "",
+          "after": "",
+          "definition": "that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+        },
+        {
+          "position": 19,
+          "text": "òun",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (emphatic third-person singular personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+        },
+        {
+          "position": 20,
+          "text": "ti",
+          "before": "",
+          "after": "",
+          "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ti-yo-particle-yo:relational"
+        },
+        {
+          "position": 21,
+          "text": "so",
+          "before": "",
+          "after": "",
+          "definition": "tied",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 22,
+          "text": "ara",
+          "before": "",
+          "after": "",
+          "definition": "body",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+        },
+        {
+          "position": 23,
+          "text": "òun",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (emphatic third-person singular personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+        },
+        {
+          "position": 24,
+          "text": "mọ́",
+          "before": "",
+          "after": "",
+          "definition": "to",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 25,
+          "text": "asín",
+          "before": "",
+          "after": "",
+          "definition": "shrew; (in particular) Nigerian shrew",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+        },
+        {
+          "position": 26,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 27,
+          "text": "pẹ̀lú",
+          "before": "",
+          "after": "",
+          "definition": "with; and",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pẹlu-yo-conj-b9iIfinG"
+        },
+        {
+          "position": 28,
+          "text": "okùn",
+          "before": "",
+          "after": ".",
+          "definition": "string, rope",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 3,
+          "to": 6,
+          "meaning": "grabbed hold of",
+          "source": "ai"
+        },
+        {
+          "from": 22,
+          "to": 23,
+          "meaning": "himself",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 15,
+      "text": "Òkè, òkè sójú ọ̀run ni ọ̀pọ̀lọ́ náà ń lọ, títí tí àṣá náà fi bà sórí ẹ̀ka tó ga jùlọ lórí igi kan tó wà nítòsí.",
+      "english": {
+        "text": "Up, up into the sky went the frog, until the hawk perched on the highest branch of a tree that was nearby.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Òkè",
+          "before": "",
+          "after": ",",
+          "definition": "up",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 1,
+          "text": "òkè",
+          "before": "",
+          "after": "",
+          "definition": "up",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 2,
+          "text": "sójú",
+          "before": "",
+          "after": "",
+          "definition": "into",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ojú",
+              "definition": "face",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "text": "ọ̀run",
+          "before": "",
+          "after": "",
+          "definition": "sky",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọrun-yo-noun-BfUU-ufK"
+        },
+        {
+          "position": 4,
+          "text": "ni",
+          "before": "",
+          "after": "",
+          "definition": "focus marker",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 5,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 6,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 7,
+          "text": "ń",
+          "before": "",
+          "after": "",
+          "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-n-yo-particle-yo:progressive"
+        },
+        {
+          "position": 8,
+          "text": "lọ",
+          "before": "",
+          "after": ",",
+          "definition": "to go",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+        },
+        {
+          "position": 9,
+          "text": "títí",
+          "before": "",
+          "after": "",
+          "definition": "until",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-titi-yo-adv-LjIA3oS5"
+        },
+        {
+          "position": 10,
+          "text": "tí",
+          "before": "",
+          "after": "",
+          "definition": "which, who, that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ti-yo-pron-cP87o~K-"
+        },
+        {
+          "position": 11,
+          "text": "àṣá",
+          "before": "",
+          "after": "",
+          "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+        },
+        {
+          "position": 12,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 13,
+          "text": "fi",
+          "before": "",
+          "after": "",
+          "definition": "eventually",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 14,
+          "text": "bà",
+          "before": "",
+          "after": "",
+          "definition": "to perch",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ba-yo-verb-55lIxNau"
+        },
+        {
+          "position": 15,
+          "text": "sórí",
+          "before": "",
+          "after": "",
+          "definition": "atop; to the top",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-sori-yo-adv-f4oVJVLW",
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "orí",
+              "definition": "top",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 16,
+          "text": "ẹ̀ka",
+          "before": "",
+          "after": "",
+          "definition": "branch, offshoot",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ẹka-yo-noun-dV-FDcaZ"
+        },
+        {
+          "position": 17,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that was",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 18,
+          "text": "ga",
+          "before": "",
+          "after": "",
+          "definition": "to be tall",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ga-yo-verb-lfyLYT4c"
+        },
+        {
+          "position": 19,
+          "text": "jùlọ",
+          "before": "",
+          "after": "",
+          "definition": "most",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "jù",
+              "definition": "to exceed",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "lọ",
+              "definition": "to go",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 20,
+          "text": "lórí",
+          "before": "",
+          "after": "",
+          "definition": "atop; on top of",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-lori-yo-adv-HZOzZs3E",
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "on",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "orí",
+              "definition": "top",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 21,
+          "text": "igi",
+          "before": "",
+          "after": "",
+          "definition": "tree",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-igi-yo-noun-3Jxe24st"
+        },
+        {
+          "position": 22,
+          "text": "kan",
+          "before": "",
+          "after": "",
+          "definition": "one",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+        },
+        {
+          "position": 23,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that was",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 24,
+          "text": "wà",
+          "before": "",
+          "after": "",
+          "definition": "to be (have a location in space)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+        },
+        {
+          "position": 25,
+          "text": "nítòsí",
+          "before": "",
+          "after": ".",
+          "definition": "nearby",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìtòsí",
+              "definition": "vicinity",
+              "definitionSource": "ai"
+            }
+          ]
+        }
+      ],
+      "phrases": [
+        {
+          "from": 2,
+          "to": 3,
+          "meaning": "into the sky",
+          "source": "ai"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "meaning": "until",
+          "source": "ai"
+        },
+        {
+          "from": 18,
+          "to": 19,
+          "meaning": "highest",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 16,
+      "text": "Ìgbà náà ni ọ̀pọ̀lọ́ náà wá rí àṣìṣe tó wà nínú ìwà rẹ̀. Ní dídẹ pàkúté fún ọ̀rẹ́ rẹ̀, ọ̀pọ̀lọ́ náà dẹ pàkúté fún ara rẹ̀ pẹ̀lú, ó sì yan kádàrá ara tirẹ̀ náà.",
+      "english": {
+        "text": "That was when the toad came to see the mistake in his behavior. In setting a trap for his friend, the toad had set a trap for himself as well, and had decided his own fate too.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Ìgbà",
+          "before": "",
+          "after": "",
+          "definition": "time, occasion, season",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-igba-yo-noun-s4mxjECd"
+        },
+        {
+          "position": 1,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 2,
+          "text": "ni",
+          "before": "",
+          "after": "",
+          "definition": "was (focus marker)",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 3,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 4,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 5,
+          "text": "wá",
+          "before": "",
+          "after": "",
+          "definition": "come",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wa-yo-verb-nBljbd6i"
+        },
+        {
+          "position": 6,
+          "text": "rí",
+          "before": "",
+          "after": "",
+          "definition": "to see, to find",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ri-yo-verb-VTH1XXwJ"
+        },
+        {
+          "position": 7,
+          "text": "àṣìṣe",
+          "before": "",
+          "after": "",
+          "definition": "mistake, error",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 8,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that was",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 9,
+          "text": "wà",
+          "before": "",
+          "after": "",
+          "definition": "to be (have a location in space)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+        },
+        {
+          "position": 10,
+          "text": "nínú",
+          "before": "",
+          "after": "",
+          "definition": "inside, within",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ninu-yo-prep-HHuaO-we",
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "in",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "inú",
+              "definition": "inside",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 11,
+          "text": "ìwà",
+          "before": "",
+          "after": "",
+          "definition": "character, behavior",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-iwa-yo-noun-HH7RBIaf"
+        },
+        {
+          "position": 12,
+          "text": "rẹ̀",
+          "before": "",
+          "after": ".",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 13,
+          "text": "Ní",
+          "before": "",
+          "after": "",
+          "definition": "at, in (used when no movement is implied)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ni-yo-prep-sMSnxPOE"
+        },
+        {
+          "position": 14,
+          "text": "dídẹ",
+          "before": "",
+          "after": "",
+          "definition": "setting (a trap)",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 15,
+          "text": "pàkúté",
+          "before": "",
+          "after": "",
+          "definition": "animal trap, snare",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pakute-yo-noun-N~8GlLtL"
+        },
+        {
+          "position": 16,
+          "text": "fún",
+          "before": "",
+          "after": "",
+          "definition": "for, on behalf of",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+        },
+        {
+          "position": 17,
+          "text": "ọ̀rẹ́",
+          "before": "",
+          "after": "",
+          "definition": "friend",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọrẹ-yo-noun-zeSFN8os"
+        },
+        {
+          "position": 18,
+          "text": "rẹ̀",
+          "before": "",
+          "after": ",",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 19,
+          "text": "ọ̀pọ̀lọ́",
+          "before": "",
+          "after": "",
+          "definition": "toad, frog, known for being inedible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+        },
+        {
+          "position": 20,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 21,
+          "text": "dẹ",
+          "before": "",
+          "after": "",
+          "definition": "to hunt; to set a trap",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-dẹ-yo-verb-vVYafK00"
+        },
+        {
+          "position": 22,
+          "text": "pàkúté",
+          "before": "",
+          "after": "",
+          "definition": "animal trap, snare",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pakute-yo-noun-N~8GlLtL"
+        },
+        {
+          "position": 23,
+          "text": "fún",
+          "before": "",
+          "after": "",
+          "definition": "for, on behalf of",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+        },
+        {
+          "position": 24,
+          "text": "ara",
+          "before": "",
+          "after": "",
+          "definition": "body",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+        },
+        {
+          "position": 25,
+          "text": "rẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        },
+        {
+          "position": 26,
+          "text": "pẹ̀lú",
+          "before": "",
+          "after": ",",
+          "definition": "as well, also",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 27,
+          "text": "ó",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+        },
+        {
+          "position": 28,
+          "text": "sì",
+          "before": "",
+          "after": "",
+          "definition": "and",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+        },
+        {
+          "position": 29,
+          "text": "yan",
+          "before": "",
+          "after": "",
+          "definition": "chose, decided",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 30,
+          "text": "kádàrá",
+          "before": "",
+          "after": "",
+          "definition": "destiny, fate",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kadara-yo-noun-R1PAjHye"
+        },
+        {
+          "position": 31,
+          "text": "ara",
+          "before": "",
+          "after": "",
+          "definition": "body",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+        },
+        {
+          "position": 32,
+          "text": "tirẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "his own",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ti",
+              "definition": "of",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "rẹ̀",
+              "definition": "his",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 33,
+          "text": "náà",
+          "before": "",
+          "after": ".",
+          "definition": "also, too",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-adv-gfFjydy1"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 0,
+          "to": 1,
+          "meaning": "then, at that time",
+          "source": "ai"
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "meaning": "came to see, realized",
+          "source": "ai"
+        },
+        {
+          "from": 14,
+          "to": 15,
+          "meaning": "setting a trap",
+          "source": "ai"
+        },
+        {
+          "from": 21,
+          "to": 22,
+          "meaning": "set a trap",
+          "source": "ai"
+        },
+        {
+          "from": 24,
+          "to": 25,
+          "meaning": "himself",
+          "source": "ai"
+        },
+        {
+          "from": 31,
+          "to": 32,
+          "meaning": "his own self",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 17,
+      "text": "Nísìnyí, àṣá náà yóò jẹ òun náà nítorí ètò ìkà rẹ̀.",
+      "english": {
+        "text": "Now, the hawk would eat him too because of his wicked plan.",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Nísìnyí",
+          "before": "",
+          "after": ",",
+          "definition": "Now",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "at",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìsìnyí",
+              "definition": "now",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "text": "àṣá",
+          "before": "",
+          "after": "",
+          "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+        },
+        {
+          "position": 2,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "of a particular or previously mentioned entity; that, the",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+        },
+        {
+          "position": 3,
+          "text": "yóò",
+          "before": "",
+          "after": "",
+          "definition": "will, shall; marks the intentional aspect, representing an intention to do something. Sometimes described as a marker of future tense or volition.",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-yoo-yo-verb-yo:intentional"
+        },
+        {
+          "position": 4,
+          "text": "jẹ",
+          "before": "",
+          "after": "",
+          "definition": "to eat, to consume",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-jẹ-yo-verb-SyGD8zoG"
+        },
+        {
+          "position": 5,
+          "text": "òun",
+          "before": "",
+          "after": "",
+          "definition": "he/she/it (emphatic third-person singular personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+        },
+        {
+          "position": 6,
+          "text": "náà",
+          "before": "",
+          "after": "",
+          "definition": "also, too",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-naa-yo-adv-gfFjydy1"
+        },
+        {
+          "position": 7,
+          "text": "nítorí",
+          "before": "",
+          "after": "",
+          "definition": "on account of; because of",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-nitori-yo-prep-54C0NpmI"
+        },
+        {
+          "position": 8,
+          "text": "ètò",
+          "before": "",
+          "after": "",
+          "definition": "plan",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 9,
+          "text": "ìkà",
+          "before": "",
+          "after": "",
+          "definition": "wicked",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 10,
+          "text": "rẹ̀",
+          "before": "",
+          "after": ".",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        }
+      ],
+      "phrases": [],
+      "definedBy": "gemini-3.7-flash"
+    },
+    {
+      "pageNumber": 18,
+      "text": "Òwe ilẹ̀ Áfíríkà kan wí pé ... ‘Máṣe gbẹ́ kòtò tó jìnnà púpọ̀ fún ọ̀tá rẹ nítorítí ìwọ fúnraàrẹ pàápàá lè bọ́ sínú rẹ̀.’",
+      "english": {
+        "text": "An African proverb says... ‘Do not dig too deep a pit for your enemy, because you yourself might fall into it.’",
+        "source": "ai"
+      },
+      "words": [
+        {
+          "position": 0,
+          "text": "Òwe",
+          "before": "",
+          "after": "",
+          "definition": "proverb, adage, saying",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-owe-yo-noun-sRKITWSV"
+        },
+        {
+          "position": 1,
+          "text": "ilẹ̀",
+          "before": "",
+          "after": "",
+          "definition": "land, earth, soil",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ilẹ-yo-noun-3j-~5Sdn"
+        },
+        {
+          "position": 2,
+          "text": "Áfíríkà",
+          "before": "",
+          "after": "",
+          "definition": "Africa (the continent south of Europe and between the Atlantic and Indian Oceans)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-Afirika-yo-name-Oq80NWGp"
+        },
+        {
+          "position": 3,
+          "text": "kan",
+          "before": "",
+          "after": "",
+          "definition": "one",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+        },
+        {
+          "position": 4,
+          "text": "wí",
+          "before": "",
+          "after": "",
+          "definition": "to say",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-wi-yo-verb-KlHIAFBs"
+        },
+        {
+          "position": 5,
+          "text": "pé",
+          "before": "",
+          "after": " ...",
+          "definition": "that",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+        },
+        {
+          "position": 6,
+          "text": "Máṣe",
+          "before": "‘",
+          "after": "",
+          "definition": "do not",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "má",
+              "definition": "do not",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ṣe",
+              "definition": "do",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 7,
+          "text": "gbẹ́",
+          "before": "",
+          "after": "",
+          "definition": "to dig; to dig up",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-gbẹ-yo-verb-GZs1ZXrQ"
+        },
+        {
+          "position": 8,
+          "text": "kòtò",
+          "before": "",
+          "after": "",
+          "definition": "pit",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 9,
+          "text": "tó",
+          "before": "",
+          "after": "",
+          "definition": "that is",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ó",
+              "definition": "it",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 10,
+          "text": "jìnnà",
+          "before": "",
+          "after": "",
+          "definition": "to be deep",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 11,
+          "text": "púpọ̀",
+          "before": "",
+          "after": "",
+          "definition": "very much",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-pupọ-yo-adv-lzAcG~yq"
+        },
+        {
+          "position": 12,
+          "text": "fún",
+          "before": "",
+          "after": "",
+          "definition": "for, on behalf of",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+        },
+        {
+          "position": 13,
+          "text": "ọ̀tá",
+          "before": "",
+          "after": "",
+          "definition": "enemy",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-ọta-yo-noun-ZhDMVSRp"
+        },
+        {
+          "position": 14,
+          "text": "rẹ",
+          "before": "",
+          "after": "",
+          "definition": "your (second-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-8myUeo8-"
+        },
+        {
+          "position": 15,
+          "text": "nítorítí",
+          "before": "",
+          "after": "",
+          "definition": "because",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "ní",
+              "definition": "for",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ìtorí",
+              "definition": "reason",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "tí",
+              "definition": "that",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 16,
+          "text": "ìwọ",
+          "before": "",
+          "after": "",
+          "definition": "you (emphatic second-person singular personal pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-iwọ-yo-pron-7bXPrtOL"
+        },
+        {
+          "position": 17,
+          "text": "fúnraàrẹ",
+          "before": "",
+          "after": "",
+          "definition": "yourself",
+          "definitionSource": "ai",
+          "dictionaryId": null,
+          "parts": [
+            {
+              "text": "fún",
+              "definition": "for",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "ara",
+              "definition": "self",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "rẹ",
+              "definition": "your",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 18,
+          "text": "pàápàá",
+          "before": "",
+          "after": "",
+          "definition": "even",
+          "definitionSource": "ai",
+          "dictionaryId": null
+        },
+        {
+          "position": 19,
+          "text": "lè",
+          "before": "",
+          "after": "",
+          "definition": "to be able, can, to be possible",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-le-yo-verb-nYZfFGVO"
+        },
+        {
+          "position": 20,
+          "text": "bọ́",
+          "before": "",
+          "after": "",
+          "definition": "to fall, to drop, to slip off",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-bọ-yo-verb-yh3FeAWn"
+        },
+        {
+          "position": 21,
+          "text": "sínú",
+          "before": "",
+          "after": "",
+          "definition": "into; in",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-sinu-yo-adv-MStDScHj",
+          "parts": [
+            {
+              "text": "sí",
+              "definition": "to",
+              "definitionSource": "ai"
+            },
+            {
+              "text": "inú",
+              "definition": "inside",
+              "definitionSource": "ai"
+            }
+          ]
+        },
+        {
+          "position": 22,
+          "text": "rẹ̀",
+          "before": "",
+          "after": ".’",
+          "definition": "his/her/its (third-person singular possessive pronoun)",
+          "definitionSource": "dictionary",
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+        }
+      ],
+      "phrases": [
+        {
+          "from": 1,
+          "to": 2,
+          "meaning": "Africa",
+          "source": "ai"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "meaning": "says that",
+          "source": "ai"
+        }
+      ],
+      "definedBy": "gemini-3.7-flash"
+    }
+  ]
+}
