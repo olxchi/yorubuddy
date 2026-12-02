@@ -176,8 +176,9 @@ cython_debug/
 # Downloaded dictionaries and datasets (re-download with the pipeline)
 pipeline/data/
 
-# Audio the pipeline makes (run.py remakes it; the real copies go to Supabase in step 7)
+# The original .wav audio the pipeline makes (run.py remakes it). The website's
+# compressed copy, web/public/stories/, IS in git so GitHub Pages can serve it.
 pipeline/output/*/audio/
 pipeline/output/*/audio-trial/
-# The website's preview copy of that audio
-web/public/stories/
+# The pictures the draw stage makes: the same files are copied to web/public/stories/.
+pipeline/output/*/pictures/

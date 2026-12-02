@@ -1,36 +1,31 @@
 import type { Story } from "../types"
-import story from "./frog-and-mouse.json"
-import voice from "./frog-and-mouse.voice.json"
 
 // The one place the app gets story data from.
-// Today: copies of the pipeline's output:
-//   frog-and-mouse.json        <- pipeline/output/frog-and-mouse/defined.json
-//   frog-and-mouse.voice.json  <- pipeline/output/frog-and-mouse/voice.json
-//   public/stories/frog-and-mouse/audio/  <- pipeline/output/frog-and-mouse/audio/
-// The hand-written sample is still in story.json. Step 7: Supabase. Only this file changes.
+// Each story lives in public/stories/<storyId>/, made by the pipeline's
+// publish stage (pipeline/publish.py):
+//   story.json         every page, word, meaning and word timing
+//   audio/page-NN.mp3  each page read aloud
+//   pictures/page-NN.svg  each page's picture
+// The joining of meanings, timings and pictures already happened in the
+// pipeline, so this just fetches the file and finishes the file addresses.
 
-// Where the audio is served from. BASE_URL is "/" now, and "/yorubuddy/" once deployed.
-const storyFolder = `${import.meta.env.BASE_URL}stories/frog-and-mouse/`
+export async function loadStory(storyId: string): Promise<Story> {
+  // BASE_URL is "/" now, and "/yorubuddy/" once deployed on GitHub Pages.
+  const storyFolder = `${import.meta.env.BASE_URL}stories/${storyId}/`
 
-export async function loadStory(): Promise<Story> {
-  // voice.json says which audio file belongs to which page,
-  // and when each word starts and ends in it.
-  const voiceFor = new Map(voice.pages.map((p) => [p.pageNumber, p]))
+  // fetch: download just this story, only when it's needed.
+  const response = await fetch(storyFolder + "story.json")
+  if (!response.ok) {
+    throw new Error(`Couldn't load ${storyId} (${response.status})`)
+  }
+  const story = (await response.json()) as Story
 
-  const pages = story.pages.map((page) => {
-    const pageVoice = voiceFor.get(page.pageNumber)
-    const timeFor = new Map(pageVoice?.words.map((w) => [w.position, w]))
-
-    return {
-      ...page,
-      audioUrl: pageVoice ? storyFolder + pageVoice.file : null,
-      words: page.words.map((word) => ({
-        ...word,
-        start: timeFor.get(word.position)?.start ?? null,
-        end: timeFor.get(word.position)?.end ?? null,
-        objectId: null, // picture objects come in Phase 2
-      })),
-    }
-  })
-  return { ...story, pages } as unknown as Story
+  // story.json says "audio/page-01.mp3", relative to the story's folder.
+  // The audio player (and the picture) need the full address.
+  const pages = story.pages.map((page) => ({
+    ...page,
+    audioUrl: page.audioUrl === null ? null : storyFolder + page.audioUrl,
+    picture: page.picture === null ? null : { ...page.picture, file: storyFolder + page.picture.file },
+  }))
+  return { ...story, pages }
 }

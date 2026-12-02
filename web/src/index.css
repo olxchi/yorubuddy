@@ -6,20 +6,27 @@ body {
 }
 
 /* ---- Reader layout ----
-   Back to front: page-turn zones (z 1), then the text panel (z 2).
-   The picture will sit behind both in Phase 2. */
+   Top to bottom: the picture fills the space above the text panel, and its
+   sky, land and water carry on past its edges to fill the whole screen.
+   Back to front: the page-turn zones (the two halves of the screen), the
+   picture (z 1), the arrows (z 2), the text panel (z 3).
+   The picture only catches taps on its objects; a tap on its sky or ground
+   goes through to the page-turn zone underneath. */
 
 .reader {
   position: relative;
+  display: flex;
+  flex-direction: column;
   min-height: 100vh;
+  min-height: 100dvh; /* phones: the screen without the browser's address bar */
   overflow: hidden;
 }
 
+/* No z-index here on purpose: then the arrows inside can sit above the picture. */
 .nav {
   position: absolute;
   top: 0;
   bottom: 0;
-  z-index: 1;
   width: 50%;
   padding: 0;
   border: 0;
@@ -41,6 +48,7 @@ body {
 
 .nav-arrow {
   position: absolute;
+  z-index: 2;
   top: 30vh;
   display: flex;
   align-items: center;
@@ -73,14 +81,74 @@ body {
   outline-offset: -6px;
 }
 
-.panel {
+/* ---- The picture ---- */
+
+.picture {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 0;
+  min-height: 160px;
+  margin: 16px 0 20px;
+  pointer-events: none; /* taps go through, except on objects (below) */
+}
+
+/* The SVG fills the space and keeps its shape, centred; its background
+   carries on outside it (overflow: visible) to fill the screen. */
+.picture svg {
   position: absolute;
-  left: 48px;
-  right: 48px;
-  bottom: 28px;
-  z-index: 2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.picture .obj {
+  pointer-events: visiblePainted; /* tap anywhere it's drawn */
+  cursor: pointer;
+  outline: none;
+}
+
+/* A rope: only the line itself (and a little either side) is tappable. */
+.picture .obj.thin {
+  pointer-events: visibleStroke;
+}
+
+/* Lit: the object glows (the glow filter is inside each picture). */
+.picture .obj.lit > .move,
+.picture .obj:focus-visible > .move {
+  filter: url(#lit-glow);
+}
+
+/* A big area (the water) shows a dashed outline instead of glowing. */
+.picture .obj.region.lit > .move,
+.picture .obj.region:focus-visible > .move {
+  filter: none;
+}
+
+.picture .obj.region.lit .outline,
+.picture .obj.region:focus-visible .outline {
+  visibility: visible;
+}
+
+/* A name tag (okùn · rope), for objects no word on the page names. */
+.picture .tag {
+  pointer-events: none;
+}
+
+.picture .tag.shown {
+  visibility: visible;
+}
+
+/* ---- The text panel ---- */
+
+.panel {
+  position: relative;
+  z-index: 3;
+  flex: none;
+  box-sizing: border-box;
+  width: calc(100% - 96px);
   max-width: 1100px;
-  margin: 0 auto;
+  margin: 0 auto 28px;
   padding: 30px 40px 20px;
   background: rgb(255 252 245 / 0.95);
   border-radius: 22px;

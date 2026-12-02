@@ -4,6 +4,7 @@ import { findPhrase } from "../lib/phrases"
 import { WordButton } from "./WordButton"
 import { SourceBadge } from "./SourceBadge"
 import { PlayButton } from "./PlayButton"
+import { PagePicture, type MoveRequest } from "./PagePicture"
 
 type Props = {
   page: Page
@@ -14,50 +15,84 @@ type Props = {
   onNext: () => void
 }
 
-// Everything about reading one page: the page-turn zones, the text panel,
-// and which word's popup is open (one number, so only one can ever be open).
-// App decides WHICH page; this component decides what clicks on it mean.
+// Everything about reading one page: the page-turn zones, the picture, the
+// text panel, and which word's popup is open (one number, so only one can ever
+// be open). App decides WHICH page; this component decides what clicks on it mean.
 export function StoryPage({ page, pageCount, hasPrevious, hasNext, onPrevious, onNext }: Props) {
   const [openPosition, setOpenPosition] = useState<number | null>(null)
+  // A picture object that no word on the page names (like the rope), tapped to show its name tag.
+  const [namedObject, setNamedObject] = useState<string | null>(null)
+  // The last word tapped, so the picture can play its move.
+  const [tapped, setTapped] = useState<MoveRequest | null>(null)
   // Starts hidden on every page (the key in App gives each page a fresh StoryPage),
   // so learners try the Yoruba before peeking.
   const [showTranslation, setShowTranslation] = useState(false)
   // How far into the page audio we are, or null when it isn't playing.
   const [playTime, setPlayTime] = useState<number | null>(null)
 
-  // While a popup is open, Esc closes it.
+  const somethingOpen = openPosition !== null || namedObject !== null
+
+  function closeAll() {
+    setOpenPosition(null)
+    setNamedObject(null)
+  }
+
+  // While a popup (or a name tag) is open, Esc closes it.
   useEffect(() => {
-    if (openPosition === null) return
+    if (!somethingOpen) return
 
     function onKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape") setOpenPosition(null)
+      if (event.key === "Escape") {
+        setOpenPosition(null)
+        setNamedObject(null)
+      }
     }
 
     window.addEventListener("keydown", onKeyDown)
     return () => window.removeEventListener("keydown", onKeyDown)
-  }, [openPosition])
+  }, [somethingOpen])
 
   // Same word again closes it; a different word switches to that one.
+  // Opening a word also plays its move in the picture, if it has one.
   function toggle(position: number) {
-    setOpenPosition((current) => (current === position ? null : position))
+    const opening = openPosition !== position
+    setOpenPosition(opening ? position : null)
+    setNamedObject(null)
+    if (opening) setTapped((last) => ({ word: position, count: (last?.count ?? 0) + 1 }))
+  }
+
+  // Tapping an object in the picture does the same as tapping its word.
+  // An object no word names just shows (or hides) its name tag.
+  function pickObject(objectId: string) {
+    const word = page.words.find((w) => w.objectId === objectId)
+    if (word !== undefined) {
+      toggle(word.position)
+    } else {
+      setOpenPosition(null)
+      setNamedObject((current) => (current === objectId ? null : objectId))
+    }
   }
 
   // A side click with a popup open just closes the popup,
   // so dismissing it never turns the page by accident.
   function sideClick(turnPage: () => void) {
-    if (openPosition !== null) {
-      setOpenPosition(null)
+    if (somethingOpen) {
+      closeAll()
     } else {
       turnPage()
     }
   }
 
-  // Derived from openPosition on every draw, never stored separately.
+  // Derived on every draw, never stored separately.
   const openPhrase = openPosition === null ? null : findPhrase(page, openPosition)
   const spokenPosition = playTime === null ? null : wordBeingSaid(page.words, playTime)
+  // The lit object: the open word's, or the name-tag object.
+  const openWord = page.words.find((w) => w.position === openPosition)
+  const litObject = openWord?.objectId ?? namedObject
 
   return (
-    <div className="reader">
+    // The picture's sky colour fills the whole screen, behind everything.
+    <div className="reader" style={page.picture ? { background: page.picture.background } : undefined}>
       <button
         type="button"
         className="nav nav-previous"
@@ -76,6 +111,19 @@ export function StoryPage({ page, pageCount, hasPrevious, hasNext, onPrevious, o
       >
         {hasNext && <span className="nav-arrow" aria-hidden="true">›</span>}
       </button>
+
+      {/* Pages without a picture keep the space, so the text panel stays at the bottom. */}
+      {page.picture ? (
+        <PagePicture
+          picture={page.picture}
+          litObject={litObject}
+          tapped={tapped}
+          spokenWord={spokenPosition}
+          onPick={pickObject}
+        />
+      ) : (
+        <div className="picture" />
+      )}
 
       <section className="panel">
         <p className="page-text" lang="yo">

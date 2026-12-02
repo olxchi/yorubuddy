@@ -4,8 +4,12 @@ import { loadStory } from "./data/loadStory"
 import { StoryPage } from "./components/StoryPage"
 import { oneSoundAtATime } from "./lib/oneSound"
 
+// Only one story so far. A list of stories comes when there's a second.
+const STORY_ID = "frog-and-mouse"
+
 function App() {
   const [story, setStory] = useState<Story | null>(null)
+  const [loadFailed, setLoadFailed] = useState(false)
   const [pageIndex, setPageIndex] = useState(0)
 
   // Set up once: starting any sound pauses the others.
@@ -13,7 +17,9 @@ function App() {
 
   // Load the story once, when the app first appears.
   useEffect(() => {
-    loadStory().then(setStory)
+    loadStory(STORY_ID)
+      .then(setStory)
+      .catch(() => setLoadFailed(true))
   }, [])
 
   // ← → turn pages anywhere in the app.
@@ -29,6 +35,10 @@ function App() {
     window.addEventListener("keydown", onKeyDown)
     return () => window.removeEventListener("keydown", onKeyDown)
   }, [story])
+
+  if (loadFailed) {
+    return <p>Couldn't load the story. Check your connection and refresh the page.</p>
+  }
 
   if (story === null) {
     return <p>Loading…</p>

@@ -12,6 +12,7 @@ dependencies = [
     "torch>=2.15",          # runs the voice model on this laptop
     "transformers>=5.23",   # Hugging Face's library: loads facebook/mms-tts-yor
     "scipy>=1.18",          # saves the audio as .wav files
+    "soundfile>=0.14",      # compresses it to .mp3 for the website (publish.py)
 ]
 
 [project.optional-dependencies]

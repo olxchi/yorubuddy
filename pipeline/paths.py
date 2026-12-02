@@ -3,8 +3,13 @@ Every stage uses these, so the layout is decided in one place:
 
     input/<story-id>/story.txt        the Yoruba text, one blank line between pages
     input/<story-id>/info.json        {"title": ..., "source": ...}
+    input/<story-id>/scenes.py        what is in each page's picture (optional)
     output/<story-id>/<stage>.json    what each stage produces (split, defined, voice, ...)
     output/<story-id>/audio/          one .wav per page (not in git: run.py can remake it)
+    output/<story-id>/pictures/       one .svg per page that has a scene
+
+    ../web/public/stories/<story-id>/ the website's copy: story.json, audio/*.mp3 and
+                                      pictures/*.svg (in git)
 """
 
 import json
@@ -13,6 +18,8 @@ from pathlib import Path
 PIPELINE_DIR = Path(__file__).parent
 INPUT_DIR = PIPELINE_DIR / "input"
 OUTPUT_DIR = PIPELINE_DIR / "output"
+REPO_DIR = PIPELINE_DIR.parent
+SITE_STORIES_DIR = REPO_DIR / "web" / "public" / "stories"
 
 
 def story_text_path(story_id):
@@ -23,12 +30,21 @@ def info_path(story_id):
     return INPUT_DIR / story_id / "info.json"
 
 
+def scenes_path(story_id):
+    return INPUT_DIR / story_id / "scenes.py"
+
+
 def stage_path(story_id, stage):
     return OUTPUT_DIR / story_id / f"{stage}.json"
 
 
 def audio_dir(story_id):
     return OUTPUT_DIR / story_id / "audio"
+
+
+def site_dir(story_id):
+    """The story's folder in the website, served as /stories/<story-id>/."""
+    return SITE_STORIES_DIR / story_id
 
 
 def available_stories():

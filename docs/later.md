@@ -14,7 +14,16 @@ Things we decided not to do yet, so they don't get lost.
   - Phrase playback: a 🔊 next to "Part of nígbà kan rí" in the popup that plays the whole phrase (first word's start to last word's end).
 - **A woman's voice.** `facebook/mms-tts-yor` has one male voice. Tried `Shinzmann/soro-tts-yor` (2026-11-18): worse, and also male. Untested: `abiodun-longe/asa-tts-yor` (8 speakers, author says it sounds unnatural), or raising the pitch of the current voice.
 
-- **Compress the audio before upload (step 7).** WAV is uncompressed: the story's page audio is 4.8 MB. MP3 or Opus is about 10× smaller.
+## Phones
+
+For now Ìtàn is made for a computer screen (decided 2026-12-02); the site doesn't mention it. The page 7 test on a phone-sized screen (390 × 844) showed:
+
+- **The pictures are small.** The picture keeps its wide shape, so on a phone it's only about 160px tall, and the shrew is about 30px wide: hard to tap with a finger. Ideas:
+  - Each scene names its "important area"; on phones the picture zooms into it.
+  - Make tap areas bigger than the drawings themselves.
+- **The text panel takes up most of the screen.** The large text and wide margins were there before the pictures. A phone layout for the panel (smaller text, narrower margins) would give the picture more room.
+
+This is the plan's FR8 ("work on both a phone and a computer"): still wanted, just not yet.
 
 ## Definitions
 

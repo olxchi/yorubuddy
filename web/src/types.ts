@@ -37,9 +37,51 @@ export type Translation = {
 export type Page = {
   pageNumber: number
   audioUrl: string | null
+  picture: Picture | null // null: this page has no picture yet
   english: Translation
   words: Word[]
   phrases: Phrase[]
+}
+
+// A page's picture: an SVG file drawn by the pipeline, plus what's tappable in it
+// and what moves. Which word lights which object is on the word (Word.objectId).
+export type Picture = {
+  file: string // the SVG; each tappable object in it is marked data-object="<id>"
+  background: string // the colour behind everything (the sky), for the edges of the screen
+  objects: PictureObject[]
+  moves: Move[]
+}
+
+export type PictureObject = {
+  id: string
+  label: string // what it is, in English, for screen readers
+  kind: "obj" | "thin" | "region" // a thing / a line like a rope / a big area like water
+  name: { text: string; meaning: string } | null // its tag, for things no word on the page names
+}
+
+// When the word at `word` is read aloud or tapped, these objects move together.
+export type Move = {
+  word: number
+  tracks: Track[]
+}
+
+// One object's part of a move: where it is at moments from the start (at 0) to the end (at 1).
+export type Track = {
+  object: string
+  seconds: number
+  easing: "linear" | "ease-in" | "ease-out" | "ease-in-out" // how it speeds up and slows down
+  pivot: [number, number] // the point it turns and grows around, in its own box
+  frames: MoveFrame[]
+}
+
+export type MoveFrame = {
+  at: number // 0 = the start of the move, 1 = the end
+  x?: number // how far it has moved, in picture units
+  y?: number
+  rotate?: number // degrees, clockwise
+  scale?: number // 1 = normal size
+  opacity?: number // 1 = solid
+  path?: string // a line's new shape (a rope being pulled)
 }
 
 export type Story = {

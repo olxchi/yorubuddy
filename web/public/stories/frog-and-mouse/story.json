@@ -17,7 +17,10 @@
           "after": "",
           "definition": "wild animal",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ẹranko-yo-noun-T7LisjX5"
+          "dictionaryId": "en-ẹranko-yo-noun-T7LisjX5",
+          "start": 0.016,
+          "end": 0.4,
+          "objectId": null
         },
         {
           "position": 1,
@@ -26,7 +29,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 0.528,
+          "end": 0.928,
+          "objectId": null
         },
         {
           "position": 2,
@@ -35,7 +41,10 @@
           "after": "",
           "definition": "and; both",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ati-yo-conj-WfwCncwu"
+          "dictionaryId": "en-ati-yo-conj-WfwCncwu",
+          "start": 1.088,
+          "end": 1.232,
+          "objectId": null
         },
         {
           "position": 3,
@@ -44,7 +53,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 1.28,
+          "end": 1.568,
+          "objectId": null
         },
         {
           "position": 4,
@@ -53,7 +65,10 @@
           "after": "",
           "definition": "one",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA",
+          "start": 1.616,
+          "end": 1.776,
+          "objectId": null
         },
         {
           "position": 5,
@@ -62,7 +77,10 @@
           "after": "",
           "definition": "to be (have a location in space)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH",
+          "start": 1.856,
+          "end": 2.128,
+          "objectId": null
         },
         {
           "position": 6,
@@ -83,7 +101,10 @@
               "definition": "time",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.592,
+          "end": 2.848,
+          "objectId": null
         },
         {
           "position": 7,
@@ -92,7 +113,10 @@
           "after": "",
           "definition": "one",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA",
+          "start": 2.896,
+          "end": 3.024,
+          "objectId": null
         },
         {
           "position": 8,
@@ -101,7 +125,10 @@
           "after": "",
           "definition": "already, yet, before",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ri-yo-adv-vPC3MWsE"
+          "dictionaryId": "en-ri-yo-adv-vPC3MWsE",
+          "start": 3.088,
+          "end": 3.408,
+          "objectId": null
         },
         {
           "position": 9,
@@ -110,7 +137,10 @@
           "after": "",
           "definition": "which, who, that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ti-yo-pron-cP87o~K-"
+          "dictionaryId": "en-ti-yo-pron-cP87o~K-",
+          "start": 3.84,
+          "end": 3.904,
+          "objectId": null
         },
         {
           "position": 10,
@@ -119,7 +149,10 @@
           "after": "",
           "definition": "they (third-person plural or honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wọn-yo-pron-Mkk4gLeO"
+          "dictionaryId": "en-wọn-yo-pron-Mkk4gLeO",
+          "start": 3.968,
+          "end": 4.112,
+          "objectId": null
         },
         {
           "position": 11,
@@ -128,7 +161,10 @@
           "after": "",
           "definition": "to be",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-jẹ-yo-verb-CvEgfuq9"
+          "dictionaryId": "en-jẹ-yo-verb-CvEgfuq9",
+          "start": 4.192,
+          "end": 4.368,
+          "objectId": null
         },
         {
           "position": 12,
@@ -137,7 +173,10 @@
           "after": "",
           "definition": "friend",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọrẹ-yo-noun-zeSFN8os"
+          "dictionaryId": "en-ọrẹ-yo-noun-zeSFN8os",
+          "start": 4.432,
+          "end": 4.608,
+          "objectId": null
         },
         {
           "position": 13,
@@ -146,7 +185,10 @@
           "after": ".",
           "definition": "true, real",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 4.656,
+          "end": 5.104,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -157,7 +199,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-01.mp3",
+      "picture": null
     },
     {
       "pageNumber": 2,
@@ -174,7 +218,10 @@
           "after": "",
           "definition": "at, in (used when no movement is implied)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ni-yo-prep-sMSnxPOE"
+          "dictionaryId": "en-ni-yo-prep-sMSnxPOE",
+          "start": 0.016,
+          "end": 0.176,
+          "objectId": null
         },
         {
           "position": 1,
@@ -183,7 +230,10 @@
           "after": "",
           "definition": "all, everything, everyone",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-gbogbo-yo-noun-Ybzh2Sqn"
+          "dictionaryId": "en-gbogbo-yo-noun-Ybzh2Sqn",
+          "start": 0.224,
+          "end": 0.464,
+          "objectId": null
         },
         {
           "position": 2,
@@ -192,7 +242,10 @@
           "after": ",",
           "definition": "alternative form of àwúrọ̀ (“morning, origin, beginning”)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-owurọ-yo-noun-9VpwYpN2"
+          "dictionaryId": "en-owurọ-yo-noun-9VpwYpN2",
+          "start": 0.512,
+          "end": 0.848,
+          "objectId": null
         },
         {
           "position": 3,
@@ -201,7 +254,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 0.896,
+          "end": 1.216,
+          "objectId": null
         },
         {
           "position": 4,
@@ -210,7 +266,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 1.328,
+          "end": 1.664,
+          "objectId": null
         },
         {
           "position": 5,
@@ -219,7 +278,10 @@
           "after": "",
           "definition": "will, shall; marks the intentional aspect, representing an intention to do something. Sometimes described as a marker of future tense or volition.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-yoo-yo-verb-yo:intentional"
+          "dictionaryId": "en-yoo-yo-verb-yo:intentional",
+          "start": 2.304,
+          "end": 2.432,
+          "objectId": null
         },
         {
           "position": 6,
@@ -228,7 +290,10 @@
           "after": "",
           "definition": "to go",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR",
+          "start": 2.576,
+          "end": 2.864,
+          "objectId": null
         },
         {
           "position": 7,
@@ -237,7 +302,10 @@
           "after": "",
           "definition": "to visit",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ki-yo-verb-8iEULMkg"
+          "dictionaryId": "en-ki-yo-verb-8iEULMkg",
+          "start": 3.04,
+          "end": 3.12,
+          "objectId": null
         },
         {
           "position": 8,
@@ -246,7 +314,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 3.216,
+          "end": 3.44,
+          "objectId": null
         },
         {
           "position": 9,
@@ -255,7 +326,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 3.536,
+          "end": 3.856,
+          "objectId": null
         },
         {
           "position": 10,
@@ -276,7 +350,10 @@
               "definition": "he",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 4.256,
+          "end": 4.32,
+          "objectId": null
         },
         {
           "position": 11,
@@ -285,7 +362,10 @@
           "after": "",
           "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-n-yo-particle-yo:progressive"
+          "dictionaryId": "en-n-yo-particle-yo:progressive",
+          "start": 4.4,
+          "end": 4.416,
+          "objectId": null
         },
         {
           "position": 12,
@@ -294,7 +374,10 @@
           "after": "",
           "definition": "to live; to inhabit",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-gbe-yo-verb-uk9kzF44"
+          "dictionaryId": "en-gbe-yo-verb-uk9kzF44",
+          "start": 4.512,
+          "end": 4.624,
+          "objectId": null
         },
         {
           "position": 13,
@@ -303,7 +386,10 @@
           "after": "",
           "definition": "inside, within",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ninu-yo-prep-HHuaO-we"
+          "dictionaryId": "en-ninu-yo-prep-HHuaO-we",
+          "start": 4.688,
+          "end": 4.864,
+          "objectId": null
         },
         {
           "position": 14,
@@ -312,7 +398,10 @@
           "after": "",
           "definition": "hole",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-iho-yo-noun-Oe5FUZcH"
+          "dictionaryId": "en-iho-yo-noun-Oe5FUZcH",
+          "start": 4.944,
+          "end": 5.072,
+          "objectId": null
         },
         {
           "position": 15,
@@ -321,7 +410,10 @@
           "after": "",
           "definition": "one",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA",
+          "start": 5.168,
+          "end": 5.264,
+          "objectId": null
         },
         {
           "position": 16,
@@ -330,7 +422,10 @@
           "after": "",
           "definition": "inside, within",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ninu-yo-prep-HHuaO-we"
+          "dictionaryId": "en-ninu-yo-prep-HHuaO-we",
+          "start": 5.312,
+          "end": 5.472,
+          "objectId": null
         },
         {
           "position": 17,
@@ -339,11 +434,16 @@
           "after": ".",
           "definition": "tree",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-igi-yo-noun-3Jxe24st"
+          "dictionaryId": "en-igi-yo-noun-3Jxe24st",
+          "start": 5.536,
+          "end": 5.968,
+          "objectId": null
         }
       ],
       "phrases": [],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-02.mp3",
+      "picture": null
     },
     {
       "pageNumber": 3,
@@ -360,7 +460,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 0.016,
+          "end": 0.256,
+          "objectId": null
         },
         {
           "position": 1,
@@ -369,7 +472,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 0.384,
+          "end": 0.592,
+          "objectId": null
         },
         {
           "position": 2,
@@ -378,7 +484,10 @@
           "after": "",
           "definition": "habitual marker (used with máa)",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.656,
+          "end": 0.688,
+          "objectId": null
         },
         {
           "position": 3,
@@ -387,7 +496,10 @@
           "after": "",
           "definition": "habitually / used to",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.752,
+          "end": 0.848,
+          "objectId": null
         },
         {
           "position": 4,
@@ -396,7 +508,10 @@
           "after": "",
           "definition": "to enjoy",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-gbadun-yo-verb-6UtvX9tY"
+          "dictionaryId": "en-gbadun-yo-verb-6UtvX9tY",
+          "start": 0.96,
+          "end": 1.424,
+          "objectId": null
         },
         {
           "position": 5,
@@ -405,7 +520,10 @@
           "after": "",
           "definition": "how",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-bi-yo-conj-gESq4fho"
+          "dictionaryId": "en-bi-yo-conj-gESq4fho",
+          "start": 1.472,
+          "end": 1.568,
+          "objectId": null
         },
         {
           "position": 6,
@@ -414,7 +532,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 1.632,
+          "end": 2.0,
+          "objectId": null
         },
         {
           "position": 7,
@@ -423,7 +544,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 2.064,
+          "end": 2.288,
+          "objectId": null
         },
         {
           "position": 8,
@@ -432,7 +556,10 @@
           "after": "",
           "definition": "to do",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ṣe-yo-verb-IXZV9I3e"
+          "dictionaryId": "en-ṣe-yo-verb-IXZV9I3e",
+          "start": 2.352,
+          "end": 2.464,
+          "objectId": null
         },
         {
           "position": 9,
@@ -441,7 +568,10 @@
           "after": "",
           "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-n-yo-particle-yo:progressive"
+          "dictionaryId": "en-n-yo-particle-yo:progressive",
+          "start": 2.544,
+          "end": 2.576,
+          "objectId": null
         },
         {
           "position": 10,
@@ -450,7 +580,10 @@
           "after": "",
           "definition": "come",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wa-yo-verb-nBljbd6i"
+          "dictionaryId": "en-wa-yo-verb-nBljbd6i",
+          "start": 2.656,
+          "end": 2.736,
+          "objectId": null
         },
         {
           "position": 11,
@@ -471,7 +604,10 @@
               "definition": "him",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.784,
+          "end": 3.136,
+          "objectId": null
         },
         {
           "position": 12,
@@ -480,7 +616,10 @@
           "after": "",
           "definition": "but, however",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ṣugbọn-yo-conj-hLMJpaam"
+          "dictionaryId": "en-ṣugbọn-yo-conj-hLMJpaam",
+          "start": 3.504,
+          "end": 3.808,
+          "objectId": null
         },
         {
           "position": 13,
@@ -489,7 +628,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 3.856,
+          "end": 4.016,
+          "objectId": null
         },
         {
           "position": 14,
@@ -498,7 +640,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 4.096,
+          "end": 4.4,
+          "objectId": null
         },
         {
           "position": 15,
@@ -507,7 +652,10 @@
           "after": "",
           "definition": "not (placed before a verb to negate it)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt",
+          "start": 4.512,
+          "end": 4.576,
+          "objectId": null
         },
         {
           "position": 16,
@@ -516,7 +664,10 @@
           "after": "",
           "definition": "to know",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-mọ-yo-verb-Vk7G5aRj"
+          "dictionaryId": "en-mọ-yo-verb-Vk7G5aRj",
+          "start": 4.656,
+          "end": 4.784,
+          "objectId": null
         },
         {
           "position": 17,
@@ -525,7 +676,10 @@
           "after": "",
           "definition": "that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0",
+          "start": 4.896,
+          "end": 5.168,
+          "objectId": null
         },
         {
           "position": 18,
@@ -534,7 +688,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 5.232,
+          "end": 5.312,
+          "objectId": null
         },
         {
           "position": 19,
@@ -543,7 +700,10 @@
           "after": "",
           "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ti-yo-particle-yo:relational"
+          "dictionaryId": "en-ti-yo-particle-yo:relational",
+          "start": 5.392,
+          "end": 5.456,
+          "objectId": null
         },
         {
           "position": 20,
@@ -552,7 +712,10 @@
           "after": "",
           "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-n-yo-particle-yo:progressive"
+          "dictionaryId": "en-n-yo-particle-yo:progressive",
+          "start": 5.536,
+          "end": 5.552,
+          "objectId": null
         },
         {
           "position": 21,
@@ -561,7 +724,10 @@
           "after": "",
           "definition": "to tire of / to weary",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 5.664,
+          "end": 6.048,
+          "objectId": null
         },
         {
           "position": 22,
@@ -570,7 +736,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 6.176,
+          "end": 6.496,
+          "objectId": null
         },
         {
           "position": 23,
@@ -579,7 +748,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 6.608,
+          "end": 6.928,
+          "objectId": null
         },
         {
           "position": 24,
@@ -588,7 +760,10 @@
           "after": "",
           "definition": "on account of; because of",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-nitori-yo-prep-54C0NpmI"
+          "dictionaryId": "en-nitori-yo-prep-54C0NpmI",
+          "start": 7.552,
+          "end": 7.808,
+          "objectId": null
         },
         {
           "position": 25,
@@ -597,7 +772,10 @@
           "after": "",
           "definition": "that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0",
+          "start": 7.92,
+          "end": 8.224,
+          "objectId": null
         },
         {
           "position": 26,
@@ -606,7 +784,10 @@
           "after": "",
           "definition": "he/she/it (emphatic third-person singular personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa",
+          "start": 8.336,
+          "end": 8.48,
+          "objectId": null
         },
         {
           "position": 27,
@@ -615,7 +796,10 @@
           "after": "",
           "definition": "only, alone",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-nikan-yo-adv-SONraMFQ"
+          "dictionaryId": "en-nikan-yo-adv-SONraMFQ",
+          "start": 8.56,
+          "end": 8.8,
+          "objectId": null
         },
         {
           "position": 28,
@@ -624,7 +808,10 @@
           "after": "",
           "definition": "to be (to have a quality or identification)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ni-yo-verb-2y4cGvZD"
+          "dictionaryId": "en-ni-yo-verb-2y4cGvZD",
+          "start": 8.864,
+          "end": 9.12,
+          "objectId": null
         },
         {
           "position": 29,
@@ -633,7 +820,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 9.248,
+          "end": 9.28,
+          "objectId": null
         },
         {
           "position": 30,
@@ -642,7 +832,10 @@
           "after": "",
           "definition": "continually / habitually",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 9.36,
+          "end": 9.472,
+          "objectId": null
         },
         {
           "position": 31,
@@ -651,7 +844,10 @@
           "after": "",
           "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-n-yo-particle-yo:progressive"
+          "dictionaryId": "en-n-yo-particle-yo:progressive",
+          "start": 9.52,
+          "end": 9.536,
+          "objectId": null
         },
         {
           "position": 32,
@@ -660,7 +856,10 @@
           "after": "",
           "definition": "to go",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR",
+          "start": 9.632,
+          "end": 9.952,
+          "objectId": null
         },
         {
           "position": 33,
@@ -669,7 +868,10 @@
           "after": "",
           "definition": "to visit",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ki-yo-verb-8iEULMkg"
+          "dictionaryId": "en-ki-yo-verb-8iEULMkg",
+          "start": 10.144,
+          "end": 10.304,
+          "objectId": null
         },
         {
           "position": 34,
@@ -678,7 +880,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 10.416,
+          "end": 10.608,
+          "objectId": null
         },
         {
           "position": 35,
@@ -687,7 +892,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 10.688,
+          "end": 10.976,
+          "objectId": null
         },
         {
           "position": 36,
@@ -708,7 +916,10 @@
               "definition": "time",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 11.12,
+          "end": 11.28,
+          "objectId": null
         },
         {
           "position": 37,
@@ -717,7 +928,10 @@
           "after": "",
           "definition": "all, everything, everyone",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-gbogbo-yo-noun-Ybzh2Sqn"
+          "dictionaryId": "en-gbogbo-yo-noun-Ybzh2Sqn",
+          "start": 11.328,
+          "end": 11.792,
+          "objectId": null
         },
         {
           "position": 38,
@@ -738,7 +952,10 @@
               "definition": "without / un-",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 12.0,
+          "end": 12.128,
+          "objectId": null
         },
         {
           "position": 39,
@@ -747,7 +964,10 @@
           "after": "",
           "definition": "to be",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-jẹ-yo-verb-CvEgfuq9"
+          "dictionaryId": "en-jẹ-yo-verb-CvEgfuq9",
+          "start": 12.208,
+          "end": 12.32,
+          "objectId": null
         },
         {
           "position": 40,
@@ -756,7 +976,10 @@
           "after": "",
           "definition": "that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0",
+          "start": 12.416,
+          "end": 12.72,
+          "objectId": null
         },
         {
           "position": 41,
@@ -765,7 +988,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 12.816,
+          "end": 12.96,
+          "objectId": null
         },
         {
           "position": 42,
@@ -774,7 +1000,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 13.056,
+          "end": 13.216,
+          "objectId": null
         },
         {
           "position": 43,
@@ -783,7 +1012,10 @@
           "after": "",
           "definition": "come",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wa-yo-verb-nBljbd6i"
+          "dictionaryId": "en-wa-yo-verb-nBljbd6i",
+          "start": 13.312,
+          "end": 13.504,
+          "objectId": null
         },
         {
           "position": 44,
@@ -804,7 +1036,10 @@
               "definition": "him",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 13.648,
+          "end": 13.776,
+          "objectId": null
         },
         {
           "position": 45,
@@ -813,7 +1048,10 @@
           "after": ".",
           "definition": "to return to turn back",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pada-yo-verb-pK0YT04k"
+          "dictionaryId": "en-pada-yo-verb-pK0YT04k",
+          "start": 13.872,
+          "end": 14.272,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -848,7 +1086,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-03.mp3",
+      "picture": null
     },
     {
       "pageNumber": 4,
@@ -865,7 +1105,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 0.016,
+          "end": 0.24,
+          "objectId": null
         },
         {
           "position": 1,
@@ -874,7 +1117,10 @@
           "after": "",
           "definition": "lazy",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.288,
+          "end": 0.416,
+          "objectId": null
         },
         {
           "position": 2,
@@ -883,7 +1129,10 @@
           "after": "",
           "definition": "small, little, young",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG"
+          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG",
+          "start": 0.48,
+          "end": 0.752,
+          "objectId": null
         },
         {
           "position": 3,
@@ -892,7 +1141,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 0.832,
+          "end": 1.12,
+          "objectId": null
         },
         {
           "position": 4,
@@ -901,7 +1153,10 @@
           "after": "",
           "definition": "not (placed before a verb to negate it)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt",
+          "start": 1.568,
+          "end": 1.68,
+          "objectId": null
         },
         {
           "position": 5,
@@ -910,7 +1165,10 @@
           "after": "",
           "definition": "to know",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-mọ-yo-verb-Vk7G5aRj"
+          "dictionaryId": "en-mọ-yo-verb-Vk7G5aRj",
+          "start": 1.728,
+          "end": 1.84,
+          "objectId": null
         },
         {
           "position": 6,
@@ -919,7 +1177,10 @@
           "after": "",
           "definition": "this thing/person",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-eyi-yo-pron-LDYLkmvg"
+          "dictionaryId": "en-eyi-yo-pron-LDYLkmvg",
+          "start": 1.904,
+          "end": 2.304,
+          "objectId": null
         },
         {
           "position": 7,
@@ -940,7 +1201,10 @@
               "definition": "time",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.864,
+          "end": 3.12,
+          "objectId": null
         },
         {
           "position": 8,
@@ -949,7 +1213,10 @@
           "after": ",",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 3.2,
+          "end": 3.6,
+          "objectId": null
         },
         {
           "position": 9,
@@ -958,7 +1225,10 @@
           "after": "",
           "definition": "but, however",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ṣugbọn-yo-conj-hLMJpaam"
+          "dictionaryId": "en-ṣugbọn-yo-conj-hLMJpaam",
+          "start": 3.984,
+          "end": 4.32,
+          "objectId": null
         },
         {
           "position": 10,
@@ -967,7 +1237,10 @@
           "after": ",",
           "definition": "gradually",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 4.4,
+          "end": 5.04,
+          "objectId": null
         },
         {
           "position": 11,
@@ -976,7 +1249,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 5.632,
+          "end": 5.68,
+          "objectId": null
         },
         {
           "position": 12,
@@ -985,7 +1261,10 @@
           "after": "",
           "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-n-yo-particle-yo:progressive"
+          "dictionaryId": "en-n-yo-particle-yo:progressive",
+          "start": 5.792,
+          "end": 5.808,
+          "objectId": null
         },
         {
           "position": 13,
@@ -994,7 +1273,10 @@
           "after": "",
           "definition": "turning",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 5.904,
+          "end": 5.968,
+          "objectId": null
         },
         {
           "position": 14,
@@ -1003,7 +1285,10 @@
           "after": "",
           "definition": "body",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO",
+          "start": 6.032,
+          "end": 6.128,
+          "objectId": null
         },
         {
           "position": 15,
@@ -1012,7 +1297,10 @@
           "after": "",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 6.176,
+          "end": 6.256,
+          "objectId": null
         },
         {
           "position": 16,
@@ -1021,7 +1309,10 @@
           "after": "",
           "definition": "to change to something else",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-di-yo-verb-z1VevidF"
+          "dictionaryId": "en-di-yo-verb-z1VevidF",
+          "start": 6.336,
+          "end": 6.384,
+          "objectId": null
         },
         {
           "position": 17,
@@ -1030,7 +1321,10 @@
           "after": "",
           "definition": "enemy",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọta-yo-noun-ZhDMVSRp"
+          "dictionaryId": "en-ọta-yo-noun-ZhDMVSRp",
+          "start": 6.432,
+          "end": 6.656,
+          "objectId": null
         },
         {
           "position": 18,
@@ -1039,7 +1333,10 @@
           "after": "",
           "definition": "friend",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọrẹ-yo-noun-zeSFN8os"
+          "dictionaryId": "en-ọrẹ-yo-noun-zeSFN8os",
+          "start": 6.736,
+          "end": 6.912,
+          "objectId": null
         },
         {
           "position": 19,
@@ -1048,7 +1345,10 @@
           "after": "",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 6.96,
+          "end": 7.2,
+          "objectId": null
         },
         {
           "position": 20,
@@ -1057,7 +1357,10 @@
           "after": ",",
           "definition": "close",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 7.424,
+          "end": 7.984,
+          "objectId": null
         },
         {
           "position": 21,
@@ -1066,7 +1369,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 8.032,
+          "end": 8.384,
+          "objectId": null
         },
         {
           "position": 22,
@@ -1075,7 +1381,10 @@
           "after": ".",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 8.464,
+          "end": 8.816,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -1092,7 +1401,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-04.mp3",
+      "picture": null
     },
     {
       "pageNumber": 5,
@@ -1109,7 +1420,10 @@
           "after": "",
           "definition": "at, in (used when no movement is implied)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ni-yo-prep-sMSnxPOE"
+          "dictionaryId": "en-ni-yo-prep-sMSnxPOE",
+          "start": 0.016,
+          "end": 0.112,
+          "objectId": null
         },
         {
           "position": 1,
@@ -1118,7 +1432,10 @@
           "after": "",
           "definition": "midday, afternoon (noon to 4pm)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọsan-yo-noun-Ikk76Tfo"
+          "dictionaryId": "en-ọsan-yo-noun-Ikk76Tfo",
+          "start": 0.192,
+          "end": 0.464,
+          "objectId": null
         },
         {
           "position": 2,
@@ -1127,7 +1444,10 @@
           "after": "",
           "definition": "day",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọjọ-yo-noun-lEwn5bl6"
+          "dictionaryId": "en-ọjọ-yo-noun-lEwn5bl6",
+          "start": 0.512,
+          "end": 0.656,
+          "objectId": null
         },
         {
           "position": 3,
@@ -1136,7 +1456,10 @@
           "after": ",",
           "definition": "one",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA",
+          "start": 0.72,
+          "end": 1.136,
+          "objectId": null
         },
         {
           "position": 4,
@@ -1162,7 +1485,10 @@
               "definition": "that",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 1.584,
+          "end": 1.968,
+          "objectId": null
         },
         {
           "position": 5,
@@ -1171,7 +1497,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 2.032,
+          "end": 2.064,
+          "objectId": null
         },
         {
           "position": 6,
@@ -1180,7 +1509,10 @@
           "after": "",
           "definition": "to reach up to",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-to-yo-verb-j3m1yPtS"
+          "dictionaryId": "en-to-yo-verb-j3m1yPtS",
+          "start": 2.176,
+          "end": 2.496,
+          "objectId": null
         },
         {
           "position": 7,
@@ -1189,7 +1521,10 @@
           "after": "",
           "definition": "time, season, occasion, duration",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-akoko-yo-noun--6sEfQ~p"
+          "dictionaryId": "en-akoko-yo-noun--6sEfQ~p",
+          "start": 2.608,
+          "end": 2.896,
+          "objectId": null
         },
         {
           "position": 8,
@@ -1198,7 +1533,10 @@
           "after": "",
           "definition": "for, on behalf of",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~",
+          "start": 2.992,
+          "end": 3.2,
+          "objectId": null
         },
         {
           "position": 9,
@@ -1207,7 +1545,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 3.28,
+          "end": 3.632,
+          "objectId": null
         },
         {
           "position": 10,
@@ -1216,7 +1557,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 3.696,
+          "end": 3.968,
+          "objectId": null
         },
         {
           "position": 11,
@@ -1225,7 +1569,10 @@
           "after": "",
           "definition": "the infinitive marker for verbs; to",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lati-yo-particle-NioWnJB4"
+          "dictionaryId": "en-lati-yo-particle-NioWnJB4",
+          "start": 4.576,
+          "end": 4.72,
+          "objectId": null
         },
         {
           "position": 12,
@@ -1234,7 +1581,10 @@
           "after": "",
           "definition": "Marks the anticipative aspect with reference to a future, anticipated event.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-maa-yo-particle-yo:anticipative"
+          "dictionaryId": "en-maa-yo-particle-yo:anticipative",
+          "start": 4.768,
+          "end": 4.88,
+          "objectId": null
         },
         {
           "position": 13,
@@ -1243,7 +1593,10 @@
           "after": "",
           "definition": "to go",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR",
+          "start": 4.976,
+          "end": 5.04,
+          "objectId": null
         },
         {
           "position": 14,
@@ -1264,7 +1617,10 @@
               "definition": "home",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 5.136,
+          "end": 5.6,
+          "objectId": null
         },
         {
           "position": 15,
@@ -1273,7 +1629,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 6.208,
+          "end": 6.256,
+          "objectId": null
         },
         {
           "position": 16,
@@ -1282,7 +1641,10 @@
           "after": "",
           "definition": "to decide, to resolve, to conclude",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pinnu-yo-verb-wPB~JfYs"
+          "dictionaryId": "en-pinnu-yo-verb-wPB~JfYs",
+          "start": 6.368,
+          "end": 6.576,
+          "objectId": null
         },
         {
           "position": 17,
@@ -1291,7 +1653,10 @@
           "after": "",
           "definition": "that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0",
+          "start": 6.672,
+          "end": 7.008,
+          "objectId": null
         },
         {
           "position": 18,
@@ -1300,7 +1665,10 @@
           "after": "",
           "definition": "friendship",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 7.632,
+          "end": 8.032,
+          "objectId": null
         },
         {
           "position": 19,
@@ -1321,7 +1689,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 8.096,
+          "end": 8.176,
+          "objectId": null
         },
         {
           "position": 20,
@@ -1330,7 +1701,10 @@
           "after": "",
           "definition": "to be much; to be plenty",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pọ-yo-verb-eN94M1DS"
+          "dictionaryId": "en-pọ-yo-verb-eN94M1DS",
+          "start": 8.272,
+          "end": 8.368,
+          "objectId": null
         },
         {
           "position": 21,
@@ -1339,7 +1713,10 @@
           "after": "",
           "definition": "to, at, toward (used when movement is implied)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-si-yo-prep-aWOju~yQ"
+          "dictionaryId": "en-si-yo-prep-aWOju~yQ",
+          "start": 8.448,
+          "end": 8.544,
+          "objectId": null
         },
         {
           "position": 22,
@@ -1348,7 +1725,10 @@
           "after": "",
           "definition": "side, edge",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ẹgbẹ-yo-noun-T~4dAuF~"
+          "dictionaryId": "en-ẹgbẹ-yo-noun-T~4dAuF~",
+          "start": 8.64,
+          "end": 8.832,
+          "objectId": null
         },
         {
           "position": 23,
@@ -1357,7 +1737,10 @@
           "after": "",
           "definition": "one",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA",
+          "start": 8.896,
+          "end": 9.008,
+          "objectId": null
         },
         {
           "position": 24,
@@ -1366,7 +1749,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 9.072,
+          "end": 9.168,
+          "objectId": null
         },
         {
           "position": 25,
@@ -1375,7 +1761,10 @@
           "after": "",
           "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ti-yo-particle-yo:relational"
+          "dictionaryId": "en-ti-yo-particle-yo:relational",
+          "start": 9.216,
+          "end": 9.312,
+          "objectId": null
         },
         {
           "position": 26,
@@ -1384,7 +1773,10 @@
           "after": "",
           "definition": "tired out",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 9.424,
+          "end": 9.472,
+          "objectId": null
         },
         {
           "position": 27,
@@ -1393,7 +1785,10 @@
           "after": ".",
           "definition": "he/she/it (emphatic third-person singular personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa",
+          "start": 9.552,
+          "end": 10.032,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -1410,7 +1805,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-05.mp3",
+      "picture": null
     },
     {
       "pageNumber": 6,
@@ -1427,7 +1824,10 @@
           "after": "",
           "definition": "on account of; because of",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-nitori-yo-prep-54C0NpmI"
+          "dictionaryId": "en-nitori-yo-prep-54C0NpmI",
+          "start": 0.016,
+          "end": 0.272,
+          "objectId": null
         },
         {
           "position": 1,
@@ -1436,7 +1836,10 @@
           "after": ",",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 0.368,
+          "end": 0.672,
+          "objectId": null
         },
         {
           "position": 2,
@@ -1445,7 +1848,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 1.232,
+          "end": 1.568,
+          "objectId": null
         },
         {
           "position": 3,
@@ -1454,7 +1860,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 1.648,
+          "end": 2.048,
+          "objectId": null
         },
         {
           "position": 4,
@@ -1463,7 +1872,10 @@
           "after": "",
           "definition": "tied",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 2.224,
+          "end": 2.32,
+          "objectId": null
         },
         {
           "position": 5,
@@ -1472,7 +1884,10 @@
           "after": "",
           "definition": "string, rope",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-",
+          "start": 2.4,
+          "end": 2.64,
+          "objectId": null
         },
         {
           "position": 6,
@@ -1481,7 +1896,10 @@
           "after": "",
           "definition": "one",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA",
+          "start": 2.704,
+          "end": 2.88,
+          "objectId": null
         },
         {
           "position": 7,
@@ -1490,7 +1908,10 @@
           "after": "",
           "definition": "to",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 2.96,
+          "end": 3.056,
+          "objectId": null
         },
         {
           "position": 8,
@@ -1499,7 +1920,10 @@
           "after": "",
           "definition": "foot, leg",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ẹsẹ-yo-noun-Xac9Gpm4"
+          "dictionaryId": "en-ẹsẹ-yo-noun-Xac9Gpm4",
+          "start": 3.12,
+          "end": 3.28,
+          "objectId": null
         },
         {
           "position": 9,
@@ -1508,7 +1932,10 @@
           "after": "",
           "definition": "body",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO",
+          "start": 3.36,
+          "end": 3.472,
+          "objectId": null
         },
         {
           "position": 10,
@@ -1517,7 +1944,10 @@
           "after": ",",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 3.552,
+          "end": 3.792,
+          "objectId": null
         },
         {
           "position": 11,
@@ -1526,7 +1956,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 4.656,
+          "end": 4.704,
+          "objectId": null
         },
         {
           "position": 12,
@@ -1535,7 +1968,10 @@
           "after": "",
           "definition": "and",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+          "dictionaryId": "en-si-yo-conj-YgERG4Og",
+          "start": 4.816,
+          "end": 4.88,
+          "objectId": null
         },
         {
           "position": 13,
@@ -1544,7 +1980,10 @@
           "after": "",
           "definition": "tied",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 4.992,
+          "end": 5.088,
+          "objectId": null
         },
         {
           "position": 14,
@@ -1553,7 +1992,10 @@
           "after": "",
           "definition": "the other end of",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 5.184,
+          "end": 5.6,
+          "objectId": null
         },
         {
           "position": 15,
@@ -1562,7 +2004,10 @@
           "after": "",
           "definition": "string, rope",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-",
+          "start": 5.648,
+          "end": 5.792,
+          "objectId": null
         },
         {
           "position": 16,
@@ -1571,7 +2016,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 5.84,
+          "end": 5.936,
+          "objectId": null
         },
         {
           "position": 17,
@@ -1580,7 +2028,10 @@
           "after": "",
           "definition": "to",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 6.0,
+          "end": 6.096,
+          "objectId": null
         },
         {
           "position": 18,
@@ -1589,7 +2040,10 @@
           "after": "",
           "definition": "tail",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-iru-yo-noun-DGL4du8d"
+          "dictionaryId": "en-iru-yo-noun-DGL4du8d",
+          "start": 6.176,
+          "end": 6.592,
+          "objectId": null
         },
         {
           "position": 19,
@@ -1598,7 +2052,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 7.04,
+          "end": 7.232,
+          "objectId": null
         },
         {
           "position": 20,
@@ -1607,7 +2064,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 7.36,
+          "end": 7.648,
+          "objectId": null
         },
         {
           "position": 21,
@@ -1616,7 +2076,10 @@
           "after": "",
           "definition": "without",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 8.096,
+          "end": 8.24,
+          "objectId": null
         },
         {
           "position": 22,
@@ -1625,7 +2088,10 @@
           "after": "",
           "definition": "to allow",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-jẹ-yo-verb-TjiSwiVQ"
+          "dictionaryId": "en-jẹ-yo-verb-TjiSwiVQ",
+          "start": 8.304,
+          "end": 8.4,
+          "objectId": null
         },
         {
           "position": 23,
@@ -1646,7 +2112,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 8.448,
+          "end": 8.56,
+          "objectId": null
         },
         {
           "position": 24,
@@ -1655,7 +2124,10 @@
           "after": ".",
           "definition": "to know",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-mọ-yo-verb-Vk7G5aRj"
+          "dictionaryId": "en-mọ-yo-verb-Vk7G5aRj",
+          "start": 8.656,
+          "end": 9.008,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -1678,7 +2150,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-06.mp3",
+      "picture": null
     },
     {
       "pageNumber": 7,
@@ -1695,7 +2169,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 0.016,
+          "end": 0.32,
+          "objectId": "frog"
         },
         {
           "position": 1,
@@ -1704,7 +2181,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 0.384,
+          "end": 0.704,
+          "objectId": null
         },
         {
           "position": 2,
@@ -1725,7 +2205,10 @@
               "definition": "hand",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 0.8,
+          "end": 1.024,
+          "objectId": "frog"
         },
         {
           "position": 3,
@@ -1734,7 +2217,10 @@
           "after": "",
           "definition": "to, at, toward (used when movement is implied)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-si-yo-prep-aWOju~yQ"
+          "dictionaryId": "en-si-yo-prep-aWOju~yQ",
+          "start": 1.136,
+          "end": 1.248,
+          "objectId": null
         },
         {
           "position": 4,
@@ -1743,7 +2229,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 1.344,
+          "end": 1.536,
+          "objectId": "shrew"
         },
         {
           "position": 5,
@@ -1752,7 +2241,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 1.584,
+          "end": 1.744,
+          "objectId": null
         },
         {
           "position": 6,
@@ -1761,7 +2253,10 @@
           "after": "",
           "definition": "that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0",
+          "start": 1.856,
+          "end": 2.176,
+          "objectId": null
         },
         {
           "position": 7,
@@ -1770,7 +2265,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 2.624,
+          "end": 2.72,
+          "objectId": null
         },
         {
           "position": 8,
@@ -1779,7 +2277,10 @@
           "after": ",",
           "definition": "until return",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 2.832,
+          "end": 3.312,
+          "objectId": null
         },
         {
           "position": 9,
@@ -1788,7 +2289,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 3.968,
+          "end": 4.0,
+          "objectId": null
         },
         {
           "position": 10,
@@ -1797,7 +2301,10 @@
           "after": "",
           "definition": "and",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+          "dictionaryId": "en-si-yo-conj-YgERG4Og",
+          "start": 4.128,
+          "end": 4.24,
+          "objectId": null
         },
         {
           "position": 11,
@@ -1806,7 +2313,10 @@
           "after": "",
           "definition": "to jump, or leap in an upwards direction",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-fo-yo-verb-WQQiW1~2"
+          "dictionaryId": "en-fo-yo-verb-WQQiW1~2",
+          "start": 4.368,
+          "end": 4.448,
+          "objectId": "frog"
         },
         {
           "position": 12,
@@ -1827,7 +2337,10 @@
               "definition": "inside",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 4.528,
+          "end": 4.672,
+          "objectId": null
         },
         {
           "position": 13,
@@ -1836,7 +2349,10 @@
           "after": "",
           "definition": "water",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-omi-yo-noun-D0FoSQ44"
+          "dictionaryId": "en-omi-yo-noun-D0FoSQ44",
+          "start": 4.752,
+          "end": 5.136,
+          "objectId": "water"
         },
         {
           "position": 14,
@@ -1857,7 +2373,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 5.392,
+          "end": 5.44,
+          "objectId": null
         },
         {
           "position": 15,
@@ -1866,7 +2385,10 @@
           "after": "",
           "definition": "to be far",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-jinna-yo-verb-hsUYe-Of"
+          "dictionaryId": "en-jinna-yo-verb-hsUYe-Of",
+          "start": 5.536,
+          "end": 5.744,
+          "objectId": null
         },
         {
           "position": 16,
@@ -1875,7 +2397,10 @@
           "after": "",
           "definition": "far off",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 5.824,
+          "end": 6.144,
+          "objectId": null
         },
         {
           "position": 17,
@@ -1896,7 +2421,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 6.256,
+          "end": 6.352,
+          "objectId": null
         },
         {
           "position": 18,
@@ -1905,7 +2433,10 @@
           "after": "",
           "definition": "to be (have a location in space)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH",
+          "start": 6.416,
+          "end": 6.48,
+          "objectId": null
         },
         {
           "position": 19,
@@ -1926,7 +2457,10 @@
               "definition": "bottom",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 6.544,
+          "end": 6.864,
+          "objectId": null
         },
         {
           "position": 20,
@@ -1935,7 +2469,10 @@
           "after": "",
           "definition": "tree",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-igi-yo-noun-3Jxe24st"
+          "dictionaryId": "en-igi-yo-noun-3Jxe24st",
+          "start": 6.912,
+          "end": 6.992,
+          "objectId": "tree"
         },
         {
           "position": 21,
@@ -1944,7 +2481,10 @@
           "after": ".",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 7.104,
+          "end": 7.376,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -1961,7 +2501,837 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-07.mp3",
+      "picture": {
+        "file": "pictures/page-07.svg",
+        "background": "#BFE0EF",
+        "objects": [
+          {
+            "id": "water",
+            "label": "Deep water",
+            "kind": "region",
+            "name": null
+          },
+          {
+            "id": "tree",
+            "label": "Tree",
+            "kind": "obj",
+            "name": null
+          },
+          {
+            "id": "rope",
+            "label": "Rope (tied to his tail)",
+            "kind": "thin",
+            "name": {
+              "text": "okùn",
+              "meaning": "rope"
+            }
+          },
+          {
+            "id": "shrew",
+            "label": "Shrew (scared, his tail tied)",
+            "kind": "obj",
+            "name": null
+          },
+          {
+            "id": "frog",
+            "label": "Frog (waving, diving)",
+            "kind": "obj",
+            "name": null
+          }
+        ],
+        "moves": [
+          {
+            "word": 2,
+            "tracks": [
+              {
+                "object": "frog",
+                "seconds": 0.6,
+                "easing": "ease-out",
+                "pivot": [
+                  85.0,
+                  40.0
+                ],
+                "frames": [
+                  {
+                    "at": 0,
+                    "scale": 1
+                  },
+                  {
+                    "at": 0.4,
+                    "scale": 1.3
+                  },
+                  {
+                    "at": 1,
+                    "scale": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": 11,
+            "tracks": [
+              {
+                "object": "frog",
+                "seconds": 0.9,
+                "easing": "linear",
+                "pivot": [
+                  85.0,
+                  40.0
+                ],
+                "frames": [
+                  {
+                    "at": 0.0,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "rotate": 0.0
+                  },
+                  {
+                    "at": 0.0625,
+                    "x": 22.3,
+                    "y": -39.8,
+                    "rotate": 1.9
+                  },
+                  {
+                    "at": 0.125,
+                    "x": 44.4,
+                    "y": -72.8,
+                    "rotate": 3.8
+                  },
+                  {
+                    "at": 0.1875,
+                    "x": 66.1,
+                    "y": -99.1,
+                    "rotate": 5.6
+                  },
+                  {
+                    "at": 0.25,
+                    "x": 87.5,
+                    "y": -118.8,
+                    "rotate": 7.5
+                  },
+                  {
+                    "at": 0.3125,
+                    "x": 108.6,
+                    "y": -131.6,
+                    "rotate": 9.4
+                  },
+                  {
+                    "at": 0.375,
+                    "x": 129.4,
+                    "y": -137.8,
+                    "rotate": 11.2
+                  },
+                  {
+                    "at": 0.4375,
+                    "x": 149.8,
+                    "y": -137.3,
+                    "rotate": 13.1
+                  },
+                  {
+                    "at": 0.5,
+                    "x": 170.0,
+                    "y": -130.0,
+                    "rotate": 15.0
+                  },
+                  {
+                    "at": 0.5625,
+                    "x": 189.8,
+                    "y": -116.0,
+                    "rotate": 16.9
+                  },
+                  {
+                    "at": 0.625,
+                    "x": 209.4,
+                    "y": -95.3,
+                    "rotate": 18.8
+                  },
+                  {
+                    "at": 0.6875,
+                    "x": 228.6,
+                    "y": -67.9,
+                    "rotate": 20.6
+                  },
+                  {
+                    "at": 0.75,
+                    "x": 247.5,
+                    "y": -33.8,
+                    "rotate": 22.5
+                  },
+                  {
+                    "at": 0.8125,
+                    "x": 266.1,
+                    "y": 7.1,
+                    "rotate": 24.4
+                  },
+                  {
+                    "at": 0.875,
+                    "x": 284.4,
+                    "y": 54.7,
+                    "rotate": 26.2
+                  },
+                  {
+                    "at": 0.9375,
+                    "x": 302.3,
+                    "y": 109.0,
+                    "rotate": 28.1
+                  },
+                  {
+                    "at": 1.0,
+                    "x": 320.0,
+                    "y": 170.0,
+                    "rotate": 30.0
+                  }
+                ]
+              },
+              {
+                "object": "shrew",
+                "seconds": 1.9,
+                "easing": "linear",
+                "pivot": [
+                  66.0,
+                  35.2
+                ],
+                "frames": [
+                  {
+                    "at": 0.0,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "rotate": 0.0
+                  },
+                  {
+                    "at": 0.0163,
+                    "x": 0.0,
+                    "y": 0.9,
+                    "rotate": 0.0
+                  },
+                  {
+                    "at": 0.0326,
+                    "x": 12.5,
+                    "y": 11.1,
+                    "rotate": -20.7
+                  },
+                  {
+                    "at": 0.0489,
+                    "x": 32.8,
+                    "y": 21.3,
+                    "rotate": -38.4
+                  },
+                  {
+                    "at": 0.0653,
+                    "x": 57.6,
+                    "y": 24.4,
+                    "rotate": -50.2
+                  },
+                  {
+                    "at": 0.0816,
+                    "x": 81.2,
+                    "y": 24.3,
+                    "rotate": -57.6
+                  },
+                  {
+                    "at": 0.0979,
+                    "x": 104.6,
+                    "y": 21.4,
+                    "rotate": -62.3
+                  },
+                  {
+                    "at": 0.1142,
+                    "x": 126.0,
+                    "y": 18.8,
+                    "rotate": -65.2
+                  },
+                  {
+                    "at": 0.1305,
+                    "x": 147.3,
+                    "y": 15.1,
+                    "rotate": -67.0
+                  },
+                  {
+                    "at": 0.1468,
+                    "x": 166.6,
+                    "y": 13.3,
+                    "rotate": -68.1
+                  },
+                  {
+                    "at": 0.1632,
+                    "x": 184.7,
+                    "y": 12.9,
+                    "rotate": -68.8
+                  },
+                  {
+                    "at": 0.1795,
+                    "x": 202.8,
+                    "y": 12.1,
+                    "rotate": -69.3
+                  },
+                  {
+                    "at": 0.1958,
+                    "x": 219.9,
+                    "y": 12.5,
+                    "rotate": -69.5
+                  },
+                  {
+                    "at": 0.2121,
+                    "x": 235.7,
+                    "y": 15.1,
+                    "rotate": -69.7
+                  },
+                  {
+                    "at": 0.2284,
+                    "x": 250.3,
+                    "y": 19.7,
+                    "rotate": -69.8
+                  },
+                  {
+                    "at": 0.2447,
+                    "x": 263.8,
+                    "y": 26.1,
+                    "rotate": -69.9
+                  },
+                  {
+                    "at": 0.2611,
+                    "x": 276.5,
+                    "y": 33.6,
+                    "rotate": -69.9
+                  },
+                  {
+                    "at": 0.2774,
+                    "x": 289.1,
+                    "y": 41.1,
+                    "rotate": -70.0
+                  },
+                  {
+                    "at": 0.2937,
+                    "x": 300.8,
+                    "y": 50.1,
+                    "rotate": -70.0
+                  },
+                  {
+                    "at": 0.31,
+                    "x": 311.6,
+                    "y": 60.8,
+                    "rotate": -70.0
+                  },
+                  {
+                    "at": 0.3263,
+                    "x": 321.7,
+                    "y": 72.8,
+                    "rotate": -70.0
+                  },
+                  {
+                    "at": 0.3426,
+                    "x": 316.4,
+                    "y": 62.0,
+                    "rotate": -46.5
+                  },
+                  {
+                    "at": 0.3589,
+                    "x": 321.2,
+                    "y": 55.9,
+                    "rotate": -29.1
+                  },
+                  {
+                    "at": 0.3753,
+                    "x": 330.0,
+                    "y": 58.5,
+                    "rotate": -18.2
+                  },
+                  {
+                    "at": 0.3916,
+                    "x": 339.1,
+                    "y": 67.2,
+                    "rotate": -11.4
+                  },
+                  {
+                    "at": 0.4079,
+                    "x": 347.5,
+                    "y": 80.0,
+                    "rotate": -7.1
+                  },
+                  {
+                    "at": 0.4242,
+                    "x": 355.0,
+                    "y": 95.6,
+                    "rotate": -4.5
+                  },
+                  {
+                    "at": 0.4405,
+                    "x": 361.3,
+                    "y": 112.1,
+                    "rotate": -2.8
+                  },
+                  {
+                    "at": 0.4568,
+                    "x": 365.4,
+                    "y": 124.8,
+                    "rotate": -1.8
+                  },
+                  {
+                    "at": 0.4732,
+                    "x": 367.3,
+                    "y": 130.1,
+                    "rotate": -1.1
+                  },
+                  {
+                    "at": 0.4895,
+                    "x": 367.6,
+                    "y": 129.6,
+                    "rotate": -0.7
+                  },
+                  {
+                    "at": 0.5058,
+                    "x": 367.7,
+                    "y": 129.4,
+                    "rotate": -0.4
+                  },
+                  {
+                    "at": 0.5221,
+                    "x": 367.8,
+                    "y": 129.2,
+                    "rotate": -0.3
+                  },
+                  {
+                    "at": 0.5384,
+                    "x": 367.9,
+                    "y": 129.1,
+                    "rotate": -0.2
+                  },
+                  {
+                    "at": 0.5547,
+                    "x": 367.9,
+                    "y": 129.0,
+                    "rotate": -0.1
+                  },
+                  {
+                    "at": 0.5711,
+                    "x": 367.9,
+                    "y": 129.0,
+                    "rotate": -0.1
+                  },
+                  {
+                    "at": 0.5874,
+                    "x": 367.9,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.6037,
+                    "x": 367.9,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.62,
+                    "x": 367.9,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.6363,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.6526,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.6689,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.6853,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.7016,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.7179,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.7342,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.7505,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.7668,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.7832,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.7995,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.8158,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.8321,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.8484,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.8647,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.8811,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.8974,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.9137,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.93,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.9463,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.9626,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.9789,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  },
+                  {
+                    "at": 0.9953,
+                    "x": 368.0,
+                    "y": 128.9,
+                    "rotate": -0.0
+                  }
+                ]
+              },
+              {
+                "object": "rope",
+                "seconds": 1.9,
+                "easing": "linear",
+                "pivot": [
+                  0,
+                  0
+                ],
+                "frames": [
+                  {
+                    "at": 0.0,
+                    "path": "M14 126.01 Q99.86 132.05 185.72 14"
+                  },
+                  {
+                    "at": 0.0163,
+                    "path": "M14 126.91 Q106.22 66.19 198.44 -9.31"
+                  },
+                  {
+                    "at": 0.0326,
+                    "path": "M33.81 113.34 Q122.48 48.51 211.16 -31.92"
+                  },
+                  {
+                    "at": 0.0489,
+                    "path": "M53.3 102.1 Q138.56 30.06 223.82 -51.47"
+                  },
+                  {
+                    "at": 0.0653,
+                    "path": "M73.9 91.57 Q155.16 21.92 236.42 -69.62"
+                  },
+                  {
+                    "at": 0.0816,
+                    "path": "M93.54 83.51 Q171.21 4.1 248.88 -85.39"
+                  },
+                  {
+                    "at": 0.0979,
+                    "path": "M113.95 75.8 Q187.62 0.45 261.29 -99.16"
+                  },
+                  {
+                    "at": 0.1142,
+                    "path": "M133.28 70.38 Q203.47 -20.48 273.66 -111.34"
+                  },
+                  {
+                    "at": 0.1305,
+                    "path": "M153.16 65 Q219.55 -12.94 285.93 -120.69"
+                  },
+                  {
+                    "at": 0.1468,
+                    "path": "M171.61 62.17 Q234.9 -26.29 298.18 -129.05"
+                  },
+                  {
+                    "at": 0.1632,
+                    "path": "M189.12 61.1 Q249.7 -36.43 310.28 -133.96"
+                  },
+                  {
+                    "at": 0.1795,
+                    "path": "M206.83 59.88 Q264.59 -31.73 322.35 -138.18"
+                  },
+                  {
+                    "at": 0.1958,
+                    "path": "M223.75 60.1 Q279.02 -22.59 334.29 -139.17"
+                  },
+                  {
+                    "at": 0.2121,
+                    "path": "M239.4 62.53 Q292.81 -22.47 346.22 -139.03"
+                  },
+                  {
+                    "at": 0.2284,
+                    "path": "M253.89 66.99 Q305.99 -20.41 358.09 -136.25"
+                  },
+                  {
+                    "at": 0.2447,
+                    "path": "M267.29 73.34 Q318.58 -21.28 369.88 -131.67"
+                  },
+                  {
+                    "at": 0.2611,
+                    "path": "M280.02 80.78 Q330.8 -22.19 381.57 -125.16"
+                  },
+                  {
+                    "at": 0.2774,
+                    "path": "M292.61 88.25 Q342.91 3.14 393.22 -116.18"
+                  },
+                  {
+                    "at": 0.2937,
+                    "path": "M304.29 97.31 Q354.57 17.3 404.85 -105.95"
+                  },
+                  {
+                    "at": 0.31,
+                    "path": "M315.11 107.92 Q365.69 36.63 416.27 -92.51"
+                  },
+                  {
+                    "at": 0.3263,
+                    "path": "M325.11 119.95 Q376.39 53.02 427.67 -78.35"
+                  },
+                  {
+                    "at": 0.3426,
+                    "path": "M334.37 133.31 Q386.67 74.94 438.98 -60.7"
+                  },
+                  {
+                    "at": 0.3589,
+                    "path": "M342.94 147.89 Q396.6 95.62 450.27 -42.18"
+                  },
+                  {
+                    "at": 0.3753,
+                    "path": "M350.87 163.6 Q406.16 119.85 461.45 -20.75"
+                  },
+                  {
+                    "at": 0.3916,
+                    "path": "M358.2 180.37 Q415.38 144.71 472.56 2.25"
+                  },
+                  {
+                    "at": 0.4079,
+                    "path": "M364.99 198.1 Q424.28 171.42 483.57 27.47"
+                  },
+                  {
+                    "at": 0.4242,
+                    "path": "M371.27 216.73 Q432.88 199.71 494.49 54.87"
+                  },
+                  {
+                    "at": 0.4405,
+                    "path": "M376.76 235.08 Q441.06 228.59 505.36 83.76"
+                  },
+                  {
+                    "at": 0.4568,
+                    "path": "M380.34 248.9 Q448.25 259.29 516.16 115.56"
+                  },
+                  {
+                    "at": 0.4732,
+                    "path": "M381.95 254.91 Q454.45 287.04 526.96 148.18"
+                  },
+                  {
+                    "at": 0.4895,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.5058,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.5221,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.5384,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.5547,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.5711,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.5874,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.6037,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.62,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.6363,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.6526,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.6689,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.6853,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.7016,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.7179,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.7342,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.7505,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.7668,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.7832,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.7995,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.8158,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.8321,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.8484,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.8647,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.8811,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.8974,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.9137,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.93,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.9463,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.9626,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.9789,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  },
+                  {
+                    "at": 0.9953,
+                    "path": "M381.96 254.91 Q454.63 287.83 527.31 149.23"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "pageNumber": 8,
@@ -1990,7 +3360,10 @@
               "definition": "instant",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 0.864,
+          "end": 1.744,
+          "objectId": null
         },
         {
           "position": 1,
@@ -1999,7 +3372,10 @@
           "after": "",
           "definition": "with; and",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pẹlu-yo-conj-b9iIfinG"
+          "dictionaryId": "en-pẹlu-yo-conj-b9iIfinG",
+          "start": 1.856,
+          "end": 2.096,
+          "objectId": null
         },
         {
           "position": 2,
@@ -2008,7 +3384,10 @@
           "after": "",
           "definition": "surprise",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-iyalẹnu-yo-noun-CDLArfBU"
+          "dictionaryId": "en-iyalẹnu-yo-noun-CDLArfBU",
+          "start": 2.16,
+          "end": 2.464,
+          "objectId": null
         },
         {
           "position": 3,
@@ -2017,7 +3396,10 @@
           "after": "",
           "definition": "for, on behalf of",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~",
+          "start": 2.528,
+          "end": 2.864,
+          "objectId": null
         },
         {
           "position": 4,
@@ -2026,7 +3408,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 3.008,
+          "end": 3.28,
+          "objectId": null
         },
         {
           "position": 5,
@@ -2035,7 +3420,10 @@
           "after": ",",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 3.392,
+          "end": 3.6,
+          "objectId": null
         },
         {
           "position": 6,
@@ -2044,7 +3432,10 @@
           "after": "",
           "definition": "string, rope",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-",
+          "start": 3.712,
+          "end": 3.872,
+          "objectId": null
         },
         {
           "position": 7,
@@ -2053,7 +3444,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 3.984,
+          "end": 4.256,
+          "objectId": null
         },
         {
           "position": 8,
@@ -2062,7 +3456,10 @@
           "after": "",
           "definition": "to pull",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-fa-yo-verb-OFVmd8R8"
+          "dictionaryId": "en-fa-yo-verb-OFVmd8R8",
+          "start": 4.528,
+          "end": 4.672,
+          "objectId": null
         },
         {
           "position": 9,
@@ -2071,7 +3468,10 @@
           "after": "",
           "definition": "tail",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-iru-yo-noun-DGL4du8d"
+          "dictionaryId": "en-iru-yo-noun-DGL4du8d",
+          "start": 4.736,
+          "end": 4.896,
+          "objectId": null
         },
         {
           "position": 10,
@@ -2080,7 +3480,10 @@
           "after": "",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 4.96,
+          "end": 5.216,
+          "objectId": null
         },
         {
           "position": 11,
@@ -2101,7 +3504,10 @@
               "definition": "way",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 5.424,
+          "end": 5.696,
+          "objectId": null
         },
         {
           "position": 12,
@@ -2122,7 +3528,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 5.776,
+          "end": 5.872,
+          "objectId": null
         },
         {
           "position": 13,
@@ -2131,7 +3540,10 @@
           "after": "",
           "definition": "to be hard in texture, to be difficult",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-le-yo-verb-2oBj8IPs"
+          "dictionaryId": "en-le-yo-verb-2oBj8IPs",
+          "start": 5.968,
+          "end": 6.032,
+          "objectId": null
         },
         {
           "position": 14,
@@ -2140,7 +3552,10 @@
           "after": ",",
           "definition": "tightly",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 6.128,
+          "end": 6.608,
+          "objectId": null
         },
         {
           "position": 15,
@@ -2149,7 +3564,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 7.424,
+          "end": 7.472,
+          "objectId": null
         },
         {
           "position": 16,
@@ -2158,7 +3576,10 @@
           "after": "",
           "definition": "and",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+          "dictionaryId": "en-si-yo-conj-YgERG4Og",
+          "start": 7.6,
+          "end": 7.696,
+          "objectId": null
         },
         {
           "position": 17,
@@ -2179,7 +3600,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 7.808,
+          "end": 7.984,
+          "objectId": null
         },
         {
           "position": 18,
@@ -2188,7 +3612,10 @@
           "after": "",
           "definition": "to go",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR",
+          "start": 8.048,
+          "end": 8.096,
+          "objectId": null
         },
         {
           "position": 19,
@@ -2197,7 +3624,10 @@
           "after": "",
           "definition": "to leave; to go away",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kuro-yo-verb-Hn0lbMX7"
+          "dictionaryId": "en-kuro-yo-verb-Hn0lbMX7",
+          "start": 8.144,
+          "end": 8.576,
+          "objectId": null
         },
         {
           "position": 20,
@@ -2218,7 +3648,10 @@
               "definition": "under",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 8.928,
+          "end": 9.168,
+          "objectId": null
         },
         {
           "position": 21,
@@ -2227,7 +3660,10 @@
           "after": "",
           "definition": "shelter",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 9.216,
+          "end": 9.424,
+          "objectId": null
         },
         {
           "position": 22,
@@ -2236,7 +3672,10 @@
           "after": "",
           "definition": "tree",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-igi-yo-noun-3Jxe24st"
+          "dictionaryId": "en-igi-yo-noun-3Jxe24st",
+          "start": 9.488,
+          "end": 9.68,
+          "objectId": null
         },
         {
           "position": 23,
@@ -2245,7 +3684,10 @@
           "after": "",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 9.76,
+          "end": 10.032,
+          "objectId": null
         },
         {
           "position": 24,
@@ -2266,7 +3708,10 @@
               "definition": "inside",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 10.608,
+          "end": 10.784,
+          "objectId": null
         },
         {
           "position": 25,
@@ -2275,7 +3720,10 @@
           "after": "",
           "definition": "air, wind, breeze",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-afẹfẹ-yo-noun-~3ZHPhiY"
+          "dictionaryId": "en-afẹfẹ-yo-noun-~3ZHPhiY",
+          "start": 10.832,
+          "end": 11.392,
+          "objectId": null
         },
         {
           "position": 26,
@@ -2296,7 +3744,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 12.048,
+          "end": 12.128,
+          "objectId": null
         },
         {
           "position": 27,
@@ -2317,7 +3768,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 12.192,
+          "end": 12.304,
+          "objectId": null
         },
         {
           "position": 28,
@@ -2326,7 +3780,10 @@
           "after": "",
           "definition": "to go",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR",
+          "start": 12.352,
+          "end": 12.448,
+          "objectId": null
         },
         {
           "position": 29,
@@ -2347,7 +3804,10 @@
               "definition": "inside",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 12.56,
+          "end": 12.832,
+          "objectId": null
         },
         {
           "position": 30,
@@ -2356,7 +3816,10 @@
           "after": "",
           "definition": "river",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-odo-yo-noun-X1qO2PE5"
+          "dictionaryId": "en-odo-yo-noun-X1qO2PE5",
+          "start": 12.896,
+          "end": 13.008,
+          "objectId": null
         },
         {
           "position": 31,
@@ -2377,7 +3840,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 13.104,
+          "end": 13.2,
+          "objectId": null
         },
         {
           "position": 32,
@@ -2386,7 +3852,10 @@
           "after": "",
           "definition": "to be (have a location in space)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH",
+          "start": 13.296,
+          "end": 13.36,
+          "objectId": null
         },
         {
           "position": 33,
@@ -2407,7 +3876,10 @@
               "definition": "bottom",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 13.424,
+          "end": 13.712,
+          "objectId": null
         },
         {
           "position": 34,
@@ -2416,7 +3888,10 @@
           "after": ".",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 13.792,
+          "end": 13.872,
+          "objectId": null
         },
         {
           "position": 35,
@@ -2425,7 +3900,10 @@
           "after": "!",
           "definition": "Splash!",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 13.92,
+          "end": 14.368,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -2436,7 +3914,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-08.mp3",
+      "picture": null
     },
     {
       "pageNumber": 9,
@@ -2453,7 +3933,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 0.016,
+          "end": 0.176,
+          "objectId": null
         },
         {
           "position": 1,
@@ -2462,7 +3945,10 @@
           "after": "",
           "definition": "small, little, young",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG"
+          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG",
+          "start": 0.24,
+          "end": 0.56,
+          "objectId": null
         },
         {
           "position": 2,
@@ -2483,7 +3969,10 @@
               "definition": "lack of wisdom",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 0.64,
+          "end": 1.024,
+          "objectId": null
         },
         {
           "position": 3,
@@ -2492,7 +3981,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 1.12,
+          "end": 1.456,
+          "objectId": null
         },
         {
           "position": 4,
@@ -2501,7 +3993,10 @@
           "after": "",
           "definition": "not (placed before a verb to negate it)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt",
+          "start": 1.904,
+          "end": 1.984,
+          "objectId": null
         },
         {
           "position": 5,
@@ -2522,7 +4017,10 @@
               "definition": "how to",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.08,
+          "end": 2.384,
+          "objectId": null
         },
         {
           "position": 6,
@@ -2531,7 +4029,10 @@
           "after": ",",
           "definition": "to swim",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wẹ-yo-verb-cne7kYg8"
+          "dictionaryId": "en-wẹ-yo-verb-cne7kYg8",
+          "start": 2.544,
+          "end": 2.656,
+          "objectId": null
         },
         {
           "position": 7,
@@ -2540,7 +4041,10 @@
           "after": "",
           "definition": "as",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 2.768,
+          "end": 2.864,
+          "objectId": null
         },
         {
           "position": 8,
@@ -2549,7 +4053,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 2.912,
+          "end": 2.928,
+          "objectId": null
         },
         {
           "position": 9,
@@ -2558,7 +4065,10 @@
           "after": "",
           "definition": "and",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+          "dictionaryId": "en-si-yo-conj-YgERG4Og",
+          "start": 2.992,
+          "end": 3.104,
+          "objectId": null
         },
         {
           "position": 10,
@@ -2567,7 +4077,10 @@
           "after": "",
           "definition": "to do",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ṣe-yo-verb-IXZV9I3e"
+          "dictionaryId": "en-ṣe-yo-verb-IXZV9I3e",
+          "start": 3.168,
+          "end": 3.296,
+          "objectId": null
         },
         {
           "position": 11,
@@ -2576,7 +4089,10 @@
           "after": "",
           "definition": "to persevere, to try, to make a serious effort",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-gbiyanju-yo-verb-PmCUUzn2"
+          "dictionaryId": "en-gbiyanju-yo-verb-PmCUUzn2",
+          "start": 3.36,
+          "end": 3.648,
+          "objectId": null
         },
         {
           "position": 12,
@@ -2585,7 +4101,10 @@
           "after": "",
           "definition": "much",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 3.696,
+          "end": 3.76,
+          "objectId": null
         },
         {
           "position": 13,
@@ -2594,7 +4113,10 @@
           "after": "",
           "definition": "the infinitive marker for verbs; to",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lati-yo-particle-NioWnJB4"
+          "dictionaryId": "en-lati-yo-particle-NioWnJB4",
+          "start": 3.84,
+          "end": 4.032,
+          "objectId": null
         },
         {
           "position": 14,
@@ -2603,7 +4125,10 @@
           "after": "",
           "definition": "untie",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 4.176,
+          "end": 4.304,
+          "objectId": null
         },
         {
           "position": 15,
@@ -2612,7 +4137,10 @@
           "after": "",
           "definition": "tail",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-iru-yo-noun-DGL4du8d"
+          "dictionaryId": "en-iru-yo-noun-DGL4du8d",
+          "start": 4.368,
+          "end": 4.48,
+          "objectId": null
         },
         {
           "position": 16,
@@ -2621,7 +4149,10 @@
           "after": "",
           "definition": "body",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO",
+          "start": 4.56,
+          "end": 4.656,
+          "objectId": null
         },
         {
           "position": 17,
@@ -2630,7 +4161,10 @@
           "after": "",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 4.704,
+          "end": 4.8,
+          "objectId": null
         },
         {
           "position": 18,
@@ -2651,7 +4185,10 @@
               "definition": "ground",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 4.896,
+          "end": 5.344,
+          "objectId": null
         },
         {
           "position": 19,
@@ -2660,7 +4197,10 @@
           "after": "",
           "definition": "not (placed before a verb to negate it)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt",
+          "start": 5.792,
+          "end": 5.872,
+          "objectId": null
         },
         {
           "position": 20,
@@ -2669,7 +4209,10 @@
           "after": "",
           "definition": "managed to",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 6.0,
+          "end": 6.064,
+          "objectId": null
         },
         {
           "position": 21,
@@ -2678,7 +4221,10 @@
           "after": "",
           "definition": "string, rope",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-",
+          "start": 6.16,
+          "end": 6.32,
+          "objectId": null
         },
         {
           "position": 22,
@@ -2687,7 +4233,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 6.384,
+          "end": 6.496,
+          "objectId": null
         },
         {
           "position": 23,
@@ -2696,7 +4245,10 @@
           "after": ".",
           "definition": "untie",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 6.576,
+          "end": 6.96,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -2707,7 +4259,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-09.mp3",
+      "picture": null
     },
     {
       "pageNumber": 10,
@@ -2741,7 +4295,10 @@
               "definition": "that",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 0.016,
+          "end": 0.592,
+          "objectId": null
         },
         {
           "position": 1,
@@ -2750,7 +4307,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 0.688,
+          "end": 0.704,
+          "objectId": null
         },
         {
           "position": 2,
@@ -2759,7 +4319,10 @@
           "after": "",
           "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ti-yo-particle-yo:relational"
+          "dictionaryId": "en-ti-yo-particle-yo:relational",
+          "start": 0.768,
+          "end": 0.848,
+          "objectId": null
         },
         {
           "position": 3,
@@ -2768,7 +4331,10 @@
           "after": ",",
           "definition": "swum",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.928,
+          "end": 1.472,
+          "objectId": null
         },
         {
           "position": 4,
@@ -2789,7 +4355,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 1.824,
+          "end": 1.92,
+          "objectId": null
         },
         {
           "position": 5,
@@ -2798,7 +4367,10 @@
           "after": "",
           "definition": "and",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+          "dictionaryId": "en-si-yo-conj-YgERG4Og",
+          "start": 1.968,
+          "end": 2.032,
+          "objectId": null
         },
         {
           "position": 6,
@@ -2807,7 +4379,10 @@
           "after": "",
           "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ti-yo-particle-yo:relational"
+          "dictionaryId": "en-ti-yo-particle-yo:relational",
+          "start": 2.08,
+          "end": 2.128,
+          "objectId": null
         },
         {
           "position": 7,
@@ -2816,7 +4391,10 @@
           "after": "",
           "definition": "struggled",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 2.24,
+          "end": 2.944,
+          "objectId": null
         },
         {
           "position": 8,
@@ -2825,7 +4403,10 @@
           "after": ",",
           "definition": "for a long time",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-titi-yo-adv-sbu~-kMM"
+          "dictionaryId": "en-titi-yo-adv-sbu~-kMM",
+          "start": 3.04,
+          "end": 3.312,
+          "objectId": null
         },
         {
           "position": 9,
@@ -2834,7 +4415,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 3.408,
+          "end": 3.632,
+          "objectId": null
         },
         {
           "position": 10,
@@ -2843,7 +4427,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 3.696,
+          "end": 3.904,
+          "objectId": null
         },
         {
           "position": 11,
@@ -2852,7 +4439,10 @@
           "after": "",
           "definition": "to sink, to drown",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ri-yo-verb-f762r-U9"
+          "dictionaryId": "en-ri-yo-verb-f762r-U9",
+          "start": 3.952,
+          "end": 4.016,
+          "objectId": null
         },
         {
           "position": 12,
@@ -2873,7 +4463,10 @@
               "definition": "inside",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 4.128,
+          "end": 4.272,
+          "objectId": null
         },
         {
           "position": 13,
@@ -2882,7 +4475,10 @@
           "after": "",
           "definition": "water",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-omi-yo-noun-D0FoSQ44"
+          "dictionaryId": "en-omi-yo-noun-D0FoSQ44",
+          "start": 4.352,
+          "end": 4.48,
+          "objectId": null
         },
         {
           "position": 14,
@@ -2891,7 +4487,10 @@
           "after": "",
           "definition": "river",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-odo-yo-noun-X1qO2PE5"
+          "dictionaryId": "en-odo-yo-noun-X1qO2PE5",
+          "start": 4.544,
+          "end": 4.672,
+          "objectId": null
         },
         {
           "position": 15,
@@ -2900,11 +4499,16 @@
           "after": ".",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 4.8,
+          "end": 5.104,
+          "objectId": null
         }
       ],
       "phrases": [],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-10.mp3",
+      "picture": null
     },
     {
       "pageNumber": 11,
@@ -2921,7 +4525,10 @@
           "after": "",
           "definition": "this thing/person",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-eyi-yo-pron-LDYLkmvg"
+          "dictionaryId": "en-eyi-yo-pron-LDYLkmvg",
+          "start": 0.016,
+          "end": 0.272,
+          "objectId": null
         },
         {
           "position": 1,
@@ -2930,7 +4537,10 @@
           "after": "",
           "definition": "will, shall; marks the intentional aspect, representing an intention to do something. Sometimes described as a marker of future tense or volition.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-yoo-yo-verb-yo:intentional"
+          "dictionaryId": "en-yoo-yo-verb-yo:intentional",
+          "start": 0.336,
+          "end": 0.464,
+          "objectId": null
         },
         {
           "position": 2,
@@ -2939,7 +4549,10 @@
           "after": "",
           "definition": "to learn, teach, instruct, acquire",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kọ-yo-verb--ifUuvdL"
+          "dictionaryId": "en-kọ-yo-verb--ifUuvdL",
+          "start": 0.544,
+          "end": 0.656,
+          "objectId": null
         },
         {
           "position": 3,
@@ -2948,7 +4561,10 @@
           "after": "",
           "definition": "you (second-person singular non-honorific object pronoun following a high-tone monosyllabic verb)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọ-yo-pron-jyPyUtaA"
+          "dictionaryId": "en-ọ-yo-pron-jyPyUtaA",
+          "start": 0.752,
+          "end": 0.768,
+          "objectId": null
         },
         {
           "position": 4,
@@ -2969,7 +4585,10 @@
               "definition": "wisdom",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 0.816,
+          "end": 1.184,
+          "objectId": null
         },
         {
           "position": 5,
@@ -2978,7 +4597,10 @@
           "after": "",
           "definition": "the infinitive marker for verbs; to",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lati-yo-particle-NioWnJB4"
+          "dictionaryId": "en-lati-yo-particle-NioWnJB4",
+          "start": 1.28,
+          "end": 1.472,
+          "objectId": null
         },
         {
           "position": 6,
@@ -2987,7 +4609,10 @@
           "after": "",
           "definition": "stop",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 1.6,
+          "end": 1.792,
+          "objectId": null
         },
         {
           "position": 7,
@@ -2996,7 +4621,10 @@
           "after": "",
           "definition": "to look",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wo-yo-verb-p2wgJpFb"
+          "dictionaryId": "en-wo-yo-verb-p2wgJpFb",
+          "start": 1.856,
+          "end": 1.968,
+          "objectId": null
         },
         {
           "position": 8,
@@ -3005,7 +4633,10 @@
           "after": "",
           "definition": "me (first-person singular non-honorific object pronoun following a low- or mid-tone monosyllabic verb)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-mi-yo-pron--7efha72"
+          "dictionaryId": "en-mi-yo-pron--7efha72",
+          "start": 2.08,
+          "end": 2.432,
+          "objectId": null
         },
         {
           "position": 9,
@@ -3014,7 +4645,10 @@
           "after": "",
           "definition": "alternative spelling of bíi (“like, as”)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-bi-yo-conj-xVq35VRO"
+          "dictionaryId": "en-bi-yo-conj-xVq35VRO",
+          "start": 2.832,
+          "end": 3.104,
+          "objectId": null
         },
         {
           "position": 10,
@@ -3023,7 +4657,10 @@
           "after": "",
           "definition": "stupid person, idiot",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọdẹ-yo-noun-KGGWSUCC"
+          "dictionaryId": "en-ọdẹ-yo-noun-KGGWSUCC",
+          "start": 3.184,
+          "end": 3.424,
+          "objectId": null
         },
         {
           "position": 11,
@@ -3032,7 +4669,10 @@
           "after": ",",
           "definition": "anymore",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 3.504,
+          "end": 3.824,
+          "objectId": null
         },
         {
           "position": 12,
@@ -3041,7 +4681,10 @@
           "after": "",
           "definition": "you (emphatic second-person singular personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-iwọ-yo-pron-7bXPrtOL"
+          "dictionaryId": "en-iwọ-yo-pron-7bXPrtOL",
+          "start": 3.92,
+          "end": 4.048,
+          "objectId": null
         },
         {
           "position": 13,
@@ -3050,7 +4693,10 @@
           "after": "",
           "definition": "lazy person, laziness, idleness",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọlẹ-yo-noun-ffUryXRH"
+          "dictionaryId": "en-ọlẹ-yo-noun-ffUryXRH",
+          "start": 4.112,
+          "end": 4.24,
+          "objectId": null
         },
         {
           "position": 14,
@@ -3059,7 +4705,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 4.304,
+          "end": 4.528,
+          "objectId": null
         },
         {
           "position": 15,
@@ -3068,7 +4717,10 @@
           "after": ",’",
           "definition": "this",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-yii-yo-det-HreWAkEe"
+          "dictionaryId": "en-yii-yo-det-HreWAkEe",
+          "start": 4.592,
+          "end": 4.912,
+          "objectId": null
         },
         {
           "position": 16,
@@ -3077,7 +4729,10 @@
           "after": "",
           "definition": "to be (to have a quality or identification)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ni-yo-verb-2y4cGvZD"
+          "dictionaryId": "en-ni-yo-verb-2y4cGvZD",
+          "start": 5.12,
+          "end": 5.168,
+          "objectId": null
         },
         {
           "position": 17,
@@ -3086,7 +4741,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 5.216,
+          "end": 5.472,
+          "objectId": null
         },
         {
           "position": 18,
@@ -3095,7 +4753,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 5.552,
+          "end": 5.68,
+          "objectId": null
         },
         {
           "position": 19,
@@ -3104,7 +4765,10 @@
           "after": "",
           "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-n-yo-particle-yo:progressive"
+          "dictionaryId": "en-n-yo-particle-yo:progressive",
+          "start": 5.776,
+          "end": 5.824,
+          "objectId": null
         },
         {
           "position": 20,
@@ -3113,7 +4777,10 @@
           "after": ".",
           "definition": "to think",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ro-yo-verb-ci5lfH8k"
+          "dictionaryId": "en-ro-yo-verb-ci5lfH8k",
+          "start": 5.904,
+          "end": 6.176,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -3124,7 +4791,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-11.mp3",
+      "picture": null
     },
     {
       "pageNumber": 12,
@@ -3141,7 +4810,10 @@
           "after": "",
           "definition": "but, however",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ṣugbọn-yo-conj-hLMJpaam"
+          "dictionaryId": "en-ṣugbọn-yo-conj-hLMJpaam",
+          "start": 0.016,
+          "end": 0.352,
+          "objectId": null
         },
         {
           "position": 1,
@@ -3150,7 +4822,10 @@
           "after": "",
           "definition": "character, behavior",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-iwa-yo-noun-HH7RBIaf"
+          "dictionaryId": "en-iwa-yo-noun-HH7RBIaf",
+          "start": 0.416,
+          "end": 0.528,
+          "objectId": null
         },
         {
           "position": 2,
@@ -3159,7 +4834,10 @@
           "after": "",
           "definition": "wickedness",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.64,
+          "end": 0.976,
+          "objectId": null
         },
         {
           "position": 3,
@@ -3168,7 +4846,10 @@
           "after": "",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 1.072,
+          "end": 1.28,
+          "objectId": null
         },
         {
           "position": 4,
@@ -3177,7 +4858,10 @@
           "after": "",
           "definition": "not (placed before a verb to negate it)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt"
+          "dictionaryId": "en-ko-yo-particle-ZxlkYAyt",
+          "start": 1.936,
+          "end": 2.016,
+          "objectId": null
         },
         {
           "position": 5,
@@ -3186,7 +4870,10 @@
           "after": "",
           "definition": "to go",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR",
+          "start": 2.16,
+          "end": 2.224,
+          "objectId": null
         },
         {
           "position": 6,
@@ -3195,7 +4882,10 @@
           "after": ":",
           "definition": "for nothing",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 2.32,
+          "end": 2.608,
+          "objectId": null
         },
         {
           "position": 7,
@@ -3216,7 +4906,10 @@
               "definition": "top",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.704,
+          "end": 3.2,
+          "objectId": null
         },
         {
           "position": 8,
@@ -3237,7 +4930,10 @@
               "definition": "surface",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 4.368,
+          "end": 4.56,
+          "objectId": null
         },
         {
           "position": 9,
@@ -3246,7 +4942,10 @@
           "after": "",
           "definition": "sky",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọrun-yo-noun-BfUU-ufK"
+          "dictionaryId": "en-ọrun-yo-noun-BfUU-ufK",
+          "start": 4.64,
+          "end": 4.832,
+          "objectId": null
         },
         {
           "position": 10,
@@ -3255,7 +4954,10 @@
           "after": "",
           "definition": "to be far",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-jinna-yo-verb-hsUYe-Of"
+          "dictionaryId": "en-jinna-yo-verb-hsUYe-Of",
+          "start": 4.88,
+          "end": 5.04,
+          "objectId": null
         },
         {
           "position": 11,
@@ -3264,7 +4966,10 @@
           "after": ",",
           "definition": "far",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 5.088,
+          "end": 5.52,
+          "objectId": null
         },
         {
           "position": 12,
@@ -3273,7 +4978,10 @@
           "after": "",
           "definition": "bird",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ẹyẹ-yo-noun-elF57swP"
+          "dictionaryId": "en-ẹyẹ-yo-noun-elF57swP",
+          "start": 6.624,
+          "end": 6.768,
+          "objectId": null
         },
         {
           "position": 13,
@@ -3282,7 +4990,10 @@
           "after": "",
           "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg",
+          "start": 6.864,
+          "end": 7.024,
+          "objectId": null
         },
         {
           "position": 14,
@@ -3291,7 +5002,10 @@
           "after": "",
           "definition": "one",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA",
+          "start": 7.12,
+          "end": 7.248,
+          "objectId": null
         },
         {
           "position": 15,
@@ -3300,7 +5014,10 @@
           "after": "",
           "definition": "to see, to find",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ri-yo-verb-VTH1XXwJ"
+          "dictionaryId": "en-ri-yo-verb-VTH1XXwJ",
+          "start": 7.344,
+          "end": 7.44,
+          "objectId": null
         },
         {
           "position": 16,
@@ -3309,7 +5026,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 7.504,
+          "end": 7.776,
+          "objectId": null
         },
         {
           "position": 17,
@@ -3318,7 +5038,10 @@
           "after": "",
           "definition": "small, little, young",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG"
+          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG",
+          "start": 7.824,
+          "end": 8.064,
+          "objectId": null
         },
         {
           "position": 18,
@@ -3327,7 +5050,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 8.16,
+          "end": 8.496,
+          "objectId": null
         },
         {
           "position": 19,
@@ -3348,7 +5074,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 8.848,
+          "end": 8.912,
+          "objectId": null
         },
         {
           "position": 20,
@@ -3357,7 +5086,10 @@
           "after": "",
           "definition": "floating",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 8.976,
+          "end": 9.232,
+          "objectId": null
         },
         {
           "position": 21,
@@ -3378,7 +5110,10 @@
               "definition": "top",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 9.328,
+          "end": 9.536,
+          "objectId": null
         },
         {
           "position": 22,
@@ -3387,7 +5122,10 @@
           "after": "",
           "definition": "water",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-omi-yo-noun-D0FoSQ44"
+          "dictionaryId": "en-omi-yo-noun-D0FoSQ44",
+          "start": 9.616,
+          "end": 9.92,
+          "objectId": null
         },
         {
           "position": 23,
@@ -3408,7 +5146,10 @@
               "definition": "bottom",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 10.016,
+          "end": 10.592,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -3443,7 +5184,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-12.mp3",
+      "picture": null
     },
     {
       "pageNumber": 13,
@@ -3460,7 +5203,10 @@
           "after": "",
           "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg",
+          "start": 0.016,
+          "end": 0.496,
+          "objectId": null
         },
         {
           "position": 1,
@@ -3469,7 +5215,10 @@
           "after": "",
           "definition": "which, who, that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ti-yo-pron-cP87o~K-"
+          "dictionaryId": "en-ti-yo-pron-cP87o~K-",
+          "start": 0.608,
+          "end": 0.672,
+          "objectId": null
         },
         {
           "position": 2,
@@ -3478,7 +5227,10 @@
           "after": "",
           "definition": "hunger",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.752,
+          "end": 0.864,
+          "objectId": null
         },
         {
           "position": 3,
@@ -3487,7 +5239,10 @@
           "after": "",
           "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ti-yo-particle-yo:relational"
+          "dictionaryId": "en-ti-yo-particle-yo:relational",
+          "start": 0.912,
+          "end": 0.992,
+          "objectId": null
         },
         {
           "position": 4,
@@ -3496,7 +5251,10 @@
           "after": "",
           "definition": "to kill",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pa-yo-verb-Ps~5DR-I"
+          "dictionaryId": "en-pa-yo-verb-Ps~5DR-I",
+          "start": 1.088,
+          "end": 1.2,
+          "objectId": null
         },
         {
           "position": 5,
@@ -3505,7 +5263,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 1.264,
+          "end": 1.504,
+          "objectId": null
         },
         {
           "position": 6,
@@ -3514,7 +5275,10 @@
           "after": "",
           "definition": "to fly",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-fo-yo-verb-VbVz4JiY"
+          "dictionaryId": "en-fo-yo-verb-VbVz4JiY",
+          "start": 1.632,
+          "end": 1.76,
+          "objectId": null
         },
         {
           "position": 7,
@@ -3535,7 +5299,10 @@
               "definition": "ground",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 1.808,
+          "end": 2.016,
+          "objectId": null
         },
         {
           "position": 8,
@@ -3561,7 +5328,10 @@
               "definition": "that",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.16,
+          "end": 2.496,
+          "objectId": null
         },
         {
           "position": 9,
@@ -3570,7 +5340,10 @@
           "after": "",
           "definition": "water",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-omi-yo-noun-D0FoSQ44"
+          "dictionaryId": "en-omi-yo-noun-D0FoSQ44",
+          "start": 2.544,
+          "end": 2.656,
+          "objectId": null
         },
         {
           "position": 10,
@@ -3579,7 +5352,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 2.736,
+          "end": 2.896,
+          "objectId": null
         },
         {
           "position": 11,
@@ -3588,7 +5364,10 @@
           "after": "",
           "definition": "to be (have a location in space)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH",
+          "start": 2.96,
+          "end": 3.056,
+          "objectId": null
         },
         {
           "position": 12,
@@ -3597,7 +5376,10 @@
           "after": "",
           "definition": "the infinitive marker for verbs; to",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lati-yo-particle-NioWnJB4"
+          "dictionaryId": "en-lati-yo-particle-NioWnJB4",
+          "start": 3.136,
+          "end": 3.312,
+          "objectId": null
         },
         {
           "position": 13,
@@ -3606,7 +5388,10 @@
           "after": "",
           "definition": "to take; to transport",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-gbe-yo-verb-64NgipkB"
+          "dictionaryId": "en-gbe-yo-verb-64NgipkB",
+          "start": 3.408,
+          "end": 3.536,
+          "objectId": null
         },
         {
           "position": 14,
@@ -3615,7 +5400,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 3.584,
+          "end": 3.696,
+          "objectId": null
         },
         {
           "position": 15,
@@ -3624,7 +5412,10 @@
           "after": "",
           "definition": "small, little, young",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG"
+          "dictionaryId": "en-kekere-yo-adj-HY~3XVkG",
+          "start": 3.76,
+          "end": 4.032,
+          "objectId": null
         },
         {
           "position": 16,
@@ -3633,7 +5424,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 4.112,
+          "end": 4.4,
+          "objectId": null
         },
         {
           "position": 17,
@@ -3642,7 +5436,10 @@
           "after": "",
           "definition": "to eat, to consume",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-jẹ-yo-verb-SyGD8zoG"
+          "dictionaryId": "en-jẹ-yo-verb-SyGD8zoG",
+          "start": 4.944,
+          "end": 5.056,
+          "objectId": null
         },
         {
           "position": 18,
@@ -3651,7 +5448,10 @@
           "after": "",
           "definition": "alternative spelling of bíi (“like, as”)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-bi-yo-conj-xVq35VRO"
+          "dictionaryId": "en-bi-yo-conj-xVq35VRO",
+          "start": 5.12,
+          "end": 5.168,
+          "objectId": null
         },
         {
           "position": 19,
@@ -3660,7 +5460,10 @@
           "after": "",
           "definition": "food",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ounjẹ-yo-noun-wfAmWC~m"
+          "dictionaryId": "en-ounjẹ-yo-noun-wfAmWC~m",
+          "start": 5.248,
+          "end": 5.472,
+          "objectId": null
         },
         {
           "position": 20,
@@ -3669,7 +5472,10 @@
           "after": ".",
           "definition": "evening, night (7pm to 10pm)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-alẹ-yo-noun-IueUTUNa"
+          "dictionaryId": "en-alẹ-yo-noun-IueUTUNa",
+          "start": 5.552,
+          "end": 5.952,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -3686,7 +5492,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-13.mp3",
+      "picture": null
     },
     {
       "pageNumber": 14,
@@ -3715,7 +5523,10 @@
               "definition": "that",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 0.016,
+          "end": 0.384,
+          "objectId": null
         },
         {
           "position": 1,
@@ -3724,7 +5535,10 @@
           "after": "",
           "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg",
+          "start": 0.48,
+          "end": 0.624,
+          "objectId": null
         },
         {
           "position": 2,
@@ -3733,7 +5547,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 0.688,
+          "end": 0.8,
+          "objectId": null
         },
         {
           "position": 3,
@@ -3742,7 +5559,10 @@
           "after": "",
           "definition": "grabbed",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.928,
+          "end": 1.008,
+          "objectId": null
         },
         {
           "position": 4,
@@ -3751,7 +5571,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 1.072,
+          "end": 1.264,
+          "objectId": null
         },
         {
           "position": 5,
@@ -3760,7 +5583,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 1.312,
+          "end": 1.408,
+          "objectId": null
         },
         {
           "position": 6,
@@ -3769,7 +5595,10 @@
           "after": "",
           "definition": "to catch",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-mu-yo-verb-~neHFCn2"
+          "dictionaryId": "en-mu-yo-verb-~neHFCn2",
+          "start": 1.504,
+          "end": 1.776,
+          "objectId": null
         },
         {
           "position": 7,
@@ -3778,7 +5607,10 @@
           "after": "",
           "definition": "with; and",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pẹlu-yo-conj-b9iIfinG"
+          "dictionaryId": "en-pẹlu-yo-conj-b9iIfinG",
+          "start": 1.856,
+          "end": 2.064,
+          "objectId": null
         },
         {
           "position": 8,
@@ -3787,7 +5619,10 @@
           "after": "",
           "definition": "Precedes a noun to mark it as plural.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-awọn-yo-particle--7pL~mlv"
+          "dictionaryId": "en-awọn-yo-particle--7pL~mlv",
+          "start": 2.112,
+          "end": 2.24,
+          "objectId": null
         },
         {
           "position": 9,
@@ -3796,7 +5631,10 @@
           "after": "",
           "definition": "nail (may refer to nails of either the toe or finger), claw",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-eekanna-yo-noun--i6-cGwP"
+          "dictionaryId": "en-eekanna-yo-noun--i6-cGwP",
+          "start": 2.288,
+          "end": 2.592,
+          "objectId": null
         },
         {
           "position": 10,
@@ -3805,7 +5643,10 @@
           "after": "",
           "definition": "long and dangling",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 2.656,
+          "end": 3.344,
+          "objectId": null
         },
         {
           "position": 11,
@@ -3814,7 +5655,10 @@
           "after": "",
           "definition": "foot, leg",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ẹsẹ-yo-noun-Xac9Gpm4"
+          "dictionaryId": "en-ẹsẹ-yo-noun-Xac9Gpm4",
+          "start": 3.392,
+          "end": 3.552,
+          "objectId": null
         },
         {
           "position": 12,
@@ -3823,7 +5667,10 @@
           "after": "",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 3.632,
+          "end": 3.792,
+          "objectId": null
         },
         {
           "position": 13,
@@ -3832,7 +5679,10 @@
           "after": "",
           "definition": "to be (to have a quality or identification)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ni-yo-verb-2y4cGvZD"
+          "dictionaryId": "en-ni-yo-verb-2y4cGvZD",
+          "start": 4.304,
+          "end": 4.352,
+          "objectId": null
         },
         {
           "position": 14,
@@ -3841,7 +5691,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 4.4,
+          "end": 4.64,
+          "objectId": null
         },
         {
           "position": 15,
@@ -3850,7 +5703,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 4.704,
+          "end": 4.992,
+          "objectId": null
         },
         {
           "position": 16,
@@ -3859,7 +5715,10 @@
           "after": "",
           "definition": "finally",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 5.36,
+          "end": 5.408,
+          "objectId": null
         },
         {
           "position": 17,
@@ -3868,7 +5727,10 @@
           "after": "",
           "definition": "to remember",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ranti-yo-verb-OC7Eux0Z"
+          "dictionaryId": "en-ranti-yo-verb-OC7Eux0Z",
+          "start": 5.472,
+          "end": 5.664,
+          "objectId": null
         },
         {
           "position": 18,
@@ -3877,7 +5739,10 @@
           "after": "",
           "definition": "that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0",
+          "start": 5.776,
+          "end": 6.224,
+          "objectId": null
         },
         {
           "position": 19,
@@ -3886,7 +5751,10 @@
           "after": "",
           "definition": "he/she/it (emphatic third-person singular personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa",
+          "start": 6.368,
+          "end": 6.528,
+          "objectId": null
         },
         {
           "position": 20,
@@ -3895,7 +5763,10 @@
           "after": "",
           "definition": "Marks the relational aspect. By itself, it may refer to an action that has already occurred, but it implies that the relevance or effect of said action is still ongoing.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ti-yo-particle-yo:relational"
+          "dictionaryId": "en-ti-yo-particle-yo:relational",
+          "start": 6.592,
+          "end": 6.688,
+          "objectId": null
         },
         {
           "position": 21,
@@ -3904,7 +5775,10 @@
           "after": "",
           "definition": "tied",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 6.784,
+          "end": 6.848,
+          "objectId": null
         },
         {
           "position": 22,
@@ -3913,7 +5787,10 @@
           "after": "",
           "definition": "body",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO",
+          "start": 6.912,
+          "end": 7.024,
+          "objectId": null
         },
         {
           "position": 23,
@@ -3922,7 +5799,10 @@
           "after": "",
           "definition": "he/she/it (emphatic third-person singular personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa",
+          "start": 7.072,
+          "end": 7.2,
+          "objectId": null
         },
         {
           "position": 24,
@@ -3931,7 +5811,10 @@
           "after": "",
           "definition": "to",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 7.296,
+          "end": 7.648,
+          "objectId": null
         },
         {
           "position": 25,
@@ -3940,7 +5823,10 @@
           "after": "",
           "definition": "shrew; (in particular) Nigerian shrew",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-asin-yo-noun-8BT69Ijo"
+          "dictionaryId": "en-asin-yo-noun-8BT69Ijo",
+          "start": 8.016,
+          "end": 8.208,
+          "objectId": null
         },
         {
           "position": 26,
@@ -3949,7 +5835,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 8.304,
+          "end": 8.512,
+          "objectId": null
         },
         {
           "position": 27,
@@ -3958,7 +5847,10 @@
           "after": "",
           "definition": "with; and",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pẹlu-yo-conj-b9iIfinG"
+          "dictionaryId": "en-pẹlu-yo-conj-b9iIfinG",
+          "start": 8.592,
+          "end": 8.8,
+          "objectId": null
         },
         {
           "position": 28,
@@ -3967,7 +5859,10 @@
           "after": ".",
           "definition": "string, rope",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-"
+          "dictionaryId": "en-okun-yo-noun-mZhKsCJ-",
+          "start": 8.88,
+          "end": 9.264,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -3984,7 +5879,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-14.mp3",
+      "picture": null
     },
     {
       "pageNumber": 15,
@@ -4001,7 +5898,10 @@
           "after": ",",
           "definition": "up",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.016,
+          "end": 0.336,
+          "objectId": null
         },
         {
           "position": 1,
@@ -4010,7 +5910,10 @@
           "after": "",
           "definition": "up",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.432,
+          "end": 0.672,
+          "objectId": null
         },
         {
           "position": 2,
@@ -4031,7 +5934,10 @@
               "definition": "face",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 0.784,
+          "end": 1.024,
+          "objectId": null
         },
         {
           "position": 3,
@@ -4040,7 +5946,10 @@
           "after": "",
           "definition": "sky",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọrun-yo-noun-BfUU-ufK"
+          "dictionaryId": "en-ọrun-yo-noun-BfUU-ufK",
+          "start": 1.072,
+          "end": 1.536,
+          "objectId": null
         },
         {
           "position": 4,
@@ -4049,7 +5958,10 @@
           "after": "",
           "definition": "focus marker",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 1.904,
+          "end": 1.984,
+          "objectId": null
         },
         {
           "position": 5,
@@ -4058,7 +5970,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 2.032,
+          "end": 2.384,
+          "objectId": null
         },
         {
           "position": 6,
@@ -4067,7 +5982,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 2.448,
+          "end": 2.624,
+          "objectId": null
         },
         {
           "position": 7,
@@ -4076,7 +5994,10 @@
           "after": "",
           "definition": "Marks the imperfective or progressive aspect, for actions that are not completed.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-n-yo-particle-yo:progressive"
+          "dictionaryId": "en-n-yo-particle-yo:progressive",
+          "start": 2.752,
+          "end": 2.784,
+          "objectId": null
         },
         {
           "position": 8,
@@ -4085,7 +6006,10 @@
           "after": ",",
           "definition": "to go",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR"
+          "dictionaryId": "en-lọ-yo-verb-gNM9bcDR",
+          "start": 2.848,
+          "end": 3.152,
+          "objectId": null
         },
         {
           "position": 9,
@@ -4094,7 +6018,10 @@
           "after": "",
           "definition": "until",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-titi-yo-adv-LjIA3oS5"
+          "dictionaryId": "en-titi-yo-adv-LjIA3oS5",
+          "start": 3.952,
+          "end": 4.224,
+          "objectId": null
         },
         {
           "position": 10,
@@ -4103,7 +6030,10 @@
           "after": "",
           "definition": "which, who, that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ti-yo-pron-cP87o~K-"
+          "dictionaryId": "en-ti-yo-pron-cP87o~K-",
+          "start": 4.336,
+          "end": 4.624,
+          "objectId": null
         },
         {
           "position": 11,
@@ -4112,7 +6042,10 @@
           "after": "",
           "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg",
+          "start": 4.752,
+          "end": 4.896,
+          "objectId": null
         },
         {
           "position": 12,
@@ -4121,7 +6054,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 5.008,
+          "end": 5.264,
+          "objectId": null
         },
         {
           "position": 13,
@@ -4130,7 +6066,10 @@
           "after": "",
           "definition": "eventually",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 5.408,
+          "end": 5.488,
+          "objectId": null
         },
         {
           "position": 14,
@@ -4139,7 +6078,10 @@
           "after": "",
           "definition": "to perch",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ba-yo-verb-55lIxNau"
+          "dictionaryId": "en-ba-yo-verb-55lIxNau",
+          "start": 5.6,
+          "end": 5.712,
+          "objectId": null
         },
         {
           "position": 15,
@@ -4160,7 +6102,10 @@
               "definition": "top",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 5.84,
+          "end": 6.048,
+          "objectId": null
         },
         {
           "position": 16,
@@ -4169,7 +6114,10 @@
           "after": "",
           "definition": "branch, offshoot",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ẹka-yo-noun-dV-FDcaZ"
+          "dictionaryId": "en-ẹka-yo-noun-dV-FDcaZ",
+          "start": 6.128,
+          "end": 6.336,
+          "objectId": null
         },
         {
           "position": 17,
@@ -4190,7 +6138,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 6.416,
+          "end": 6.48,
+          "objectId": null
         },
         {
           "position": 18,
@@ -4199,7 +6150,10 @@
           "after": "",
           "definition": "to be tall",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ga-yo-verb-lfyLYT4c"
+          "dictionaryId": "en-ga-yo-verb-lfyLYT4c",
+          "start": 6.544,
+          "end": 6.656,
+          "objectId": null
         },
         {
           "position": 19,
@@ -4220,7 +6174,10 @@
               "definition": "to go",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 6.72,
+          "end": 7.2,
+          "objectId": null
         },
         {
           "position": 20,
@@ -4241,7 +6198,10 @@
               "definition": "top",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 7.84,
+          "end": 7.984,
+          "objectId": null
         },
         {
           "position": 21,
@@ -4250,7 +6210,10 @@
           "after": "",
           "definition": "tree",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-igi-yo-noun-3Jxe24st"
+          "dictionaryId": "en-igi-yo-noun-3Jxe24st",
+          "start": 8.032,
+          "end": 8.144,
+          "objectId": null
         },
         {
           "position": 22,
@@ -4259,7 +6222,10 @@
           "after": "",
           "definition": "one",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA",
+          "start": 8.224,
+          "end": 8.336,
+          "objectId": null
         },
         {
           "position": 23,
@@ -4280,7 +6246,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 8.384,
+          "end": 8.496,
+          "objectId": null
         },
         {
           "position": 24,
@@ -4289,7 +6258,10 @@
           "after": "",
           "definition": "to be (have a location in space)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH",
+          "start": 8.64,
+          "end": 8.896,
+          "objectId": null
         },
         {
           "position": 25,
@@ -4310,7 +6282,10 @@
               "definition": "vicinity",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 9.424,
+          "end": 10.144,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -4333,7 +6308,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-15.mp3",
+      "picture": null
     },
     {
       "pageNumber": 16,
@@ -4350,7 +6327,10 @@
           "after": "",
           "definition": "time, occasion, season",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-igba-yo-noun-s4mxjECd"
+          "dictionaryId": "en-igba-yo-noun-s4mxjECd",
+          "start": 0.016,
+          "end": 0.24,
+          "objectId": null
         },
         {
           "position": 1,
@@ -4359,7 +6339,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 0.304,
+          "end": 0.464,
+          "objectId": null
         },
         {
           "position": 2,
@@ -4368,7 +6351,10 @@
           "after": "",
           "definition": "was (focus marker)",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 0.528,
+          "end": 0.608,
+          "objectId": null
         },
         {
           "position": 3,
@@ -4377,7 +6363,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 0.672,
+          "end": 0.976,
+          "objectId": null
         },
         {
           "position": 4,
@@ -4386,7 +6375,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 1.04,
+          "end": 1.168,
+          "objectId": null
         },
         {
           "position": 5,
@@ -4395,7 +6387,10 @@
           "after": "",
           "definition": "come",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wa-yo-verb-nBljbd6i"
+          "dictionaryId": "en-wa-yo-verb-nBljbd6i",
+          "start": 1.248,
+          "end": 1.312,
+          "objectId": null
         },
         {
           "position": 6,
@@ -4404,7 +6399,10 @@
           "after": "",
           "definition": "to see, to find",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ri-yo-verb-VTH1XXwJ"
+          "dictionaryId": "en-ri-yo-verb-VTH1XXwJ",
+          "start": 1.408,
+          "end": 1.68,
+          "objectId": null
         },
         {
           "position": 7,
@@ -4413,7 +6411,10 @@
           "after": "",
           "definition": "mistake, error",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 1.776,
+          "end": 2.144,
+          "objectId": null
         },
         {
           "position": 8,
@@ -4434,7 +6435,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.208,
+          "end": 2.304,
+          "objectId": null
         },
         {
           "position": 9,
@@ -4443,7 +6447,10 @@
           "after": "",
           "definition": "to be (have a location in space)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wa-yo-verb-mcVLJuTH"
+          "dictionaryId": "en-wa-yo-verb-mcVLJuTH",
+          "start": 2.368,
+          "end": 2.432,
+          "objectId": null
         },
         {
           "position": 10,
@@ -4464,7 +6471,10 @@
               "definition": "inside",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.512,
+          "end": 2.672,
+          "objectId": null
         },
         {
           "position": 11,
@@ -4473,7 +6483,10 @@
           "after": "",
           "definition": "character, behavior",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-iwa-yo-noun-HH7RBIaf"
+          "dictionaryId": "en-iwa-yo-noun-HH7RBIaf",
+          "start": 2.752,
+          "end": 2.864,
+          "objectId": null
         },
         {
           "position": 12,
@@ -4482,7 +6495,10 @@
           "after": ".",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 2.992,
+          "end": 3.2,
+          "objectId": null
         },
         {
           "position": 13,
@@ -4491,7 +6507,10 @@
           "after": "",
           "definition": "at, in (used when no movement is implied)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ni-yo-prep-sMSnxPOE"
+          "dictionaryId": "en-ni-yo-prep-sMSnxPOE",
+          "start": 3.728,
+          "end": 3.776,
+          "objectId": null
         },
         {
           "position": 14,
@@ -4500,7 +6519,10 @@
           "after": "",
           "definition": "setting (a trap)",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 3.84,
+          "end": 4.032,
+          "objectId": null
         },
         {
           "position": 15,
@@ -4509,7 +6531,10 @@
           "after": "",
           "definition": "animal trap, snare",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pakute-yo-noun-N~8GlLtL"
+          "dictionaryId": "en-pakute-yo-noun-N~8GlLtL",
+          "start": 4.128,
+          "end": 4.464,
+          "objectId": null
         },
         {
           "position": 16,
@@ -4518,7 +6543,10 @@
           "after": "",
           "definition": "for, on behalf of",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~",
+          "start": 4.512,
+          "end": 4.624,
+          "objectId": null
         },
         {
           "position": 17,
@@ -4527,7 +6555,10 @@
           "after": "",
           "definition": "friend",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọrẹ-yo-noun-zeSFN8os"
+          "dictionaryId": "en-ọrẹ-yo-noun-zeSFN8os",
+          "start": 4.672,
+          "end": 4.816,
+          "objectId": null
         },
         {
           "position": 18,
@@ -4536,7 +6567,10 @@
           "after": ",",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 4.896,
+          "end": 5.136,
+          "objectId": null
         },
         {
           "position": 19,
@@ -4545,7 +6579,10 @@
           "after": "",
           "definition": "toad, frog, known for being inedible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP"
+          "dictionaryId": "en-ọpọlọ-yo-noun-Vao1OFFP",
+          "start": 5.824,
+          "end": 6.096,
+          "objectId": null
         },
         {
           "position": 20,
@@ -4554,7 +6591,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 6.16,
+          "end": 6.24,
+          "objectId": null
         },
         {
           "position": 21,
@@ -4563,7 +6603,10 @@
           "after": "",
           "definition": "to hunt; to set a trap",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-dẹ-yo-verb-vVYafK00"
+          "dictionaryId": "en-dẹ-yo-verb-vVYafK00",
+          "start": 6.304,
+          "end": 6.384,
+          "objectId": null
         },
         {
           "position": 22,
@@ -4572,7 +6615,10 @@
           "after": "",
           "definition": "animal trap, snare",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pakute-yo-noun-N~8GlLtL"
+          "dictionaryId": "en-pakute-yo-noun-N~8GlLtL",
+          "start": 6.432,
+          "end": 6.8,
+          "objectId": null
         },
         {
           "position": 23,
@@ -4581,7 +6627,10 @@
           "after": "",
           "definition": "for, on behalf of",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~",
+          "start": 6.896,
+          "end": 7.04,
+          "objectId": null
         },
         {
           "position": 24,
@@ -4590,7 +6639,10 @@
           "after": "",
           "definition": "body",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO",
+          "start": 7.12,
+          "end": 7.248,
+          "objectId": null
         },
         {
           "position": 25,
@@ -4599,7 +6651,10 @@
           "after": "",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 7.296,
+          "end": 7.376,
+          "objectId": null
         },
         {
           "position": 26,
@@ -4608,7 +6663,10 @@
           "after": ",",
           "definition": "as well, also",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 7.424,
+          "end": 7.984,
+          "objectId": null
         },
         {
           "position": 27,
@@ -4617,7 +6675,10 @@
           "after": "",
           "definition": "he/she/it (third-person singular non-honorific personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-o-yo-pron-4Mn4psTI"
+          "dictionaryId": "en-o-yo-pron-4Mn4psTI",
+          "start": 8.752,
+          "end": 8.784,
+          "objectId": null
         },
         {
           "position": 28,
@@ -4626,7 +6687,10 @@
           "after": "",
           "definition": "and",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-si-yo-conj-YgERG4Og"
+          "dictionaryId": "en-si-yo-conj-YgERG4Og",
+          "start": 8.944,
+          "end": 9.008,
+          "objectId": null
         },
         {
           "position": 29,
@@ -4635,7 +6699,10 @@
           "after": "",
           "definition": "chose, decided",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 9.152,
+          "end": 9.36,
+          "objectId": null
         },
         {
           "position": 30,
@@ -4644,7 +6711,10 @@
           "after": "",
           "definition": "destiny, fate",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kadara-yo-noun-R1PAjHye"
+          "dictionaryId": "en-kadara-yo-noun-R1PAjHye",
+          "start": 9.424,
+          "end": 9.712,
+          "objectId": null
         },
         {
           "position": 31,
@@ -4653,7 +6723,10 @@
           "after": "",
           "definition": "body",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO"
+          "dictionaryId": "en-ara-yo-noun-Iw2DWNyO",
+          "start": 9.76,
+          "end": 9.872,
+          "objectId": null
         },
         {
           "position": 32,
@@ -4674,7 +6747,10 @@
               "definition": "his",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 9.952,
+          "end": 10.176,
+          "objectId": null
         },
         {
           "position": 33,
@@ -4683,7 +6759,10 @@
           "after": ".",
           "definition": "also, too",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-adv-gfFjydy1"
+          "dictionaryId": "en-naa-yo-adv-gfFjydy1",
+          "start": 10.24,
+          "end": 10.512,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -4724,7 +6803,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-16.mp3",
+      "picture": null
     },
     {
       "pageNumber": 17,
@@ -4753,7 +6834,10 @@
               "definition": "now",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 0.032,
+          "end": 0.608,
+          "objectId": null
         },
         {
           "position": 1,
@@ -4762,7 +6846,10 @@
           "after": "",
           "definition": "A general name for the hawk or kite, but (in particular) the Black-winged kite",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg"
+          "dictionaryId": "en-aṣa-yo-noun-VJEre0Jg",
+          "start": 0.704,
+          "end": 0.88,
+          "objectId": null
         },
         {
           "position": 2,
@@ -4771,7 +6858,10 @@
           "after": "",
           "definition": "of a particular or previously mentioned entity; that, the",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-det-IKzkcowd"
+          "dictionaryId": "en-naa-yo-det-IKzkcowd",
+          "start": 1.008,
+          "end": 1.264,
+          "objectId": null
         },
         {
           "position": 3,
@@ -4780,7 +6870,10 @@
           "after": "",
           "definition": "will, shall; marks the intentional aspect, representing an intention to do something. Sometimes described as a marker of future tense or volition.",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-yoo-yo-verb-yo:intentional"
+          "dictionaryId": "en-yoo-yo-verb-yo:intentional",
+          "start": 1.328,
+          "end": 1.44,
+          "objectId": null
         },
         {
           "position": 4,
@@ -4789,7 +6882,10 @@
           "after": "",
           "definition": "to eat, to consume",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-jẹ-yo-verb-SyGD8zoG"
+          "dictionaryId": "en-jẹ-yo-verb-SyGD8zoG",
+          "start": 1.552,
+          "end": 1.872,
+          "objectId": null
         },
         {
           "position": 5,
@@ -4798,7 +6894,10 @@
           "after": "",
           "definition": "he/she/it (emphatic third-person singular personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-oun-yo-pron-2kZhZxpa"
+          "dictionaryId": "en-oun-yo-pron-2kZhZxpa",
+          "start": 2.08,
+          "end": 2.288,
+          "objectId": null
         },
         {
           "position": 6,
@@ -4807,7 +6906,10 @@
           "after": "",
           "definition": "also, too",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-naa-yo-adv-gfFjydy1"
+          "dictionaryId": "en-naa-yo-adv-gfFjydy1",
+          "start": 2.384,
+          "end": 2.704,
+          "objectId": null
         },
         {
           "position": 7,
@@ -4816,7 +6918,10 @@
           "after": "",
           "definition": "on account of; because of",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-nitori-yo-prep-54C0NpmI"
+          "dictionaryId": "en-nitori-yo-prep-54C0NpmI",
+          "start": 2.752,
+          "end": 3.072,
+          "objectId": null
         },
         {
           "position": 8,
@@ -4825,7 +6930,10 @@
           "after": "",
           "definition": "plan",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 3.136,
+          "end": 3.472,
+          "objectId": null
         },
         {
           "position": 9,
@@ -4834,7 +6942,10 @@
           "after": "",
           "definition": "wicked",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 3.584,
+          "end": 3.808,
+          "objectId": null
         },
         {
           "position": 10,
@@ -4843,11 +6954,16 @@
           "after": ".",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 3.888,
+          "end": 4.128,
+          "objectId": null
         }
       ],
       "phrases": [],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-17.mp3",
+      "picture": null
     },
     {
       "pageNumber": 18,
@@ -4864,7 +6980,10 @@
           "after": "",
           "definition": "proverb, adage, saying",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-owe-yo-noun-sRKITWSV"
+          "dictionaryId": "en-owe-yo-noun-sRKITWSV",
+          "start": 0.016,
+          "end": 0.192,
+          "objectId": null
         },
         {
           "position": 1,
@@ -4873,7 +6992,10 @@
           "after": "",
           "definition": "land, earth, soil",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ilẹ-yo-noun-3j-~5Sdn"
+          "dictionaryId": "en-ilẹ-yo-noun-3j-~5Sdn",
+          "start": 0.24,
+          "end": 0.368,
+          "objectId": null
         },
         {
           "position": 2,
@@ -4882,7 +7004,10 @@
           "after": "",
           "definition": "Africa (the continent south of Europe and between the Atlantic and Indian Oceans)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-Afirika-yo-name-Oq80NWGp"
+          "dictionaryId": "en-Afirika-yo-name-Oq80NWGp",
+          "start": 0.416,
+          "end": 0.784,
+          "objectId": null
         },
         {
           "position": 3,
@@ -4891,7 +7016,10 @@
           "after": "",
           "definition": "one",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-kan-yo-adj-dpLDrTVA"
+          "dictionaryId": "en-kan-yo-adj-dpLDrTVA",
+          "start": 0.864,
+          "end": 0.976,
+          "objectId": null
         },
         {
           "position": 4,
@@ -4900,7 +7028,10 @@
           "after": "",
           "definition": "to say",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-wi-yo-verb-KlHIAFBs"
+          "dictionaryId": "en-wi-yo-verb-KlHIAFBs",
+          "start": 1.056,
+          "end": 1.12,
+          "objectId": null
         },
         {
           "position": 5,
@@ -4909,7 +7040,10 @@
           "after": " ...",
           "definition": "that",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pe-yo-conj-jn~AI2r0"
+          "dictionaryId": "en-pe-yo-conj-jn~AI2r0",
+          "start": 1.184,
+          "end": 1.584,
+          "objectId": null
         },
         {
           "position": 6,
@@ -4930,7 +7064,10 @@
               "definition": "do",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.096,
+          "end": 2.304,
+          "objectId": null
         },
         {
           "position": 7,
@@ -4939,7 +7076,10 @@
           "after": "",
           "definition": "to dig; to dig up",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-gbẹ-yo-verb-GZs1ZXrQ"
+          "dictionaryId": "en-gbẹ-yo-verb-GZs1ZXrQ",
+          "start": 2.384,
+          "end": 2.576,
+          "objectId": null
         },
         {
           "position": 8,
@@ -4948,7 +7088,10 @@
           "after": "",
           "definition": "pit",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 2.624,
+          "end": 2.832,
+          "objectId": null
         },
         {
           "position": 9,
@@ -4969,7 +7112,10 @@
               "definition": "it",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 2.912,
+          "end": 3.056,
+          "objectId": null
         },
         {
           "position": 10,
@@ -4978,7 +7124,10 @@
           "after": "",
           "definition": "to be deep",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 3.12,
+          "end": 3.296,
+          "objectId": null
         },
         {
           "position": 11,
@@ -4987,7 +7136,10 @@
           "after": "",
           "definition": "very much",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-pupọ-yo-adv-lzAcG~yq"
+          "dictionaryId": "en-pupọ-yo-adv-lzAcG~yq",
+          "start": 3.344,
+          "end": 3.568,
+          "objectId": null
         },
         {
           "position": 12,
@@ -4996,7 +7148,10 @@
           "after": "",
           "definition": "for, on behalf of",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-fun-yo-prep-3UkI~3X~"
+          "dictionaryId": "en-fun-yo-prep-3UkI~3X~",
+          "start": 3.648,
+          "end": 3.728,
+          "objectId": null
         },
         {
           "position": 13,
@@ -5005,7 +7160,10 @@
           "after": "",
           "definition": "enemy",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-ọta-yo-noun-ZhDMVSRp"
+          "dictionaryId": "en-ọta-yo-noun-ZhDMVSRp",
+          "start": 3.808,
+          "end": 4.032,
+          "objectId": null
         },
         {
           "position": 14,
@@ -5014,7 +7172,10 @@
           "after": "",
           "definition": "your (second-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-8myUeo8-"
+          "dictionaryId": "en-rẹ-yo-det-8myUeo8-",
+          "start": 4.176,
+          "end": 4.48,
+          "objectId": null
         },
         {
           "position": 15,
@@ -5040,7 +7201,10 @@
               "definition": "that",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 5.072,
+          "end": 5.44,
+          "objectId": null
         },
         {
           "position": 16,
@@ -5049,7 +7213,10 @@
           "after": "",
           "definition": "you (emphatic second-person singular personal pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-iwọ-yo-pron-7bXPrtOL"
+          "dictionaryId": "en-iwọ-yo-pron-7bXPrtOL",
+          "start": 5.504,
+          "end": 5.616,
+          "objectId": null
         },
         {
           "position": 17,
@@ -5075,7 +7242,10 @@
               "definition": "your",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 5.664,
+          "end": 6.208,
+          "objectId": null
         },
         {
           "position": 18,
@@ -5084,7 +7254,10 @@
           "after": "",
           "definition": "even",
           "definitionSource": "ai",
-          "dictionaryId": null
+          "dictionaryId": null,
+          "start": 6.368,
+          "end": 6.736,
+          "objectId": null
         },
         {
           "position": 19,
@@ -5093,7 +7266,10 @@
           "after": "",
           "definition": "to be able, can, to be possible",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-le-yo-verb-nYZfFGVO"
+          "dictionaryId": "en-le-yo-verb-nYZfFGVO",
+          "start": 6.816,
+          "end": 6.864,
+          "objectId": null
         },
         {
           "position": 20,
@@ -5102,7 +7278,10 @@
           "after": "",
           "definition": "to fall, to drop, to slip off",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-bọ-yo-verb-yh3FeAWn"
+          "dictionaryId": "en-bọ-yo-verb-yh3FeAWn",
+          "start": 6.976,
+          "end": 7.088,
+          "objectId": null
         },
         {
           "position": 21,
@@ -5123,7 +7302,10 @@
               "definition": "inside",
               "definitionSource": "ai"
             }
-          ]
+          ],
+          "start": 7.168,
+          "end": 7.392,
+          "objectId": null
         },
         {
           "position": 22,
@@ -5132,7 +7314,10 @@
           "after": ".’",
           "definition": "his/her/its (third-person singular possessive pronoun)",
           "definitionSource": "dictionary",
-          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3"
+          "dictionaryId": "en-rẹ-yo-det-dHZ~lsv3",
+          "start": 7.488,
+          "end": 7.76,
+          "objectId": null
         }
       ],
       "phrases": [
@@ -5149,7 +7334,9 @@
           "source": "ai"
         }
       ],
-      "definedBy": "gemini-3.7-flash"
+      "definedBy": "gemini-3.7-flash",
+      "audioUrl": "audio/page-18.mp3",
+      "picture": null
     }
   ]
 }

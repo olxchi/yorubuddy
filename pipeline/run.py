@@ -12,16 +12,21 @@ from functools import cache
 from typing import Callable
 
 import dictionary
+import draw
+import publish
 import voice
 from define import DefineError, define_story, summarize
 from fuelix import FuelixError
 from paths import (
     PIPELINE_DIR,
+    REPO_DIR,
     audio_dir,
     available_stories,
     info_path,
     load_json,
     save_json,
+    scenes_path,
+    site_dir,
     stage_path,
     story_text_path,
 )
@@ -108,6 +113,48 @@ def voice_files(story_id):
     return [path.parent / p["file"] for p in load_json(path)["pages"]]
 
 
+def build_draw(story_id):
+    split = load_json(stage_path(story_id, "split"))
+    path = scenes_path(story_id)
+    scenes = draw.load_scenes(path) if path.exists() else {}
+    return draw.draw_story(split, scenes, stage_path(story_id, "pictures").parent)
+
+
+def draw_inputs(story_id):
+    """The story's scenes.py (if it has one), and all the shared drawing code."""
+    scenes = [scenes_path(story_id)] if scenes_path(story_id).exists() else []
+    return [stage_path(story_id, "split"), PIPELINE_DIR / "draw.py",
+            *sorted((PIPELINE_DIR / "pictures").glob("*.py")), *scenes]
+
+
+def drawn_pictures(story_id):
+    """The .svg files the draw stage made last time (none if it never ran)."""
+    path = stage_path(story_id, "pictures")
+    if not path.exists():
+        return []
+    return [path.parent / p["file"] for p in load_json(path)["pages"]]
+
+
+def build_publish(story_id):
+    defined = load_json(stage_path(story_id, "defined"))
+    voice_path = stage_path(story_id, "voice")
+    voice_list = load_json(voice_path) if voice_path.exists() else None
+    pictures_path = stage_path(story_id, "pictures")
+    pictures = load_json(pictures_path) if pictures_path.exists() else None
+    return publish.publish_story(defined, voice_list, voice_path.parent, site_dir(story_id), pictures)
+
+
+def published_files(story_id):
+    """The .mp3 and .svg files the publish stage made last time (none if it never ran)."""
+    path = site_dir(story_id) / "story.json"
+    if not path.exists():
+        return []
+    pages = load_json(path)["pages"]
+    audio = [path.parent / p["audioUrl"] for p in pages if p["audioUrl"]]
+    pictures = [path.parent / p["picture"]["file"] for p in pages if p.get("picture")]
+    return audio + pictures
+
+
 STAGES = [
     Stage(
         name="split",
@@ -131,8 +178,23 @@ STAGES = [
         build=build_voice,
         also_makes=voice_files,  # the audio isn't in git, so a fresh copy remakes it
     ),
-    # Next: "upload" (step 7, Supabase). Tap-to-hear needs no stage of its own:
-    # the website plays the word's stretch of the page audio (voice.json timings).
+    Stage(
+        name="draw",
+        inputs=draw_inputs,
+        output=lambda sid: stage_path(sid, "pictures"),
+        build=build_draw,
+        also_makes=drawn_pictures,
+    ),
+    Stage(
+        name="publish",
+        inputs=lambda sid: [stage_path(sid, "defined"), stage_path(sid, "voice"),
+                            stage_path(sid, "pictures"), PIPELINE_DIR / "publish.py"],
+        output=lambda sid: site_dir(sid) / "story.json",
+        build=build_publish,
+        also_makes=published_files,
+    ),
+    # Tap-to-hear needs no stage of its own: the website plays the word's
+    # stretch of the page audio, using the word timings in story.json.
 ]
 
 
@@ -154,7 +216,7 @@ def run_story(story_id, stages=STAGES, log=print):
         log(f"  {stage.name:<8} running")
         save_json(stage.build(story_id), output)
         ran.append(stage.name)
-        log(f"  {stage.name:<8} wrote {output.relative_to(PIPELINE_DIR)}")
+        log(f"  {stage.name:<8} wrote {output.relative_to(REPO_DIR)}")
     return ran
 
 

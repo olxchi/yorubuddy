@@ -48,8 +48,8 @@ def test_missing_extra_file_is_not_up_to_date(tmp_path):
 @pytest.fixture
 def fake_stage(tmp_path, monkeypatch):
     """A stage that reads in.txt, writes out.json, and counts its runs."""
-    # run_story prints paths relative to the pipeline folder; point it at tmp.
-    monkeypatch.setattr("run.PIPELINE_DIR", tmp_path)
+    # run_story prints paths relative to the repo folder; point it at tmp.
+    monkeypatch.setattr("run.REPO_DIR", tmp_path)
     calls = []
 
     def build(story_id):
