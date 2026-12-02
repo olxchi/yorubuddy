@@ -33,6 +33,10 @@ def frog(eyes="open", mouth="smile", arm=False):
                 s += f'<path d="M{cx-7} 23 a7 7 0 0 1 14 0 z" fill="{leg}"></path>'
             if eyes == "smug":
                 s += f'<path d="M{cx-7} 22 a7 6 0 0 1 14 0 z" fill="{leg}"></path>'
+            if eyes == "sad":  # heavy lids, brows rising toward the middle
+                inner, outer = (cx + 7, cx - 8) if cx < 48 else (cx - 7, cx + 8)
+                s += (f'<path d="M{cx-7} 23 a7 7 0 0 1 14 0 z" fill="{leg}"></path>'
+                      f'<path d="M{outer} 15 L{inner} 9" stroke="#1F2A2E" stroke-width="3" stroke-linecap="round"></path>')
             if eyes == "angry":  # brows slanting down toward the middle
                 inner, outer = (cx + 7, cx - 8) if cx < 48 else (cx - 7, cx + 8)
                 s += f'<path d="M{outer} 11 L{inner} 17" stroke="#1F2A2E" stroke-width="3.5" stroke-linecap="round"></path>'
@@ -68,6 +72,8 @@ def shrew(eyes="open", mouth="smile", tail=True, knot=False):
         s += '<path d="M82 34 q4 3 8 0" stroke="#1F2A2E" stroke-width="2" fill="none" stroke-linecap="round"></path>'
     elif eyes == "wide":
         s += '<circle cx="86" cy="33" r="4.5" fill="#FFFFFF"></circle><circle cx="86" cy="33" r="2" fill="#1F2A2E"></circle>'
+    elif eyes == "dead":
+        s += '<path d="M82.5 29.5 l7 7 M89.5 29.5 l-7 7" stroke="#1F2A2E" stroke-width="2.2" stroke-linecap="round"></path>'
     elif eyes == "scared":
         s += ('<circle cx="86" cy="33" r="5.2" fill="#FFFFFF"></circle><circle cx="87" cy="33" r="2.2" fill="#1F2A2E"></circle>'
               '<path d="M79 25 q7 -6 13 -2" stroke="#4A3B30" stroke-width="2" fill="none" stroke-linecap="round"></path>'
@@ -90,8 +96,10 @@ def tree(w=300, h=360):
                       '<circle cx="225" cy="135" r="60" fill="#5A9C52"></circle>')
 
 
-def tall_tree():
-    return 260, 520, ('<rect x="104" y="80" width="56" height="440" rx="10" fill="#7E5236"></rect>'
+def tall_tree(far=False):
+    """A tall tree. far=True keeps the trunk going down past the picture (for pages high up)."""
+    trunk = 440 + (FAR if far else 0)
+    return 260, 520, (f'<rect x="104" y="80" width="56" height="{trunk}" rx="10" fill="#7E5236"></rect>'
                       '<circle cx="132" cy="70" r="70" fill="#4E8F4A"></circle>'
                       '<circle cx="80" cy="170" r="46" fill="#5A9C52"></circle>'
                       '<circle cx="190" cy="230" r="52" fill="#5A9C52"></circle>'
@@ -210,14 +218,17 @@ def lilypad():
                      '<circle cx="54" cy="20" r="9" fill="#F4A6C1"></circle><circle cx="54" cy="20" r="3.5" fill="#FFE08A"></circle>')
 
 
-def splash():
-    return 160, 110, ('<path d="M20 100 Q30 40 50 70 Q60 10 80 64 Q100 6 110 70 Q130 40 140 100 Z" fill="#A9D6EA"></path>'
-                      '<circle cx="30" cy="30" r="7" fill="#A9D6EA"></circle><circle cx="130" cy="24" r="6" fill="#A9D6EA"></circle>'
-                      '<circle cx="80" cy="8" r="5" fill="#A9D6EA"></circle>')
+def splash(color="#6FB3D2", light="#A9D6EA"):
+    """Water thrown up out of the river: the river's own colour, with its light wave lines.
+    The bottom edge is wide and flat so it sits on the water and blends into it."""
+    return 160, 110, (f'<path d="M0 110 Q22 100 26 74 Q34 46 50 72 Q58 16 80 62 Q102 10 110 72 Q126 46 134 74 Q138 100 160 110 Z" fill="{color}"></path>'
+                      f'<circle cx="30" cy="34" r="7" fill="{color}"></circle><circle cx="132" cy="28" r="6" fill="{color}"></circle>'
+                      f'<circle cx="80" cy="10" r="5" fill="{color}"></circle><circle cx="108" cy="26" r="3.5" fill="{color}"></circle>'
+                      f'<path d="M58 66 q4 -14 12 -22 M96 64 q2 -12 -2 -22" stroke="{light}" stroke-width="3" fill="none" stroke-linecap="round"></path>')
 
 
 def bubbles():
-    return 70, 140, "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="#DFF1F8" stroke-width="3"></circle>'
+    return 70, 140, tap_area(70, 140) + "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="#DFF1F8" stroke-width="3"></circle>'
                             for x, y, r in [(30, 120, 12), (48, 84, 9), (24, 56, 7), (44, 28, 5), (30, 8, 4)])
 
 
@@ -279,8 +290,14 @@ def mound():
     return 200, 70, '<path d="M0 70 Q60 0 120 20 Q170 30 200 70 Z" fill="#8A5A3B"></path>'
 
 
+def tap_area(w, h, x=0, y=0):
+    """An invisible box that still catches taps: for pieces drawn with thin lines (arrows,
+    bubbles), so they can be tapped anywhere inside, not only on the lines."""
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="transparent"></rect>'
+
+
 def arrows_up():
-    return 60, 130, ('<path d="M10 40 L30 14 L50 40 M10 80 L30 54 L50 80 M10 120 L30 94 L50 120" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>')
+    return 60, 130, (tap_area(60, 130) + '<path d="M10 40 L30 14 L50 40 M10 80 L30 54 L50 80 M10 120 L30 94 L50 120" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>')
 
 
 def banner():
@@ -311,7 +328,10 @@ def frog_hand():
 
 
 def tail_piece():
-    return 40, 34, '<path d="M38 8 C20 10 8 18 4 30" stroke="#B4948A" stroke-width="4" fill="none" stroke-linecap="round"></path>'
+    """A shrew's tail on its own. An invisible wide band along it makes it easy to tap."""
+    d = "M38 8 C20 10 8 18 4 30"
+    return 40, 34, (f'<path d="{d}" stroke="transparent" stroke-width="16" fill="none" stroke-linecap="round"></path>'
+                    f'<path d="{d}" stroke="#B4948A" stroke-width="4" fill="none" stroke-linecap="round"></path>')
 
 
 def ripple():
@@ -323,7 +343,8 @@ def beak():
 
 
 def sky_region():
-    return PIC_W, 300, ""
+    """The top of the sky, as a big tappable area. It's see-through but still catches taps."""
+    return PIC_W, 300, f'<rect x="0" y="0" width="{PIC_W}" height="300" fill="transparent"></rect>'
 
 
 def line(x1, y1, x2, y2, cx=None, cy=None, color="#C9A26B", width=4, dash=None):
@@ -352,8 +373,17 @@ def shrew_head():
                     '<ellipse cx="22" cy="43" rx="7" ry="4" fill="#6E5D4F"></ellipse><ellipse cx="40" cy="43" rx="7" ry="4" fill="#6E5D4F"></ellipse>')
 
 
-def room():
-    """Inside the hole: a round wooden chamber with roots and a curved floor."""
+def room(far=False):
+    """Inside the hole: a round wooden chamber with roots and a curved floor.
+    far=True keeps the floor going left, right and down past the picture, to fill the screen
+    (the dark earth around the chamber is the scene's background colour)."""
+    if far:
+        floor = (f'<path d="M{-FAR} 420 L0 420 Q640 384 1280 420 L{PIC_W + FAR} 420 L{PIC_W + FAR} {PIC_H + FAR} '
+                 f'L{-FAR} {PIC_H + FAR} Z" fill="#7E5236"></path>'
+                 f'<path d="M{-FAR} 420 L0 420 Q640 384 1280 420 L{PIC_W + FAR} 420" stroke="#6B4A30" stroke-width="8" fill="none"></path>')
+    else:
+        floor = ('<path d="M0 420 Q640 384 1280 420 V520 H0 Z" fill="#7E5236"></path>'
+                 '<path d="M0 420 Q640 384 1280 420" stroke="#6B4A30" stroke-width="8" fill="none"></path>')
     roots = "".join(f'<path d="M{x} 0 q{d} {h/2} 0 {h}" stroke="#6B4A30" stroke-width="6" fill="none" stroke-linecap="round"></path>'
                     for x, d, h in [(140, 14, 70), (330, -12, 46), (520, 10, 84), (760, -14, 60), (900, 12, 40)])
     grain = "".join(f'<path d="M{x} {y} q60 -26 120 0" stroke="#9A6B43" stroke-width="4" fill="none" stroke-linecap="round"></path>'
@@ -361,9 +391,7 @@ def room():
     return PIC_W, PIC_H, ('<rect x="0" y="0" width="1280" height="520" fill="#5C3D26"></rect>'
                           '<ellipse cx="620" cy="290" rx="700" ry="300" fill="#A87A50"></ellipse>'
                           '<ellipse cx="560" cy="250" rx="500" ry="210" fill="#B48557"></ellipse>'
-                          f'{grain}{roots}'
-                          '<path d="M0 420 Q640 384 1280 420 V520 H0 Z" fill="#7E5236"></path>'
-                          '<path d="M0 420 Q640 384 1280 420" stroke="#6B4A30" stroke-width="8" fill="none"></path>')
+                          f'{grain}{roots}{floor}')
 
 
 def doorway():
@@ -394,9 +422,18 @@ def bank_land(e=520, far=False):
                           f'<path d="M{left} 300 L{e} 300 Q{e+80} 300 {e+92} 370" stroke="#93BE77" stroke-width="12" fill="none"></path>')
 
 
-def far_water(top, color="#4F97BC"):
-    """Water from height `top` down, as far as the screen goes in every direction (not clickable)."""
-    return PIC_W, PIC_H, f'<rect x="{-FAR}" y="{top}" width="{PIC_W + 2 * FAR}" height="{PIC_H - top + FAR}" fill="{color}"></rect>'
+def far_water(top, color="#4F97BC", band=None):
+    """Water from height `top` down, as far as the screen goes in every direction (not clickable).
+    band: the colour of a thin light line along the surface, if the water up close has one."""
+    water = f'<rect x="{-FAR}" y="{top}" width="{PIC_W + 2 * FAR}" height="{PIC_H - top + FAR}" fill="{color}"></rect>'
+    if band:
+        water += f'<rect x="{-FAR}" y="{top}" width="{PIC_W + 2 * FAR}" height="10" fill="{band}"></rect>'
+    return PIC_W, PIC_H, water
+
+
+def far_ground(top, color):
+    """Ground (or a riverbed) from height `top` down, as far as the screen goes (not clickable)."""
+    return far_water(top, color)
 
 
 def frog_dive():
@@ -422,3 +459,183 @@ def river_c(w, h, color):
 
 def cord(x1, y1, x2, y2):
     return line(x1, y1, x2, y2, (x1 + x2) / 2, (y1 + y2) / 2, color="#6B4A30", width=4)
+
+
+# ---- Pieces added for pages 8-18 ----
+
+
+def shrew_tail():
+    """Just the shrew's tail and knot, in the shrew sprite's own box (120 x 64): placed exactly
+    like the shrew, it lies on top of his tail, so the tail can be tapped and lit on its own."""
+    return 120, 64, ('<path d="M24 46 C10 48 4 54 3 62" stroke="#B4948A" stroke-width="3" fill="none" stroke-linecap="round"></path>'
+                     '<path d="M24 46 C10 48 4 54 3 62" stroke="transparent" stroke-width="14" fill="none"></path>'
+                     '<circle cx="4" cy="61" r="3.6" fill="#C9A26B" stroke="#8A6A3E" stroke-width="1.2"></circle>')
+
+
+UPRIGHT_KNOT = (62, 197)   # the knot at the tip of shrew_upright()'s tail
+
+
+def shrew_upright(part="body"):
+    """The shrew upright in the water, splashing: arms up, scared, tail hanging down with the knot.
+    part="body" is everything but the tail; part="tail" is only the tail and knot, in the same
+    box, so the tail can be its own tappable object placed exactly over him."""
+    body, head, dark = "#8B7765", "#9A8574", "#5E4E42"
+    if part == "tail":
+        return 120, 200, ('<path d="M60 148 C46 166 72 180 62 197" stroke="#B4948A" stroke-width="4" fill="none" stroke-linecap="round"></path>'
+                          '<path d="M60 148 C46 166 72 180 62 197" stroke="transparent" stroke-width="16" fill="none"></path>'
+                          '<circle cx="62" cy="196" r="4.5" fill="#C9A26B" stroke="#8A6A3E" stroke-width="1.4"></circle>')
+    return 120, 200, (
+        # arms flailing: one up and out to the left, one out to the right under his snout
+        f'<path d="M40 86 Q20 70 14 46" stroke="{body}" stroke-width="8" fill="none" stroke-linecap="round"></path>'
+        f'<circle cx="14" cy="44" r="5.5" fill="{dark}"></circle>'
+        f'<path d="M82 92 Q102 98 114 84" stroke="{body}" stroke-width="8" fill="none" stroke-linecap="round"></path>'
+        f'<circle cx="115" cy="82" r="5.5" fill="{dark}"></circle>'
+        f'<ellipse cx="60" cy="108" rx="30" ry="44" fill="{body}"></ellipse>'
+        f'<ellipse cx="62" cy="54" rx="26" ry="22" fill="{head}"></ellipse>'
+        f'<path d="M76 44 Q100 48 112 58 Q98 66 78 66 Z" fill="{head}"></path>'
+        '<circle cx="111" cy="58" r="3.8" fill="#E39AA0"></circle>'
+        '<circle cx="47" cy="36" r="8.5" fill="#A89382"></circle><circle cx="47" cy="36" r="4.2" fill="#E6B8B8"></circle>'
+        '<circle cx="70" cy="47" r="5.6" fill="#FFFFFF"></circle><circle cx="71" cy="47" r="2.4" fill="#1F2A2E"></circle>'
+        '<path d="M62 38 q7 -6 14 -2" stroke="#4A3B30" stroke-width="2" fill="none" stroke-linecap="round"></path>'
+        f'<ellipse cx="94" cy="66" rx="3.2" ry="2.8" fill="{dark}"></ellipse>'
+        f'<path d="M100 53 l12 -6 M100 58 l12 4" stroke="{dark}" stroke-width="1.2" stroke-linecap="round"></path>'
+        '<path d="M38 22 l-6 -6 M50 14 l-2 -8 M64 12 l2 -8" stroke="#4A5A5E" stroke-width="2" stroke-linecap="round"></path>')
+
+
+def water_cut(w, h, color="#5DA6C8"):
+    """The river from the surface down, close up: no riverbed in view."""
+    rings = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="#B9E0EF" stroke-width="2"></circle>'
+                    for x, y, r in [(120, 140, 7), (150, 100, 4), (1120, 180, 8), (1090, 130, 5), (900, 220, 3)] if y < h)
+    return w, h, (f'<rect x="0" y="0" width="{w}" height="{h}" fill="{color}"></rect>'
+                  f'<rect x="0" y="0" width="{w}" height="10" fill="#A9D6EA"></rect>{rings}')
+
+
+def see_through_water(top, color="#5DA6C8", opacity=0.45):
+    """A see-through layer of water from the surface down, laid over whatever is half under it."""
+    return PIC_W, PIC_H, f'<rect x="0" y="{top}" width="{PIC_W}" height="{PIC_H - top}" fill="{color}" opacity="{opacity}"></rect>'
+
+
+def hawk_side(legs=True):
+    """A hawk gliding, seen from the side, facing left: wings spread back, hooked beak,
+    a sharp eye looking down. legs=False leaves out the tucked-up feet (for talons_grip())."""
+    brown, dark, wing, cream, gold = "#8B5A2B", "#5E3B1C", "#7A4E25", "#F1E3CC", "#F2B531"
+    feet = f'<path d="M118 84 l-5 9 M130 84 l-2 9" stroke="{gold}" stroke-width="3.5" stroke-linecap="round"></path>' if legs else ""
+    return 240, 110, (
+        f'<path d="M168 56 L232 38 L238 64 L170 72 Z" fill="{dark}"></path>'                       # tail
+        f'<path d="M112 52 Q142 0 204 2 Q174 26 152 56 Z" fill="{dark}"></path>'                   # far wing
+        f'<ellipse cx="120" cy="62" rx="62" ry="22" fill="{brown}"></ellipse>'
+        f'<ellipse cx="110" cy="72" rx="44" ry="10" fill="{cream}"></ellipse>'
+        f'<path d="M94 58 Q132 28 200 30 Q180 54 152 74 Q118 82 94 58 Z" fill="{wing}"></path>'   # near wing
+        f'<path d="M150 42 l26 -2 M156 52 l30 -4 M160 62 l26 -2" stroke="{dark}" stroke-width="3" stroke-linecap="round"></path>'
+        f'{feet}'
+        f'<circle cx="56" cy="50" r="21" fill="{brown}"></circle>'
+        f'<path d="M37 46 Q16 48 20 66 Q28 58 40 58 Z" fill="{gold}"></path>'                       # hooked beak
+        '<circle cx="50" cy="46" r="5.8" fill="#FFFFFF"></circle><circle cx="48.6" cy="49" r="2.8" fill="#1F2A2E"></circle>'
+        f'<path d="M41 37 L59 42" stroke="{dark}" stroke-width="3.5" stroke-linecap="round"></path>')
+
+
+def talons_grip():
+    """The hawk's two legs reaching down, long curved claws closing around something below."""
+    gold, claw = "#F2B531", "#3A2A1C"
+    leg = lambda x: (f'<path d="M{x} 0 L{x} 58" stroke="{gold}" stroke-width="7" stroke-linecap="round"></path>'
+                     f'<path d="M{x} 58 q-16 2 -18 20 M{x} 58 q0 10 -2 24 M{x} 58 q16 2 18 20" stroke="{gold}" stroke-width="5" fill="none" stroke-linecap="round"></path>'
+                     f'<path d="M{x-18} 78 l-1 7 M{x-2} 82 l0 7 M{x+18} 78 l1 7" stroke="{claw}" stroke-width="4" stroke-linecap="round"></path>')
+    return 90, 92, tap_area(90, 62) + leg(24) + leg(66)      # the legs and the gap between them
+
+
+def lift_lines():
+    """Short streaks either side of something being yanked upwards."""
+    return 160, 90, ('<path d="M10 80 v-44 M26 70 v-56 M134 70 v-56 M150 80 v-44" stroke="#FFFFFF" stroke-width="5" '
+                     'stroke-linecap="round" opacity="0.85"></path>')
+
+
+HAWK_HOLD = (22, 88)   # in hawk_perched("holding"): the knot on the tail tip hanging from his beak
+
+
+def hawk_perched(head="up"):
+    """The side-view hawk (as on pages 12-14) standing on a branch: wings folded, facing left.
+    His feet are at the bottom (y 166), to stand on whatever is under him.
+        head="up"      looking ahead
+        head="hungry"  head turned down to the left, beak open: eyeing something below
+        head="eat"     hunched over, head down between his feet, beak open over what he holds"""
+    brown, dark, wing, cream, gold = "#8B5A2B", "#5E3B1C", "#7A4E25", "#F1E3CC", "#F2B531"
+    feet = (f'<path d="M68 160 q-10 0 -12 6 M68 160 q2 4 0 7 M88 160 q-10 0 -12 6 M88 160 q2 4 0 7" '
+            f'stroke="{gold}" stroke-width="4" fill="none" stroke-linecap="round"></path>')
+    if head == "eat":
+        return 150, 170, (
+            f'<path d="M100 92 L146 64 L150 88 L104 110 Z" fill="{dark}"></path>'                 # tail, raised
+            f'<path d="M76 126 L68 160 M94 124 L88 160" stroke="{gold}" stroke-width="6" stroke-linecap="round"></path>' + feet +
+            f'<ellipse cx="88" cy="102" rx="46" ry="30" fill="{brown}" transform="rotate(-18 88 102)"></ellipse>'
+            f'<path d="M64 84 Q106 62 142 78 Q120 104 82 108 Z" fill="{wing}"></path>'
+            f'<path d="M96 76 l16 8 M104 88 l16 8" stroke="{dark}" stroke-width="3" stroke-linecap="round"></path>'
+            f'<ellipse cx="58" cy="110" rx="18" ry="16" fill="{brown}"></ellipse>'                 # neck, bent down
+            f'<circle cx="44" cy="124" r="20" fill="{brown}"></circle>'
+            f'<path d="M30 126 Q18 140 26 156 Q30 144 40 138 Z" fill="{gold}"></path>'             # beak open,
+            f'<path d="M38 140 Q34 150 38 158 Q44 150 48 140 Z" fill="#D99A22"></path>'           # over the shrew
+            '<circle cx="40" cy="117" r="5.2" fill="#FFFFFF"></circle><circle cx="38.5" cy="120" r="2.6" fill="#1F2A2E"></circle>'
+            f'<path d="M30 108 L48 113" stroke="{dark}" stroke-width="3.5" stroke-linecap="round"></path>')
+    if head == "holding":
+        # Beak shut on the last of the shrew: only the tip of his tail hangs out, with the knot
+        # (at HAWK_HOLD) where the rope is tied. His eye is on the frog below.
+        face = (f'<circle cx="52" cy="46" r="22" fill="{brown}"></circle>'
+                '<path d="M24 60 C18 70 28 78 22 88" stroke="#B4948A" stroke-width="3" fill="none" stroke-linecap="round"></path>'
+                '<circle cx="22" cy="88" r="3.8" fill="#C9A26B" stroke="#8A6A3E" stroke-width="1.2"></circle>'
+                f'<path d="M34 44 Q12 48 16 66 Q24 58 36 56 Z" fill="{gold}"></path>'                # upper beak
+                f'<path d="M32 56 Q24 60 22 64 Q32 64 40 58 Z" fill="#D99A22"></path>'               # lower beak, shut
+                '<circle cx="44" cy="44" r="6" fill="#FFFFFF"></circle><circle cx="41.5" cy="47" r="3" fill="#1F2A2E"></circle>'
+                f'<path d="M34 32 L54 40" stroke="{dark}" stroke-width="4" stroke-linecap="round"></path>')
+    elif head == "hungry":
+        face = (f'<circle cx="52" cy="46" r="22" fill="{brown}"></circle>'
+                f'<path d="M34 44 Q12 48 16 66 Q24 56 36 54 Z" fill="{gold}"></path>'                # upper beak
+                f'<path d="M32 58 Q26 68 32 74 Q38 66 42 58 Z" fill="#D99A22"></path>'               # lower beak, open
+                '<path d="M30 60 q-5 4 -3 9" stroke="#E27D8C" stroke-width="3" fill="none" stroke-linecap="round"></path>'
+                '<circle cx="44" cy="44" r="6" fill="#FFFFFF"></circle><circle cx="41.5" cy="47" r="3" fill="#1F2A2E"></circle>'
+                f'<path d="M34 32 L54 40" stroke="{dark}" stroke-width="4" stroke-linecap="round"></path>')
+    else:
+        face = (f'<circle cx="58" cy="40" r="22" fill="{brown}"></circle>'
+                f'<path d="M40 36 Q18 38 22 56 Q30 48 42 48 Z" fill="{gold}"></path>'               # hooked beak
+                '<circle cx="52" cy="36" r="5.6" fill="#FFFFFF"></circle><circle cx="50.5" cy="38" r="2.6" fill="#1F2A2E"></circle>'
+                f'<path d="M43 27 L61 32" stroke="{dark}" stroke-width="3.5" stroke-linecap="round"></path>')
+    return 150, 170, (
+        f'<path d="M94 112 L136 166 L114 170 L80 122 Z" fill="{dark}"></path>'                     # tail
+        f'<ellipse cx="80" cy="94" rx="34" ry="50" fill="{brown}" transform="rotate(22 80 94)"></ellipse>'
+        f'<ellipse cx="68" cy="102" rx="17" ry="34" fill="{cream}" transform="rotate(22 68 102)"></ellipse>'
+        f'<path d="M86 58 Q126 84 120 144 Q96 128 76 96 Z" fill="{wing}"></path>'                 # folded wing
+        f'<path d="M96 84 l14 12 M98 100 l14 14 M100 116 l12 12" stroke="{dark}" stroke-width="3" stroke-linecap="round"></path>'
+        f'<path d="M72 136 L68 160 M90 134 L88 160" stroke="{gold}" stroke-width="6" stroke-linecap="round"></path>' + feet + face)
+
+
+SHREW_REAR_KNOT = (56, 8)    # in shrew_rear(): the knot at the tip of the tail
+
+
+FROG_REAR_FOOT = (22, 10)    # in frog_rear(): the left foot, where the rope is tied
+
+
+def shrew_rear():
+    """The shrew going head first into a hole: only his back end shows, hind feet and tail up,
+    the tail tip knotted."""
+    body, dark = "#8B7765", "#6E5D4F"
+    return 90, 200, (f'<path d="M44 52 C40 34 62 26 56 8" stroke="#B4948A" stroke-width="3.5" fill="none" stroke-linecap="round"></path>'
+                     f'<path d="M18 200 L18 96 A26 44 0 0 1 70 96 L70 200 Z" fill="{body}"></path>'
+                     f'<ellipse cx="30" cy="54" rx="6" ry="9" fill="{dark}" transform="rotate(-20 30 54)"></ellipse>'
+                     f'<ellipse cx="58" cy="54" rx="6" ry="9" fill="{dark}" transform="rotate(20 58 54)"></ellipse>'
+                     '<circle cx="56" cy="8" r="4" fill="#C9A26B" stroke="#8A6A3E" stroke-width="1.2"></circle>')
+
+
+def frog_rear():
+    """The toad going head first into a hole: only his back end shows, legs kicking up."""
+    body, leg = "#5BAF4A", "#4C9A3C"
+    return 110, 210, (f'<path d="M36 70 Q14 50 22 14 M74 70 Q96 50 88 14" stroke="{leg}" stroke-width="12" fill="none" stroke-linecap="round"></path>'
+                      f'<ellipse cx="20" cy="10" rx="12" ry="6" fill="{leg}" transform="rotate(-20 20 10)"></ellipse>'
+                      f'<ellipse cx="90" cy="10" rx="12" ry="6" fill="{leg}" transform="rotate(20 90 10)"></ellipse>'
+                      f'<path d="M19 210 L19 104 A36 46 0 0 1 91 104 L91 210 Z" fill="{body}"></path>'
+                      '<path d="M35 210 L35 112 A20 30 0 0 1 75 112 L75 210 Z" fill="#8FCB7A"></path>')
+
+
+def pit_front(ground="#C9B27A"):
+    """Everything of pit() in front of its opening, in the same box: the front of the rim and
+    the ground below it. Drawn over whatever is going into the pit, so it disappears down
+    inside past the pit's front edge."""
+    # Taller than pit() (to y 200) so the ground in front also hides things as they fall further.
+    return 320, 200, (f'<path d="M0 64 L28 64 A132 42 0 0 0 292 64 L320 64 L320 200 L0 200 Z" fill="{ground}"></path>'
+                      '<path d="M4 60 A156 52 0 0 0 316 60 L292 64 A132 42 0 0 1 28 64 Z" fill="#8A5A3B"></path>')

@@ -20,6 +20,7 @@ from fuelix import FuelixError
 from paths import (
     PIPELINE_DIR,
     REPO_DIR,
+    SITE_STORIES_DIR,
     audio_dir,
     available_stories,
     info_path,
@@ -141,7 +142,8 @@ def build_publish(story_id):
     voice_list = load_json(voice_path) if voice_path.exists() else None
     pictures_path = stage_path(story_id, "pictures")
     pictures = load_json(pictures_path) if pictures_path.exists() else None
-    return publish.publish_story(defined, voice_list, voice_path.parent, site_dir(story_id), pictures)
+    return publish.publish_story(defined, voice_list, voice_path.parent, site_dir(story_id), pictures,
+                                 load_info(story_id))
 
 
 def published_files(story_id):
@@ -188,7 +190,7 @@ STAGES = [
     Stage(
         name="publish",
         inputs=lambda sid: [stage_path(sid, "defined"), stage_path(sid, "voice"),
-                            stage_path(sid, "pictures"), PIPELINE_DIR / "publish.py"],
+                            stage_path(sid, "pictures"), info_path(sid), PIPELINE_DIR / "publish.py"],
         output=lambda sid: site_dir(sid) / "story.json",
         build=build_publish,
         also_makes=published_files,
@@ -236,6 +238,18 @@ def main():
         except (DefineError, FuelixError, ValueError) as error:
             print(f"  stopped: {error}")
             print("  Pages already done are saved. Run again to continue.")
+
+    # The website's front page: a card for every published story. It's quick, so it's
+    # simply remade every time.
+    try:
+        library = publish.build_library(SITE_STORIES_DIR)
+    except ValueError as error:
+        print(f"library: stopped: {error}")
+        return
+    save_json(library, SITE_STORIES_DIR / "index.json")
+    count = len(library["stories"])
+    print(f"library: {count} {'story' if count == 1 else 'stories'} in "
+          f"{(SITE_STORIES_DIR / 'index.json').relative_to(REPO_DIR)}")
 
 
 if __name__ == "__main__":

@@ -28,6 +28,14 @@ KINDS = {
 }
 
 
+def placed_point(sprite, x, y, s=1.0, flip=False, rot=0, px=0, py=0):
+    """Where point (px, py) of a sprite's drawing lands in the picture, if the sprite is placed
+    at (x, y) with this size, mirroring and turn. For working out where to put something
+    (e.g. a frog so his leg hangs right under a knot) before it's added to the scene."""
+    lx, ly = Item(sprite, x, y, s, flip, rot).to_local(px, py)
+    return x + lx, y + ly
+
+
 def num(value):
     """A number as short text for the SVG: 12.0 -> "12", 3.14159 -> "3.14"."""
     text = f"{value:.2f}".rstrip("0").rstrip(".")
@@ -54,24 +62,27 @@ class Item:
         w, h, _ = self.sprite
         return w * self.s, h * self.s
 
+    # Order matters when a piece is both turned and mirrored: it is sized, then turned around its
+    # middle, then mirrored. (Same as the picture map, so its numbers can be copied as they are.)
+
     def to_local(self, px, py):
         """A point in the sprite's own drawing -> the same point in the placed object's box."""
         w, h, _ = self.sprite
         big_w, big_h = self.size
-        dx, dy = (px - w / 2) * self.s, (py - h / 2) * self.s
+        dx, dy = moves.turn((px - w / 2) * self.s, (py - h / 2) * self.s, self.rot)
         if self.flip:
             dx = -dx
-        tx, ty = moves.turn(dx, dy, self.rot)
-        return big_w / 2 + tx, big_h / 2 + ty
+        return big_w / 2 + dx, big_h / 2 + dy
 
     def placement(self):
-        """The SVG transform that sizes, mirrors and turns the sprite inside its box."""
+        """The SVG transform that sizes, turns and mirrors the sprite inside its box.
+        (SVG applies the steps right to left: size, then turn, then mirror.)"""
         w, h, _ = self.sprite
         big_w, big_h = self.size
-        sx = -self.s if self.flip else self.s
+        mirror = " scale(-1 1)" if self.flip else ""
         turn = f" rotate({num(self.rot)})" if self.rot else ""
-        return (f"translate({num(big_w / 2)} {num(big_h / 2)}){turn} "
-                f"scale({num(sx)} {num(self.s)}) translate({num(-w / 2)} {num(-h / 2)})")
+        return (f"translate({num(big_w / 2)} {num(big_h / 2)}){mirror}{turn} "
+                f"scale({num(self.s)}) translate({num(-w / 2)} {num(-h / 2)})")
 
 
 class Scene:
@@ -84,12 +95,15 @@ class Scene:
         self.items = []          # back to front
         self.moves = {}          # word position -> [tracks]
         self.lights = {}         # word position -> the object that word lights up when it moves things
+        self.ropes = []          # ropes made with rope(): their ends follow the objects they're tied to
 
     # ---- building the scene ----
 
-    def decor(self, sprite, x=0, y=0, s=1.0, flip=False, rot=0):
-        """Something to look at that isn't tappable."""
-        self.items.append(Item(sprite, x, y, s, flip, rot))
+    def decor(self, sprite, x=0, y=0, s=1.0, flip=False, rot=0, below=None):
+        """Something to look at that isn't tappable. below: draw it just under that object."""
+        item = Item(sprite, x, y, s, flip, rot)
+        place = self.items.index(self._find(below)) if below else len(self.items)
+        self.items.insert(place, item)
         return self
 
     def obj(self, oid, label, words, sprite, x, y, s=1.0, flip=False, rot=0, kind="obj", name=None):
@@ -164,6 +178,78 @@ class Scene:
         self.lights.setdefault(word, puller)
         return self
 
+    def point(self, oid, px, py):
+        """Where point (px, py) of object `oid`'s drawing is in the picture, as placed."""
+        item = self._find(oid)
+        lx, ly = item.to_local(px, py)
+        return item.x + lx, item.y + ly
+
+    def rope(self, oid, label, words, start, end, bend=None, name=None, below=None):
+        """A rope (a tappable line) between two ends. Each end is either a point (x, y) or tied
+        to an object: (object id, (px, py)), a point in that object's own drawing (a knot).
+
+        Whenever a word moves an object the rope is tied to, the rope moves with it, so it
+        stays tied: data() works out its shape for the whole move. bend is the rope's middle
+        control point (where it sags to); below draws the rope just under that object."""
+        ends = [self._end(e) for e in (start, end)]
+        (ax, ay), (bx, by) = (self._end_at(e, None, 0) for e in ends)
+        bend = bend or ((ax + bx) / 2, max(ay, by) + 30)
+        rx, ry, sprite = line(ax, ay, bx, by, *bend)
+        item = Item(sprite, rx, ry, id=oid, label=label, words=list(words), kind="thin", name=name)
+        if not words and not name:
+            raise ValueError(f"{oid}: needs words that light it up, or a name to show")
+        if any(i.id == oid for i in self.items):
+            raise ValueError(f"two objects are called {oid!r}")
+        place = self.items.index(self._find(below)) if below else len(self.items)
+        self.items.insert(place, item)
+        # The bend keeps its place relative to the middle of the two ends as they move.
+        self.ropes.append({"item": item, "ends": ends, "sag": (bend[0] - (ax + bx) / 2, bend[1] - (ay + by) / 2)})
+        return self
+
+    def _end(self, end):
+        """A rope end as ("point", (x, y)) or ("tied", object id, (x, y) in the object's box)."""
+        if isinstance(end[0], str):
+            oid, (px, py) = end
+            return ("tied", oid, self._find(oid).to_local(px, py))
+        return ("point", tuple(end))
+
+    def _end_at(self, end, track, t):
+        """Where a rope end is, t seconds into `track` (the move of the object it's tied to, or None)."""
+        if end[0] == "point":
+            return end[1]
+        _, oid, (lx, ly) = end
+        item = self._find(oid)
+        if track is None:
+            return item.x + lx, item.y + ly
+        px, py = track["pivot"]
+        k = moves.value_at(track, t, "scale")
+        ox, oy = moves.turn((lx - px) * k, (ly - py) * k, moves.value_at(track, t, "rotate"))
+        return (item.x + px + ox + moves.value_at(track, t, "x"),
+                item.y + py + oy + moves.value_at(track, t, "y"))
+
+    def _rope_tracks(self, tracks, steps=30):
+        """For one word's move: a track for each rope tied to something that moves (unless the
+        rope has a move of its own), so its ends stay where they're tied."""
+        moving = {t["object"]: t for t in tracks}
+        extra = []
+        for rope in self.ropes:
+            item = rope["item"]
+            tied = [e for e in rope["ends"] if e[0] == "tied" and e[1] in moving]
+            if item.id in moving or not tied:
+                continue
+            seconds = max(moving[e[1]]["seconds"] for e in tied)
+            frames = []
+            for i in range(steps + 1):
+                t = seconds * i / steps
+                (ax, ay), (bx, by) = (self._end_at(e, moving.get(e[1]) if e[0] == "tied" else None, t)
+                                      for e in rope["ends"])
+                cx, cy = (ax + bx) / 2 + rope["sag"][0], (ay + by) / 2 + rope["sag"][1]
+                frames.append({"at": round(i / steps, 4), "path": (
+                    f"M{num(ax - item.x)} {num(ay - item.y)} Q{num(cx - item.x)} {num(cy - item.y)} "
+                    f"{num(bx - item.x)} {num(by - item.y)}")})
+            extra.append({"object": item.id, "seconds": seconds, "easing": "linear", "pivot": [0, 0], "frames": frames})
+        return extra
+
     def _find(self, oid):
         for item in self.items:
             if item.id == oid:
@@ -205,7 +291,7 @@ class Scene:
         return {
             "background": self.background,
             "objects": objects,
-            "moves": [{"word": w, "tracks": tracks} for w, tracks in sorted(self.moves.items())],
+            "moves": [{"word": w, "tracks": tracks + self._rope_tracks(tracks)} for w, tracks in sorted(self.moves.items())],
         }
 
     def svg(self):

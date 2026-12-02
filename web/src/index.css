@@ -440,3 +440,226 @@ body {
   font-size: 16px;
   color: #1f2a2e;
 }
+
+/* ---- The way back to the library (top left of the reader) ---- */
+
+.story-bar {
+  position: absolute;
+  top: 20px;
+  left: 24px;
+  z-index: 4; /* above the picture, the arrows and the text panel */
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  box-shadow: 0 2px 10px rgb(20 30 35 / 0.12);
+}
+
+.story-bar-title {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.85);
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.reader-message {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 0;
+  padding: 48px 64px;
+  font-size: 18px;
+}
+
+/* ---- The library (the front page) ---- */
+
+.library {
+  min-height: 100vh;
+  background: linear-gradient(#cde7f0 0, #e8f3f6 300px, #fffcf5 520px);
+}
+
+.library-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 18px;
+  padding: 40px 64px 0;
+}
+
+.library-name {
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 44px;
+  font-weight: 700;
+}
+
+.library-tagline {
+  font-size: 17px;
+  color: #3a4a4e;
+}
+
+/* No width limit: the stories fill the window, edge to edge (with the same side margins as the header). */
+.library-main {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 40px 64px 56px;
+}
+
+.library-heading {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #2f4045;
+}
+
+.library-more {
+  margin: 6px 0 0;
+  font-size: 15px;
+  color: #5a6a6e;
+}
+
+/* Several stories: a grid of cards. One story: one wide card (below). */
+.library-stories {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.library-stories.single {
+  grid-template-columns: 1fr;
+}
+
+/* ---- A story's card: the whole card is a link ---- */
+
+.story-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgb(20 30 35 / 0.1);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.story-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px rgb(20 30 35 / 0.16);
+}
+
+.story-card:focus-visible {
+  outline: 3px solid #1f6f78;
+  outline-offset: 4px;
+}
+
+.story-card-cover {
+  aspect-ratio: 1280 / 520; /* the pictures' shape */
+  background: #cde7f0;
+}
+
+.story-card-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.story-card-body {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 22px 22px;
+}
+
+.story-card-title {
+  margin: 0;
+  font-family: "Noto Serif", Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.story-card-english {
+  margin: -4px 0 0;
+  font-size: 16px;
+  color: #3a4a4e;
+}
+
+.story-card-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.story-card-facts li {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #eef4f5;
+  color: #2f4045;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.story-card-blurb {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #3a4a4e;
+}
+
+.story-card-go {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  height: 48px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: #1f6f78;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.story-card:hover .story-card-go {
+  background: #185a61;
+}
+
+/* The one wide card: the picture on the left, the words on the right. */
+.single .story-card {
+  flex-direction: row;
+}
+
+.single .story-card-cover {
+  flex: 0 0 54%;
+  aspect-ratio: auto;
+  min-height: 380px;
+}
+
+.single .story-card-body {
+  gap: 14px;
+  padding: 40px 44px;
+}
+
+.single .story-card-title {
+  font-size: 38px;
+}
+
+.single .story-card-english {
+  font-size: 18px;
+}

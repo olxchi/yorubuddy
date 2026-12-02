@@ -5,8 +5,10 @@ import { WordButton } from "./WordButton"
 import { SourceBadge } from "./SourceBadge"
 import { PlayButton } from "./PlayButton"
 import { PagePicture, type MoveRequest } from "./PagePicture"
+import { libraryHref } from "../lib/route"
 
 type Props = {
+  storyTitle: string // shown at the top left, next to the way back to the library
   page: Page
   pageCount: number
   hasPrevious: boolean
@@ -18,7 +20,7 @@ type Props = {
 // Everything about reading one page: the page-turn zones, the picture, the
 // text panel, and which word's popup is open (one number, so only one can ever
 // be open). App decides WHICH page; this component decides what clicks on it mean.
-export function StoryPage({ page, pageCount, hasPrevious, hasNext, onPrevious, onNext }: Props) {
+export function StoryPage({ storyTitle, page, pageCount, hasPrevious, hasNext, onPrevious, onNext }: Props) {
   const [openPosition, setOpenPosition] = useState<number | null>(null)
   // A picture object that no word on the page names (like the rope), tapped to show its name tag.
   const [namedObject, setNamedObject] = useState<string | null>(null)
@@ -111,6 +113,16 @@ export function StoryPage({ page, pageCount, hasPrevious, hasNext, onPrevious, o
       >
         {hasNext && <span className="nav-arrow" aria-hidden="true">›</span>}
       </button>
+
+      {/* The way back to the library, and which story this is. */}
+      <div className="story-bar">
+        <a className="pill-button back-link" href={libraryHref()}>
+          <span aria-hidden="true">‹</span> All stories
+        </a>
+        <span className="story-bar-title" lang="yo">
+          {storyTitle}
+        </span>
+      </div>
 
       {/* Pages without a picture keep the space, so the text panel stays at the bottom. */}
       {page.picture ? (

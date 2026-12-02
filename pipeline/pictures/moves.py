@@ -50,8 +50,10 @@ STANDARD = {
         {"at": 0.6, "x": -10}, {"at": 0.8, "x": 10}, {"at": 1, "x": 0}]),
     "sink": (1.2, "ease-in", (0.5, 0.5), [
         {"at": 0, "y": 0, "opacity": 1}, {"at": 1, "y": 120, "opacity": 0.4}]),
-    "swoop": (1.0, "ease-out", (0.5, 0.5), [
+    "swoop": (1.0, "ease-out", (0.5, 0.5), [                     # comes in from the upper left
         {"at": 0, "x": -220, "y": -140}, {"at": 1, "x": 0, "y": 0}]),
+    "swoop-from-right": (1.0, "ease-out", (0.5, 0.5), [          # comes in from the upper right
+        {"at": 0, "x": 260, "y": -170}, {"at": 1, "x": 0, "y": 0}]),
     "rise": (1.0, "ease-in-out", (0.5, 0.5), [
         {"at": 0, "y": 80}, {"at": 1, "y": 0}]),
     "fall": (1.0, "ease-in", (0.5, 0.5), [

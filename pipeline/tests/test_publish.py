@@ -4,7 +4,11 @@ real MP3 encoder on a short made-up sound (no voice model)."""
 import numpy as np
 import soundfile
 
-from publish import mp3_name, publish_story, site_story
+import json
+
+import pytest
+
+from publish import build_library, library_entry, mp3_name, publish_story, site_story
 from voice import save_wav
 
 RATE = 16000
@@ -189,3 +193,42 @@ def test_the_mp3_is_not_shifted_in_time(tmp_path):
 
     best = max(range(-800, 801, 2), key=match)
     assert abs(best) <= RATE // 100  # within 10 ms
+
+
+# ---- The library ----
+
+INFO = {"title": "Test", "yorubaTitle": "Àwọn Ọ̀rẹ́", "source": "Test", "blurb": "Two friends."}
+
+
+def test_the_story_gets_its_yoruba_title_blurb_and_length():
+    story = site_story(DEFINED, VOICE, PICTURES, INFO)
+    assert (story["yorubaTitle"], story["blurb"], story["seconds"]) == ("Àwọn Ọ̀rẹ́", "Two friends.", 1.0)
+
+
+def test_a_story_without_a_voice_has_no_length():
+    assert site_story(DEFINED, None)["seconds"] is None
+
+
+def test_a_library_card_has_what_the_front_page_shows():
+    card = library_entry("frogs", site_story(DEFINED, VOICE, PICTURES, INFO))
+    assert card == {"id": "frogs", "title": "Test", "yorubaTitle": "Àwọn Ọ̀rẹ́", "source": "Test",
+                    "blurb": "Two friends.", "pageCount": 2, "seconds": 1.0,
+                    "cover": "frogs/pictures/page-01.svg"}
+
+
+def test_a_story_with_no_pictures_has_no_cover():
+    assert library_entry("frogs", site_story(DEFINED, VOICE, None, INFO))["cover"] is None
+
+
+def test_a_card_without_a_yoruba_title_or_blurb_says_what_to_add():
+    with pytest.raises(ValueError, match="frogs: add yorubaTitle, blurb to input/frogs/info.json"):
+        library_entry("frogs", site_story(DEFINED, VOICE))
+
+
+def test_the_library_lists_every_published_story_in_order(tmp_path):
+    for story_id in ("zebra", "ant"):
+        (tmp_path / story_id).mkdir()
+        story = site_story(DEFINED, VOICE, None, INFO)
+        (tmp_path / story_id / "story.json").write_text(json.dumps(story), encoding="utf-8")
+    (tmp_path / "not-a-story").mkdir()                      # a folder with no story.json is skipped
+    assert [card["id"] for card in build_library(tmp_path)["stories"]] == ["ant", "zebra"]

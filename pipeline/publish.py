@@ -6,11 +6,15 @@
     audio/page-NN.mp3     each page's audio, compressed
     pictures/page-NN.svg  each page's picture, copied as it is
 
+and, after every story is done, web/public/stories/index.json: the library,
+a card for each published story (build_library).
+
 This folder is in git, so GitHub Pages can serve it. The original .wav files
 stay in output/ (not in git): they're about 10x bigger, and git keeps every
 version of a file forever.
 """
 
+import json
 import shutil
 from pathlib import PurePosixPath
 
@@ -46,13 +50,14 @@ def site_picture(picture):
     }
 
 
-def site_story(defined, voice, pictures=None):
+def site_story(defined, voice, pictures=None, info=None):
     """Join the meanings, the voice and the pictures into the story the website reads.
 
     Each page gets its audio file (relative to the story's folder), and each
     word its start and end in that audio. A page with no voice yet gets no
     audio and its words get no times: the website shows it without a play button.
     A page with a picture gets it, and each word the id of the object it lights up.
+    info (the story's info.json) adds its Yoruba title and blurb, for the library.
     """
     voice_for = {page["pageNumber"]: page for page in voice["pages"]} if voice else {}
     picture_for = {page["pageNumber"]: page for page in pictures["pages"]} if pictures else {}
@@ -78,7 +83,41 @@ def site_story(defined, voice, pictures=None):
             "picture": site_picture(picture),
             "words": words,
         })
-    return {**defined, "pages": pages}
+    about = {key: info[key] for key in ("yorubaTitle", "blurb") if info and info.get(key)}
+    seconds = round(sum(page["seconds"] for page in voice["pages"]), 1) if voice else None
+    return {**defined, **about, "seconds": seconds, "pages": pages}
+
+
+# ---- The library: the list of stories on the website's front page ----
+
+LIBRARY_FIELDS = ("title", "yorubaTitle", "source", "blurb")
+
+
+def library_entry(story_id, story):
+    """One story's card in the library, from its published story.json.
+    The cover is its first picture (usually page 1's)."""
+    missing = [key for key in LIBRARY_FIELDS if not story.get(key)]
+    if missing:
+        raise ValueError(f"{story_id}: add {', '.join(missing)} to input/{story_id}/info.json, "
+                         "so its card in the library has something to show")
+    cover = next((page["picture"]["file"] for page in story["pages"] if page.get("picture")), None)
+    return {
+        "id": story_id,
+        **{key: story[key] for key in LIBRARY_FIELDS},
+        "pageCount": len(story["pages"]),
+        "seconds": story.get("seconds"),
+        "cover": f"{story_id}/{cover}" if cover else None,   # relative to the stories folder
+    }
+
+
+def build_library(stories_folder):
+    """The library (stories/index.json): a card for every story published in stories_folder.
+    A new story shows up here just by being published: no code to change."""
+    stories = []
+    for path in sorted(stories_folder.glob("*/story.json")):
+        story = json.loads(path.read_text(encoding="utf-8"))
+        stories.append(library_entry(path.parent.name, story))
+    return {"stories": stories}
 
 
 def compress(wav_path, mp3_path):
@@ -90,13 +129,13 @@ def compress(wav_path, mp3_path):
     soundfile.write(mp3_path, wave, rate, **MP3_SETTINGS)
 
 
-def publish_story(defined, voice, output_folder, site_folder, pictures=None, log=print):
+def publish_story(defined, voice, output_folder, site_folder, pictures=None, info=None, log=print):
     """Put every page's audio and picture in the site folder and return story.json's data.
 
     output_folder is the story's pipeline folder (output/<id>/), where the
     "audio/page-01.wav" and "pictures/page-01.svg" paths start from.
     """
-    story = site_story(defined, voice, pictures)
+    story = site_story(defined, voice, pictures, info)
     before = after = 0
     for page in voice["pages"] if voice else []:
         wav, mp3 = output_folder / page["file"], site_folder / mp3_name(page["file"])

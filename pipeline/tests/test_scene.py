@@ -90,6 +90,19 @@ def test_a_point_on_a_mirrored_sprite_moves_to_the_other_side():
     assert mirrored.to_local(0, 10)[0] == pytest.approx(w)
 
 
+def test_a_turned_and_mirrored_sprite_is_turned_first_then_mirrored():
+    # A point to the right of the middle, turned 90 degrees clockwise, ends up below the middle;
+    # mirroring then leaves it there. (Mirroring first would make no difference here, so also
+    # check one above the middle: turned it goes right, then mirrored it goes left.)
+    w, h, _ = frog()
+    item = Item(frog(), 0, 0, flip=True, rot=90)
+    below = item.to_local(w / 2 + 10, h / 2)
+    left = item.to_local(w / 2, h / 2 - 10)
+    assert below == pytest.approx((w / 2, h / 2 + 10))
+    assert left == pytest.approx((w / 2 - 10, h / 2))
+    assert "scale(-1 1) rotate(90)" in item.placement()
+
+
 # ---- The rope pull ----
 
 
@@ -127,3 +140,49 @@ def test_every_rope_frame_has_the_same_shape_of_path_so_it_can_slide_between_the
 
 def test_the_word_that_pulls_lights_the_puller():
     assert pull_scene().links()[11] == "frog"
+
+
+# ---- A rope tied to things ----
+
+
+def tied_scene():
+    sc = Scene()
+    sc.obj("shrew", "Shrew", [0], shrew(knot=True), 100, 100)
+    sc.obj("frog", "Frog", [1], frog(), 400, 300)
+    sc.rope("rope", "Rope", [2], ("shrew", (4, 61)), ("frog", (8, 60)), below="shrew")
+    return sc
+
+
+def test_a_tied_rope_starts_and_ends_at_its_knots():
+    sc = tied_scene()
+    rope = sc._find("rope")
+    first = rope.sprite[2].split('d="M')[1].split(" Q")[0].split()
+    assert (rope.x + float(first[0]), rope.y + float(first[1])) == pytest.approx(sc.point("shrew", 4, 61))
+    assert [item.id for item in sc.items] == ["rope", "shrew", "frog"]      # drawn under the shrew
+
+
+def test_a_rope_follows_the_thing_it_is_tied_to():
+    sc = tied_scene().move(1, "frog", "jump")
+    tracks = sc.data()["moves"][0]["tracks"]
+    assert [t["object"] for t in tracks] == ["frog", "rope"]
+    rope, frog_track = sc._find("rope"), tracks[0]
+    last = [float(n) for n in re.findall(r"-?[\d.]+", tracks[1]["frames"][-1]["path"])]
+    # Its frog end lands where the frog's leg lands (the jump ends 320 right, 170 down, turned 30).
+    end = sc._end_at(sc.ropes[0]["ends"][1], frog_track, frog_track["seconds"])
+    assert (rope.x + last[4], rope.y + last[5]) == pytest.approx(end, abs=0.1)
+    assert end[0] > sc.point("frog", 8, 60)[0] + 250
+
+
+def test_a_rope_with_its_own_move_is_left_alone():
+    sc = tied_scene().move(1, "frog", "pop").move(1, "rope", "pop")
+    assert [t["object"] for t in sc.data()["moves"][0]["tracks"]] == ["frog", "rope"]
+
+
+def test_nothing_moving_means_no_rope_track():
+    sc = tied_scene().move(0, "shrew", "pop")   # the rope IS tied to the shrew, so it follows
+    sc2 = Scene()
+    sc2.obj("shrew", "Shrew", [0], shrew(knot=True), 100, 100)
+    sc2.obj("frog", "Frog", [1], frog(), 400, 300)
+    sc2.rope("rope", "Rope", [2], ("shrew", (4, 61)), (600, 500)).move(1, "frog", "pop")
+    assert [t["object"] for t in sc.data()["moves"][0]["tracks"]] == ["shrew", "rope"]
+    assert [t["object"] for t in sc2.data()["moves"][0]["tracks"]] == ["frog"]

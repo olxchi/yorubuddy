@@ -56,5 +56,6 @@ def test_scenes_py_needs_a_scenes_function(tmp_path):
 def test_the_real_story_draws_without_errors(tmp_path):
     split = load_json(stage_path("frog-and-mouse", "split"))
     data = draw_story(split, load_scenes(scenes_path("frog-and-mouse")), tmp_path)
-    assert [p["pageNumber"] for p in data["pages"]] == [7]
-    assert {o["id"] for o in data["pages"][0]["objects"]} == {"water", "tree", "rope", "shrew", "frog"}
+    assert [p["pageNumber"] for p in data["pages"]] == list(range(1, 19))
+    page_7 = data["pages"][6]
+    assert {o["id"] for o in page_7["objects"]} == {"water", "tree", "rope", "shrew", "frog"}

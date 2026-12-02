@@ -34,4 +34,12 @@ This is the plan's FR8 ("work on both a phone and a computer"): still wanted, ju
 
 ## Story
 
-- **The real Yoruba title** in `pipeline/input/frog-and-mouse/info.json` (it has an English placeholder).
+- **The English line under the title.** The library shows the Yoruba title, *Àwọn Ọ̀rẹ́ Títí Ayé* (added 2026-12-02), with the source's English title, "The Frog and the Mouse", under it. It could say "Friends for Life" instead, to match the Yoruba.
+
+## Library
+
+- **Remember where you stopped** ("You stopped on page 7 · Continue"), sketched on the canvas's Library page. Not wanted for now (2026-12-02). It would be saved in the reader's own browser: no accounts, nothing to pay for.
+
+## Pipeline
+
+- **Editing a story's info.json reruns every stage**, because the split stage reads its title too; with the voice model that takes a few minutes. (The results come out the same: nothing is re-asked, and the voice is fixed-seed.) The split stage could stop reading info.json, so a new title or blurb only reruns publish.

@@ -1,67 +1,30 @@
-import { useEffect, useState } from "react"
-import type { Story } from "./types"
-import { loadStory } from "./data/loadStory"
-import { StoryPage } from "./components/StoryPage"
+import { useEffect } from "react"
+import { useRoute } from "./lib/route"
 import { oneSoundAtATime } from "./lib/oneSound"
+import { Library } from "./components/Library"
+import { Reader } from "./components/Reader"
 
-// Only one story so far. A list of stories comes when there's a second.
-const STORY_ID = "frog-and-mouse"
-
+// The whole site: the web address says which page to show (lib/route.ts).
+//   #/          the library, a card for each story
+//   #/<story>   that story, in the reader
 function App() {
-  const [story, setStory] = useState<Story | null>(null)
-  const [loadFailed, setLoadFailed] = useState(false)
-  const [pageIndex, setPageIndex] = useState(0)
+  const route = useRoute()
 
   // Set up once: starting any sound pauses the others.
   useEffect(() => oneSoundAtATime(), [])
 
-  // Load the story once, when the app first appears.
+  // The page starts at the top when you switch between the library and a story.
+  // (Braces on purpose: an effect may only hand back a clean-up function, nothing else.)
+  const where = route.name === "story" ? route.storyId : ""
   useEffect(() => {
-    loadStory(STORY_ID)
-      .then(setStory)
-      .catch(() => setLoadFailed(true))
-  }, [])
+    window.scrollTo(0, 0)
+  }, [where])
 
-  // ← → turn pages anywhere in the app.
-  useEffect(() => {
-    if (story === null) return
-    const lastIndex = story.pages.length - 1
-
-    function onKeyDown(event: KeyboardEvent) {
-      if (event.key === "ArrowRight") setPageIndex((i) => Math.min(i + 1, lastIndex))
-      if (event.key === "ArrowLeft") setPageIndex((i) => Math.max(i - 1, 0))
-    }
-
-    window.addEventListener("keydown", onKeyDown)
-    return () => window.removeEventListener("keydown", onKeyDown)
-  }, [story])
-
-  if (loadFailed) {
-    return <p>Couldn't load the story. Check your connection and refresh the page.</p>
+  if (route.name === "story") {
+    // key: each story gets a fresh reader, starting at page 1.
+    return <Reader key={route.storyId} storyId={route.storyId} />
   }
-
-  if (story === null) {
-    return <p>Loading…</p>
-  }
-
-  const lastIndex = story.pages.length - 1
-  const page = story.pages[pageIndex]
-
-  return (
-    <main>
-      {/* key: a new page number means a brand-new StoryPage, so its
-          state (the open popup, later the translation) starts fresh. */}
-      <StoryPage
-        key={page.pageNumber}
-        page={page}
-        pageCount={story.pages.length}
-        hasPrevious={pageIndex > 0}
-        hasNext={pageIndex < lastIndex}
-        onPrevious={() => setPageIndex((i) => Math.max(i - 1, 0))}
-        onNext={() => setPageIndex((i) => Math.min(i + 1, lastIndex))}
-      />
-    </main>
-  )
+  return <Library />
 }
 
 export default App

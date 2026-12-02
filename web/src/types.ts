@@ -85,7 +85,22 @@ export type MoveFrame = {
 }
 
 export type Story = {
-  title: string
+  title: string // in English, from the source
+  yorubaTitle: string
   source: string
+  blurb: string // what the story is about, in English, for its library card
+  seconds: number | null // how long it takes to read aloud; null if it has no voice yet
   pages: Page[]
+}
+
+// One story's card in the library (stories/index.json, made by the pipeline).
+export type LibraryEntry = {
+  id: string // also its web address: #/<id>
+  title: string
+  yorubaTitle: string
+  source: string
+  blurb: string
+  pageCount: number
+  seconds: number | null
+  cover: string | null // its first picture, made a full address by loadLibrary
 }
